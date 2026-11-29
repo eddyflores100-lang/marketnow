@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3724043",
+  "certificate_id": "MN-SC-2026-0497671",
   "skill_id": "mn-gen-00410",
   "skill_name": "agentql-mcp",
-  "issued_at": "2026-11-22T07:48:44.043Z",
-  "expires_at": "2026-11-29T07:48:44.043Z",
+  "issued_at": "2026-11-29T08:21:37.671Z",
+  "expires_at": "2026-12-06T08:21:37.671Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ab0cab234058216d7798ecb064e0006270e7b8580d74f9d955de552b435051d3",
+  "signature": "ae6f8291dd5fef879c46c705e177583cc4f4266419823ba51b1d5ad760e55afe",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00410"
 }

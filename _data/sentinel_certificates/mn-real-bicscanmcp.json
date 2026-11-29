@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4130663",
+  "certificate_id": "MN-SC-2026-0879800",
   "skill_id": "mn-real-bicscanmcp",
   "skill_name": "bicscan-mcp",
-  "issued_at": "2026-11-22T07:55:30.663Z",
-  "expires_at": "2026-11-29T07:55:30.663Z",
+  "issued_at": "2026-11-29T08:27:59.800Z",
+  "expires_at": "2026-12-06T08:27:59.800Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "560ef34cf2de25e8a5ff656100a8a819c7e43ea5d4c59bb6fadc3352d510e582",
+  "signature": "bd78d1a268544c5f3959d27e41f6c030b102ca8053c5f0aa720b8672b69aa4e6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-bicscanmcp"
 }

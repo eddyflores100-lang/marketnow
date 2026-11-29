@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4158711",
+  "certificate_id": "MN-SC-2026-0906613",
   "skill_id": "mn-real-cryptoliquidationsmc",
   "skill_name": "crypto-liquidations-mcp",
-  "issued_at": "2026-11-22T07:55:58.711Z",
-  "expires_at": "2026-11-29T07:55:58.711Z",
+  "issued_at": "2026-11-29T08:28:26.613Z",
+  "expires_at": "2026-12-06T08:28:26.613Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9400b1e2240011f8627b03467b7d496438cd7e18680eac3d26d6ed7a0cc4f1fd",
+  "signature": "2d98720f47eaf1f483b4e1c76d78b988789b5d627e48cc1abf7d7f0582a4c3fe",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cryptoliquidationsmc"
 }

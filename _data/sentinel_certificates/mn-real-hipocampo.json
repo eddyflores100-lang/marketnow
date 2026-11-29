@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4206971",
+  "certificate_id": "MN-SC-2026-0955617",
   "skill_id": "mn-real-hipocampo",
   "skill_name": "hipocampo",
-  "issued_at": "2026-11-22T07:56:46.971Z",
-  "expires_at": "2026-11-29T07:56:46.971Z",
+  "issued_at": "2026-11-29T08:29:15.617Z",
+  "expires_at": "2026-12-06T08:29:15.617Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "23d3385b5c2eb408673b6f8d7177f25775340304d7c28aaf1df836f3b3ad30d8",
+  "signature": "178302d05d3cc3a98c816b0ad0f2170561d544dc6e3b317a62d2d63b1a0ce824",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-hipocampo"
 }

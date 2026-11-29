@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3935875",
+  "certificate_id": "MN-SC-2026-0694365",
   "skill_id": "mn-awmcp-snapdiffmcp",
   "skill_name": "snapdiff-mcp",
-  "issued_at": "2026-11-22T07:52:15.875Z",
-  "expires_at": "2026-11-29T07:52:15.875Z",
+  "issued_at": "2026-11-29T08:24:54.365Z",
+  "expires_at": "2026-12-06T08:24:54.365Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c0c68b16055a4923a9e599af68b99c3f4a1cb36c4851f55094daab8f977eb1aa",
+  "signature": "c8329b1860ad7328299f06696aaada771d73eac6f8f040432927adf6ae3c499a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-snapdiffmcp"
 }

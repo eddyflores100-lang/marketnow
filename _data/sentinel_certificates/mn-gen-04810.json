@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3777037",
+  "certificate_id": "MN-SC-2026-0545482",
   "skill_id": "mn-gen-04810",
   "skill_name": "mcp-claude-hackernews",
-  "issued_at": "2026-11-22T07:49:37.037Z",
-  "expires_at": "2026-11-29T07:49:37.037Z",
+  "issued_at": "2026-11-29T08:22:25.482Z",
+  "expires_at": "2026-12-06T08:22:25.482Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8c347a95a5aa0df922ef9f81fd7ff1633763feb3669c4114559aae111dd201ed",
+  "signature": "28f96441b1afe5fdc95c709b8796e153d3f4c0c138abe07e6e51b9bf762d0528",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04810"
 }

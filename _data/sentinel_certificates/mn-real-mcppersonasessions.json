@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4220879",
+  "certificate_id": "MN-SC-2026-0968464",
   "skill_id": "mn-real-mcppersonasessions",
   "skill_name": "mcp-persona-sessions",
-  "issued_at": "2026-11-22T07:57:00.879Z",
-  "expires_at": "2026-11-29T07:57:00.879Z",
+  "issued_at": "2026-11-29T08:29:28.464Z",
+  "expires_at": "2026-12-06T08:29:28.464Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a0a95682ca2a24311b876f1c72282fa2f9eac0caf4a3242701c2ef3f6f3c4f9f",
+  "signature": "2dc923e4e5fca1f84e373d38133bfd5d5923ad4296047664d4282ef5d32860f1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcppersonasessions"
 }

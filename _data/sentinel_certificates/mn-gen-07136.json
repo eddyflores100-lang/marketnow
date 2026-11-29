@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3806735",
+  "certificate_id": "MN-SC-2026-0569995",
   "skill_id": "mn-gen-07136",
   "skill_name": "mcp-neovim-server",
-  "issued_at": "2026-11-22T07:50:06.735Z",
-  "expires_at": "2026-11-29T07:50:06.735Z",
+  "issued_at": "2026-11-29T08:22:49.995Z",
+  "expires_at": "2026-12-06T08:22:49.995Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "14240a65db6d1a653056ecce9ed6aecfc8f3f261a414d06c851b35b0e93b770d",
+  "signature": "41c390251d3b85781276d83fc149103db8b2af6f1d5fd4b8e02c44cf3325b98d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07136"
 }

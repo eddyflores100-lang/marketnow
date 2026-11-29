@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3913566",
+  "certificate_id": "MN-SC-2026-0668929",
   "skill_id": "mn-awmcp-openmuseummcp",
   "skill_name": "open-museum-mcp",
-  "issued_at": "2026-11-22T07:51:53.566Z",
-  "expires_at": "2026-11-29T07:51:53.566Z",
+  "issued_at": "2026-11-29T08:24:28.929Z",
+  "expires_at": "2026-12-06T08:24:28.929Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7d6b211fc2bde7e2d2610b86004e3e524908f829b146159645d8e02e6e374dc1",
+  "signature": "6316775d51209a7197e1e33dba445cc70b120582222ad074645c12ce578f7793",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-openmuseummcp"
 }

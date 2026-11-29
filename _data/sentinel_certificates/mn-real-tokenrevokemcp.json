@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4165817",
+  "certificate_id": "MN-SC-2026-0913080",
   "skill_id": "mn-real-tokenrevokemcp",
   "skill_name": "token-revoke-mcp",
-  "issued_at": "2026-11-22T07:56:05.817Z",
-  "expires_at": "2026-11-29T07:56:05.817Z",
+  "issued_at": "2026-11-29T08:28:33.080Z",
+  "expires_at": "2026-12-06T08:28:33.080Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a191229913ee850ef347641a4ab0ed30696b41418e28fc887c42bf740035b825",
+  "signature": "d44553b334a336d3bf2f8e776b488009b7799906c3e97792042efd6228a1f0cb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-tokenrevokemcp"
 }

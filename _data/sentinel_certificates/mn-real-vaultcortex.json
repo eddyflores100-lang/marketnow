@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4202150",
+  "certificate_id": "MN-SC-2026-0951042",
   "skill_id": "mn-real-vaultcortex",
   "skill_name": "vault-cortex",
-  "issued_at": "2026-11-22T07:56:42.150Z",
-  "expires_at": "2026-11-29T07:56:42.150Z",
+  "issued_at": "2026-11-29T08:29:11.042Z",
+  "expires_at": "2026-12-06T08:29:11.042Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "debd865618d2f75d7e3fc158d78854c10d9c81ab5132c3707a971d449cf14d74",
+  "signature": "097a411bbef84fc21948285b8e2078c8ea8d4352febc75582f58ffd6d0d21da9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-vaultcortex"
 }

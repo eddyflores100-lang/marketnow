@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3889890",
+  "certificate_id": "MN-SC-2026-0646879",
   "skill_id": "mn-awmcp-roundtable",
   "skill_name": "roundtable",
-  "issued_at": "2026-11-22T07:51:29.890Z",
-  "expires_at": "2026-11-29T07:51:29.890Z",
+  "issued_at": "2026-11-29T08:24:06.879Z",
+  "expires_at": "2026-12-06T08:24:06.879Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "07f35b919cd810ccfe7f2705f52deab5ace7b06e679baa01024f2bc29c825bee",
+  "signature": "b4dd3375ccc01530540ba139686785431959d10500de6d695c1436f0a9895c95",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-roundtable"
 }

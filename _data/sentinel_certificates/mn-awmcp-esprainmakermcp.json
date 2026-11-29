@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3954863",
+  "certificate_id": "MN-SC-2026-0712368",
   "skill_id": "mn-awmcp-esprainmakermcp",
   "skill_name": "esp-rainmaker-mcp",
-  "issued_at": "2026-11-22T07:52:34.863Z",
-  "expires_at": "2026-11-29T07:52:34.863Z",
+  "issued_at": "2026-11-29T08:25:12.368Z",
+  "expires_at": "2026-12-06T08:25:12.368Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3aa72288aadd5a383f6653274a78eac648f66925110e8122bf0c2782adedd8d0",
+  "signature": "2ce63ad62dff606968257e8197deab3469eec65af68b6fc33eaaa23cdfc62dcd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-esprainmakermcp"
 }

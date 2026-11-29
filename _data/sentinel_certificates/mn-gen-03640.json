@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3761719",
+  "certificate_id": "MN-SC-2026-0529792",
   "skill_id": "mn-gen-03640",
   "skill_name": "elevenlabs-mcp",
-  "issued_at": "2026-11-22T07:49:21.719Z",
-  "expires_at": "2026-11-29T07:49:21.719Z",
+  "issued_at": "2026-11-29T08:22:09.792Z",
+  "expires_at": "2026-12-06T08:22:09.792Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e13259f8cb551607559dfd0fceff79930a69aa16820bd4958299f1ccad7d7e1c",
+  "signature": "cc1a9aa73fc7e7c7d8bdbc6ae5ee76400f206a64f57fff91c238db16e9dd61eb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03640"
 }

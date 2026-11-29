@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3908843",
+  "certificate_id": "MN-SC-2026-0666606",
   "skill_id": "mn-awmcp-manimmcpserver",
   "skill_name": "manim-mcp-server",
-  "issued_at": "2026-11-22T07:51:48.843Z",
-  "expires_at": "2026-11-29T07:51:48.843Z",
+  "issued_at": "2026-11-29T08:24:26.606Z",
+  "expires_at": "2026-12-06T08:24:26.606Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "998e531a5ba2c31998a7d9d3ae1f8f356aafb0de839056bafa818dd414988fcb",
+  "signature": "182f868b7e478f1f9953ace1ebe7a1a6fab9cba6e1f3708c303ad7138b46fa0f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-manimmcpserver"
 }

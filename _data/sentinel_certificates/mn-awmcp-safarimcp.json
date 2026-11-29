@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3932969",
+  "certificate_id": "MN-SC-2026-0691101",
   "skill_id": "mn-awmcp-safarimcp",
   "skill_name": "safari-mcp",
-  "issued_at": "2026-11-22T07:52:12.969Z",
-  "expires_at": "2026-11-29T07:52:12.969Z",
+  "issued_at": "2026-11-29T08:24:51.101Z",
+  "expires_at": "2026-12-06T08:24:51.101Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c00adb84c0c6ffc494fc860c2cb9d54e13796b3d36b116ffab1324c274bacc56",
+  "signature": "6210fa0594f45a6816a2f5ad67f7375a988196fdb28cbef4aa08bd959f9840c1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-safarimcp"
 }

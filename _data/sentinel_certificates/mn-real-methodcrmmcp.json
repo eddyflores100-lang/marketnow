@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4039722",
+  "certificate_id": "MN-SC-2026-0793029",
   "skill_id": "mn-real-methodcrmmcp",
   "skill_name": "method-crm-mcp",
-  "issued_at": "2026-11-22T07:53:59.722Z",
-  "expires_at": "2026-11-29T07:53:59.722Z",
+  "issued_at": "2026-11-29T08:26:33.029Z",
+  "expires_at": "2026-12-06T08:26:33.029Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7467a7da08952720577badc57aa5bbe5dce2e8ce151b1b5d9d002448cf7dda71",
+  "signature": "d35ac05e9efc309576e9bc4a466b203f371bb1c7bed52b30f029399e344092fa",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-methodcrmmcp"
 }

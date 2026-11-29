@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3720107",
+  "certificate_id": "MN-SC-2026-0494302",
   "skill_id": "mn-gen-00209",
   "skill_name": "affine-mcp-server",
-  "issued_at": "2026-11-22T07:48:40.107Z",
-  "expires_at": "2026-11-29T07:48:40.107Z",
+  "issued_at": "2026-11-29T08:21:34.302Z",
+  "expires_at": "2026-12-06T08:21:34.302Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0e33093f660b21fe61a8c8d24f0baefbb5dd21adb33d9d8ba887f17766078c88",
+  "signature": "46e7c741b071891e37710d6d02aaeac736a834b8be286b8673ebc98316700f30",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00209"
 }

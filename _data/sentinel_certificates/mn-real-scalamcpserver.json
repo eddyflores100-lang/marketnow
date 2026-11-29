@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4038560",
+  "certificate_id": "MN-SC-2026-0791825",
   "skill_id": "mn-real-scalamcpserver",
   "skill_name": "scala-mcp-server",
-  "issued_at": "2026-11-22T07:53:58.560Z",
-  "expires_at": "2026-11-29T07:53:58.560Z",
+  "issued_at": "2026-11-29T08:26:31.825Z",
+  "expires_at": "2026-12-06T08:26:31.825Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0a71e1692fd7b06ab9087e1844336eb8a740207c9e15c502b8f152fa41083d39",
+  "signature": "369c717c795ccd673dc27b4f20399bae63e5d94a49300d1c10b1ee286ef4c353",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-scalamcpserver"
 }

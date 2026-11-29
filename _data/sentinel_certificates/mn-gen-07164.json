@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3807093",
+  "certificate_id": "MN-SC-2026-0570284",
   "skill_id": "mn-gen-07164",
   "skill_name": "notion-mcp-server",
-  "issued_at": "2026-11-22T07:50:07.093Z",
-  "expires_at": "2026-11-29T07:50:07.093Z",
+  "issued_at": "2026-11-29T08:22:50.284Z",
+  "expires_at": "2026-12-06T08:22:50.284Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5fca3f8f03a82acbc39da41865528e762d8883918cb2990dcc0d5d484232c59c",
+  "signature": "b5199631cc2c1edb4154cd353396895e0ad75c412e8f55f51876654b02006319",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07164"
 }

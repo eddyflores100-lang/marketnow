@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4203730",
+  "certificate_id": "MN-SC-2026-0952485",
   "skill_id": "mn-real-recallnest",
   "skill_name": "recallnest",
-  "issued_at": "2026-11-22T07:56:43.730Z",
-  "expires_at": "2026-11-29T07:56:43.730Z",
+  "issued_at": "2026-11-29T08:29:12.485Z",
+  "expires_at": "2026-12-06T08:29:12.485Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "733129ce39c3bb71959a445811bb466faa509097537ac6b8eaf93a9b7dca5ed2",
+  "signature": "586ebfc28013880dbf95389d142e59b48ed3051e1798bf7b60c2771470bb56ce",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-recallnest"
 }

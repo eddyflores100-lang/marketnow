@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3759498",
+  "certificate_id": "MN-SC-2026-0527779",
   "skill_id": "mn-gen-03440",
   "skill_name": "mcp-documentation-server",
-  "issued_at": "2026-11-22T07:49:19.498Z",
-  "expires_at": "2026-11-29T07:49:19.498Z",
+  "issued_at": "2026-11-29T08:22:07.779Z",
+  "expires_at": "2026-12-06T08:22:07.779Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6771d32d775cf263530775cefbebd4dfcd436e900c93b52d0d39e002f4792f77",
+  "signature": "bda20ecde104dc1177e677d6dbbb89aab048b9f51f116f453424a4959ec8f5a0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03440"
 }

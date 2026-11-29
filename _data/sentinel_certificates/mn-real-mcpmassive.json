@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4175773",
+  "certificate_id": "MN-SC-2026-0922217",
   "skill_id": "mn-real-mcpmassive",
   "skill_name": "mcp_massive",
-  "issued_at": "2026-11-22T07:56:15.773Z",
-  "expires_at": "2026-11-29T07:56:15.773Z",
+  "issued_at": "2026-11-29T08:28:42.217Z",
+  "expires_at": "2026-12-06T08:28:42.217Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "aeba6a784827e79a032b3e3b1aa511ab46f61b07cca6bbc0a38099d8ed12189d",
+  "signature": "40b30894ed995e3c383181a51b73bcf37518bd1245f30c09a686cad027358724",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpmassive"
 }

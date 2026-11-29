@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3993642",
+  "certificate_id": "MN-SC-2026-0750752",
   "skill_id": "mn-awmcp-claudeterminalmcp",
   "skill_name": "claude-terminal-mcp",
-  "issued_at": "2026-11-22T07:53:13.642Z",
-  "expires_at": "2026-11-29T07:53:13.642Z",
+  "issued_at": "2026-11-29T08:25:50.752Z",
+  "expires_at": "2026-12-06T08:25:50.752Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "988f41fafead624f093866bd83ca8a31342d1573821bd81ed5d0bfab36d4d646",
+  "signature": "5e39818262278085407e4abe18e4a0c042096f48179b095d95020dc553ddbd6f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-claudeterminalmcp"
 }

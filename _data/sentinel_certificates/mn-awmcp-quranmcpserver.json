@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3915488",
+  "certificate_id": "MN-SC-2026-0670662",
   "skill_id": "mn-awmcp-quranmcpserver",
   "skill_name": "quran-mcp-server",
-  "issued_at": "2026-11-22T07:51:55.488Z",
-  "expires_at": "2026-11-29T07:51:55.488Z",
+  "issued_at": "2026-11-29T08:24:30.662Z",
+  "expires_at": "2026-12-06T08:24:30.662Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f60ef2da2c1ac7dbb7ae988f9cb66e0652157f3725806cfb397b589a6cf3f92b",
+  "signature": "fe8b6ba17515e9ed397af670bc8d0b9c01bc97894eea62bc8adecd68134259db",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-quranmcpserver"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4096086",
+  "certificate_id": "MN-SC-2026-0846220",
   "skill_id": "mn-real-mcpadranalysisserver",
   "skill_name": "mcp-adr-analysis-server",
-  "issued_at": "2026-11-22T07:54:56.086Z",
-  "expires_at": "2026-11-29T07:54:56.086Z",
+  "issued_at": "2026-11-29T08:27:26.220Z",
+  "expires_at": "2026-12-06T08:27:26.220Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "03edeb1eefc8d16b76c9f2071c9955f2f22e52706f9ab77cad56af47860bc879",
+  "signature": "c6144d893da7c14ca6fd687fef2b89005dda3e3d39ddbc19b4c3784ed0621cf9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpadranalysisserver"
 }

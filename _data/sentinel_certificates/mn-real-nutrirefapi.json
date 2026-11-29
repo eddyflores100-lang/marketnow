@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4044699",
+  "certificate_id": "MN-SC-2026-0797606",
   "skill_id": "mn-real-nutrirefapi",
   "skill_name": "nutriref-api",
-  "issued_at": "2026-11-22T07:54:04.699Z",
-  "expires_at": "2026-11-29T07:54:04.699Z",
+  "issued_at": "2026-11-29T08:26:37.606Z",
+  "expires_at": "2026-12-06T08:26:37.606Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "95651b433bee3fbd8b0c5df66ce72e8504f4562f9e8a07615085ec9a4e0dc4b6",
+  "signature": "acbf36cc56e0ff2bbe795cd691fc4a74b9891bba195fec2d54bf2386cf313e48",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-nutrirefapi"
 }

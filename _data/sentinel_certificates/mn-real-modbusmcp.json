@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4117008",
+  "certificate_id": "MN-SC-2026-0866439",
   "skill_id": "mn-real-modbusmcp",
   "skill_name": "modbus-mcp",
-  "issued_at": "2026-11-22T07:55:17.008Z",
-  "expires_at": "2026-11-29T07:55:17.008Z",
+  "issued_at": "2026-11-29T08:27:46.439Z",
+  "expires_at": "2026-12-06T08:27:46.439Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e3f4a89c1dc09c763912efd4a75213ad06f45e68809e3ff65da710a73c9eabfc",
+  "signature": "41e9842625937038b4ff91ea61eb487f6fa1487fece3e3f18b5016fd29d92df4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-modbusmcp"
 }

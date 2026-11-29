@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4015405",
+  "certificate_id": "MN-SC-2026-0769553",
   "skill_id": "mn-real-qoramisdk",
   "skill_name": "qorami-sdk",
-  "issued_at": "2026-11-22T07:53:35.405Z",
-  "expires_at": "2026-11-29T07:53:35.405Z",
+  "issued_at": "2026-11-29T08:26:09.553Z",
+  "expires_at": "2026-12-06T08:26:09.553Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5fc15fa654370c6e44775b0a81267750a52cd2eec30095f16f0df14d510a610c",
+  "signature": "0811a5f715433c1e013f23e2dc33759686cb830475f66e70db68f43ab626e286",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-qoramisdk"
 }

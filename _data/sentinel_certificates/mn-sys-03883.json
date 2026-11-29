@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3764637",
+  "certificate_id": "MN-SC-2026-0532552",
   "skill_id": "mn-sys-03883",
   "skill_name": "fast-filesystem-mcp",
-  "issued_at": "2026-11-22T07:49:24.637Z",
-  "expires_at": "2026-11-29T07:49:24.637Z",
+  "issued_at": "2026-11-29T08:22:12.552Z",
+  "expires_at": "2026-12-06T08:22:12.552Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 4,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "676422834a94eb94c33ece16511be92d2823c9494e6547060a085a1d3cadd6a0",
+  "signature": "43a07d9ee346423981388b17d3239985a6a7460878763c8226689d87f2ca6171",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-sys-03883"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4118454",
+  "certificate_id": "MN-SC-2026-0867862",
   "skill_id": "mn-real-agentcentralmcp",
   "skill_name": "agent-central-mcp",
-  "issued_at": "2026-11-22T07:55:18.454Z",
-  "expires_at": "2026-11-29T07:55:18.454Z",
+  "issued_at": "2026-11-29T08:27:47.862Z",
+  "expires_at": "2026-12-06T08:27:47.862Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "332c785e818c02d31ad5c83a00a44d06a60921fc8294849e18f7509cec012cb7",
+  "signature": "b35b1e5c88a26dbf5d87eab12bcdddbbc0e2038aabb4b6549f7d54bc78b25bbc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-agentcentralmcp"
 }

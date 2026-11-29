@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3821465",
+  "certificate_id": "MN-SC-2026-0581817",
   "skill_id": "mn-gen-08135",
   "skill_name": "travel-agent-mcp",
-  "issued_at": "2026-11-22T07:50:21.465Z",
-  "expires_at": "2026-11-29T07:50:21.465Z",
+  "issued_at": "2026-11-29T08:23:01.817Z",
+  "expires_at": "2026-12-06T08:23:01.817Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "06db741e8f6fff15b4fdec8d4be226e1f1a4f21a6adfa0e19cdd76b35d59da9d",
+  "signature": "6a4b2804fe4534c2788ce713e5d1f1def05c823af73283cab3c89f9e45d41ad3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-08135"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4190608",
+  "certificate_id": "MN-SC-2026-0940021",
   "skill_id": "mn-real-entiamcpserver",
   "skill_name": "entia-mcp-server",
-  "issued_at": "2026-11-22T07:56:30.608Z",
-  "expires_at": "2026-11-29T07:56:30.608Z",
+  "issued_at": "2026-11-29T08:29:00.021Z",
+  "expires_at": "2026-12-06T08:29:00.021Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ef731eaf5b45c85c20c91eab0a3a0734d7325489873532d36e645e3864875ca6",
+  "signature": "857b54f071b93734d46b83f5ca857711704b7b2fdf7599a0fd4f26e3004322e8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-entiamcpserver"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3951999",
+  "certificate_id": "MN-SC-2026-0709746",
   "skill_id": "mn-awmcp-mcpproxmox",
   "skill_name": "mcp-proxmox",
-  "issued_at": "2026-11-22T07:52:31.999Z",
-  "expires_at": "2026-11-29T07:52:31.999Z",
+  "issued_at": "2026-11-29T08:25:09.746Z",
+  "expires_at": "2026-12-06T08:25:09.746Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c082f2d3d2d0eead7d37be31136ecb4d2dfcfe4546bc48585b953404a4be221b",
+  "signature": "af3459ac914dad9590e399c9386a2973a4cb79c895d0df37a85cc41c990090f4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpproxmox"
 }

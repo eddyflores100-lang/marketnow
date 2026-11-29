@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3781764",
+  "certificate_id": "MN-SC-2026-0549156",
   "skill_id": "mn-gen-05295",
   "skill_name": "jira-mcp-server",
-  "issued_at": "2026-11-22T07:49:41.764Z",
-  "expires_at": "2026-11-29T07:49:41.764Z",
+  "issued_at": "2026-11-29T08:22:29.156Z",
+  "expires_at": "2026-12-06T08:22:29.156Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7a2a41c54d64b0aa589a4acacd8a29b87654b6bb089d82232e2703b85c27e60d",
+  "signature": "df1b2bf0b39d2960ff21ebf4d69c74224118124948d70759476bbd46d511bdce",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05295"
 }

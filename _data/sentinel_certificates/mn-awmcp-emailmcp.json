@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3999190",
+  "certificate_id": "MN-SC-2026-0755751",
   "skill_id": "mn-awmcp-emailmcp",
   "skill_name": "email-mcp",
-  "issued_at": "2026-11-22T07:53:19.190Z",
-  "expires_at": "2026-11-29T07:53:19.190Z",
+  "issued_at": "2026-11-29T08:25:55.751Z",
+  "expires_at": "2026-12-06T08:25:55.751Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2e92118a3623d05a7d8aa7212e7cf76a60090c6bff93ed1089eda1244f90682d",
+  "signature": "fe671d8a2e3487ca8c4600be13766edbd6203bedf0bfe9d79d4e9e028888d1b7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-emailmcp"
 }

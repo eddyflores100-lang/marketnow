@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3984623",
+  "certificate_id": "MN-SC-2026-0740393",
   "skill_id": "mn-awmcp-mcpsafelocalpythonex",
   "skill_name": "mcp_safe_local_python_executor",
-  "issued_at": "2026-11-22T07:53:04.623Z",
-  "expires_at": "2026-11-29T07:53:04.623Z",
+  "issued_at": "2026-11-29T08:25:40.393Z",
+  "expires_at": "2026-12-06T08:25:40.393Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "243991f801eac1b78983c8584c51c84e7d28d66398066fe5867fa2876497fd7f",
+  "signature": "6d00f8970bc029836cbc615e3a3c54f2ac9b240fe1a4921992641e551272c989",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpsafelocalpythonex"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4002553",
+  "certificate_id": "MN-SC-2026-0758226",
   "skill_id": "mn-awmcp-xtapdownmcp",
   "skill_name": "xtapdown-mcp",
-  "issued_at": "2026-11-22T07:53:22.553Z",
-  "expires_at": "2026-11-29T07:53:22.553Z",
+  "issued_at": "2026-11-29T08:25:58.226Z",
+  "expires_at": "2026-12-06T08:25:58.226Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "15c4be523317bdfe6bc7c5b32c9dd3c82f2794f5b9f181406cee54fd4181a25b",
+  "signature": "4cbf25876dff7657768bbb52603518ed2764c8646a0f4b7d2679eaeadb1b314a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-xtapdownmcp"
 }

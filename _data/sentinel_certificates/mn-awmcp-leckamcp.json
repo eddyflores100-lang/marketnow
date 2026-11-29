@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3927883",
+  "certificate_id": "MN-SC-2026-0682327",
   "skill_id": "mn-awmcp-leckamcp",
   "skill_name": "lecka-mcp",
-  "issued_at": "2026-11-22T07:52:07.883Z",
-  "expires_at": "2026-11-29T07:52:07.883Z",
+  "issued_at": "2026-11-29T08:24:42.327Z",
+  "expires_at": "2026-12-06T08:24:42.327Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "80a979496e572364d8af4df77aaad7d48198a1097aa5255e205e8d3ea5444f50",
+  "signature": "b87b964f6defebcef2d0d038d8b917ef50991fc712332fb92393b9db9565ee03",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-leckamcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3872960",
+  "certificate_id": "MN-SC-2026-0632561",
   "skill_id": "mn-gen-13783",
   "skill_name": "zendesk-mcp",
-  "issued_at": "2026-11-22T07:51:12.960Z",
-  "expires_at": "2026-11-29T07:51:12.960Z",
+  "issued_at": "2026-11-29T08:23:52.561Z",
+  "expires_at": "2026-12-06T08:23:52.561Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e277cbe52441619acb87ac02082a5e7e3577b45ddee6c0f3b7dc892a98a0602e",
+  "signature": "ec948daca0ecd50269bd4d397b812c35cb876269f8e0e281d481a918ed484ff6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13783"
 }

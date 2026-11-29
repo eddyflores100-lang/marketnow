@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3897531",
+  "certificate_id": "MN-SC-2026-0656097",
   "skill_id": "mn-awmcp-grokmcp",
   "skill_name": "Grok-MCP",
-  "issued_at": "2026-11-22T07:51:37.531Z",
-  "expires_at": "2026-11-29T07:51:37.531Z",
+  "issued_at": "2026-11-29T08:24:16.097Z",
+  "expires_at": "2026-12-06T08:24:16.097Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "424c7aaa9906fb2c135d54add3c1fe295d9d919aa39656c712ef48097eb7bfbf",
+  "signature": "15c6c06ff25b9390a6c26911f3f33e5f04a264b67ecf5d4ab95c00bfa7993fcf",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-grokmcp"
 }

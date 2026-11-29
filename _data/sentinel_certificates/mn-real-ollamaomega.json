@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4098343",
+  "certificate_id": "MN-SC-2026-0848257",
   "skill_id": "mn-real-ollamaomega",
   "skill_name": "Ollama-Omega",
-  "issued_at": "2026-11-22T07:54:58.343Z",
-  "expires_at": "2026-11-29T07:54:58.343Z",
+  "issued_at": "2026-11-29T08:27:28.257Z",
+  "expires_at": "2026-12-06T08:27:28.257Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4071a86cdb17d242db47ddf211802aea329347ece228e359d4148e863056f8fc",
+  "signature": "a481b209493bcd3d52694d91444f3da7942c1ac6c95d945649ddadb699449bc7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-ollamaomega"
 }

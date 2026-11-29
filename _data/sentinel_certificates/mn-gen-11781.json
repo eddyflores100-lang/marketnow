@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3852968",
+  "certificate_id": "MN-SC-2026-0613670",
   "skill_id": "mn-gen-11781",
   "skill_name": "SimBrief-MCPServer",
-  "issued_at": "2026-11-22T07:50:52.968Z",
-  "expires_at": "2026-11-29T07:50:52.968Z",
+  "issued_at": "2026-11-29T08:23:33.670Z",
+  "expires_at": "2026-12-06T08:23:33.670Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "44cf466772c0c3b1e22632af601388f94fcaa3150b4624064dc65690e9bb85dc",
+  "signature": "4fed815ef9a62aa6c4636b4ea4b953a412209145b3ba8894a6b69a11baa5fb58",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11781"
 }

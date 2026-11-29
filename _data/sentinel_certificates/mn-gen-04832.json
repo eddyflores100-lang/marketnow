@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3777669",
+  "certificate_id": "MN-SC-2026-0546080",
   "skill_id": "mn-gen-04832",
   "skill_name": "harvest-mcp-server",
-  "issued_at": "2026-11-22T07:49:37.669Z",
-  "expires_at": "2026-11-29T07:49:37.669Z",
+  "issued_at": "2026-11-29T08:22:26.080Z",
+  "expires_at": "2026-12-06T08:22:26.080Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "332baaa4fb792b895208ac44ea545888dd70f1691922807d969ebe1b994a60f8",
+  "signature": "f370a62cdd7f2de7f35443187c25e11e98264b3cd10cdadac5219cc51d75a11f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04832"
 }

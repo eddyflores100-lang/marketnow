@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4134807",
+  "certificate_id": "MN-SC-2026-0883716",
   "skill_id": "mn-real-koreanpulse",
   "skill_name": "koreanpulse",
-  "issued_at": "2026-11-22T07:55:34.807Z",
-  "expires_at": "2026-11-29T07:55:34.807Z",
+  "issued_at": "2026-11-29T08:28:03.716Z",
+  "expires_at": "2026-12-06T08:28:03.716Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4488d84b8eb1a2a5fafd72dc21670be589448185c9d20fc96b7577ce54e73bfe",
+  "signature": "c48df5bb773faf1bdc7b628d48b7a78753e22bdf1e7c0f11f9fcc354ae9528f1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-koreanpulse"
 }

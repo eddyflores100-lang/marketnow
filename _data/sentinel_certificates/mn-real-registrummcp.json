@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4179062",
+  "certificate_id": "MN-SC-2026-0924795",
   "skill_id": "mn-real-registrummcp",
   "skill_name": "registrum-mcp",
-  "issued_at": "2026-11-22T07:56:19.062Z",
-  "expires_at": "2026-11-29T07:56:19.062Z",
+  "issued_at": "2026-11-29T08:28:44.795Z",
+  "expires_at": "2026-12-06T08:28:44.795Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0d4028c5cda0a3292c17db13fcbe5faf3ac19f5f051859c501fbfd5b250921b7",
+  "signature": "f9ea7416d42e5d195a57af3e0004492732e121b1c0a80a60e42eead734d3fc36",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-registrummcp"
 }

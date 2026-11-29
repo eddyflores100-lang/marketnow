@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4153473",
+  "certificate_id": "MN-SC-2026-0901591",
   "skill_id": "mn-real-evmmcp",
   "skill_name": "evm-mcp",
-  "issued_at": "2026-11-22T07:55:53.473Z",
-  "expires_at": "2026-11-29T07:55:53.473Z",
+  "issued_at": "2026-11-29T08:28:21.591Z",
+  "expires_at": "2026-12-06T08:28:21.591Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4370d63353acd6f448ddd229e55aafd0ca4d6d86ab6df7f2ff6e64ea07ae8fbf",
+  "signature": "57fedf2a690abff7e7abbc4d8a792f4f215a0f9fdcec0a6e7c0a781f330fdc7f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-evmmcp"
 }

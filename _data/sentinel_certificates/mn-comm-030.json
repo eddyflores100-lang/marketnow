@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3875827",
+  "certificate_id": "MN-SC-2026-0635062",
   "skill_id": "mn-comm-030",
   "skill_name": "mcp-marketplace",
-  "issued_at": "2026-11-22T07:51:15.827Z",
-  "expires_at": "2026-11-29T07:51:15.827Z",
+  "issued_at": "2026-11-29T08:23:55.062Z",
+  "expires_at": "2026-12-06T08:23:55.062Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e368f2891847ff5953041e91045b78bd3a401f8191659279653979505373e48a",
+  "signature": "88061c6b0c3499dbae9e90c4b34026b1fd9d3aad27715e1cd1c39994496c099e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-comm-030"
 }

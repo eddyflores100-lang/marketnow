@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3890937",
+  "certificate_id": "MN-SC-2026-0647910",
   "skill_id": "mn-awmcp-depwire",
   "skill_name": "depwire",
-  "issued_at": "2026-11-22T07:51:30.937Z",
-  "expires_at": "2026-11-29T07:51:30.937Z",
+  "issued_at": "2026-11-29T08:24:07.910Z",
+  "expires_at": "2026-12-06T08:24:07.910Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e0e1b418e91e1ae6d60c41939f2c60e6ce74c4eb5a58556af77a15c49c3681ad",
+  "signature": "4fb083cc44f7cdb0bf7ef719b378486ab337ffeb5a54757b183be93e964456d6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-depwire"
 }

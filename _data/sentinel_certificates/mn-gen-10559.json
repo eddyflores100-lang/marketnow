@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3841093",
+  "certificate_id": "MN-SC-2026-0602500",
   "skill_id": "mn-gen-10559",
   "skill_name": "ai-polymarket-agent",
-  "issued_at": "2026-11-22T07:50:41.093Z",
-  "expires_at": "2026-11-29T07:50:41.093Z",
+  "issued_at": "2026-11-29T08:23:22.500Z",
+  "expires_at": "2026-12-06T08:23:22.500Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e54731fb3e17a877fd7edba7989d74f627aa5f1ccb1b04df8d097d20c673a3e8",
+  "signature": "47d91994ab6dc25c9dde30d946be5e50629838e5da3458b39f4d906dc50901d1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-10559"
 }

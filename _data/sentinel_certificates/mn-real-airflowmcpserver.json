@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4043751",
+  "certificate_id": "MN-SC-2026-0796682",
   "skill_id": "mn-real-airflowmcpserver",
   "skill_name": "airflow-mcp-server",
-  "issued_at": "2026-11-22T07:54:03.751Z",
-  "expires_at": "2026-11-29T07:54:03.751Z",
+  "issued_at": "2026-11-29T08:26:36.682Z",
+  "expires_at": "2026-12-06T08:26:36.682Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d955ee8f25a9df250236e8437ef156334ed5a243ace4a53b322cf75dd7562302",
+  "signature": "4f9811d79f19f6cda9266ad61d6fbb1b6e83a326db4dc4e4634757a896b4a015",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-airflowmcpserver"
 }

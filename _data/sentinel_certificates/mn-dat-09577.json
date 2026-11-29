@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3831877",
+  "certificate_id": "MN-SC-2026-0591969",
   "skill_id": "mn-dat-09577",
   "skill_name": "nocodb-mcp-server",
-  "issued_at": "2026-11-22T07:50:31.877Z",
-  "expires_at": "2026-11-29T07:50:31.877Z",
+  "issued_at": "2026-11-29T08:23:11.969Z",
+  "expires_at": "2026-12-06T08:23:11.969Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7de32864c417bbdafffb6efeb4ff3ad392a5fa5a7eda3217027720e14a45b7e4",
+  "signature": "3af6ab5a844783cc4a2b5d55b107bfa547a3d07dfd6287b4d4de0439bf14a42f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-dat-09577"
 }

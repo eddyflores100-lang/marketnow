@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3739361",
+  "certificate_id": "MN-SC-2026-0510637",
   "skill_id": "mn-gen-01668",
   "skill_name": "caldav-mcp",
-  "issued_at": "2026-11-22T07:48:59.361Z",
-  "expires_at": "2026-11-29T07:48:59.361Z",
+  "issued_at": "2026-11-29T08:21:50.637Z",
+  "expires_at": "2026-12-06T08:21:50.637Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1a544a1895ba42c787aa546c2f3f44f40dbf0e6535ff3f776c6a93441e3ae5f4",
+  "signature": "cb39c169f79901073d6d83ebc552b3eb04f38be72259e7e52e30bc5ab5428e2f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01668"
 }

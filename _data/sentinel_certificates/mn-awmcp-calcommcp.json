@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3999586",
+  "certificate_id": "MN-SC-2026-0756135",
   "skill_id": "mn-awmcp-calcommcp",
   "skill_name": "calcom-mcp",
-  "issued_at": "2026-11-22T07:53:19.586Z",
-  "expires_at": "2026-11-29T07:53:19.586Z",
+  "issued_at": "2026-11-29T08:25:56.135Z",
+  "expires_at": "2026-12-06T08:25:56.135Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e271cee3547fa35b8bc8aaf829d830c606dd469fe583304656e2861425f13cf8",
+  "signature": "296430288abeed7e40c45a4eb1a7bc1d77236bc1df57689e934468d04c1dac44",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-calcommcp"
 }

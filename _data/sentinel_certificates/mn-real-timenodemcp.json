@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4063033",
+  "certificate_id": "MN-SC-2026-0814809",
   "skill_id": "mn-real-timenodemcp",
   "skill_name": "time-node-mcp",
-  "issued_at": "2026-11-22T07:54:23.033Z",
-  "expires_at": "2026-11-29T07:54:23.033Z",
+  "issued_at": "2026-11-29T08:26:54.809Z",
+  "expires_at": "2026-12-06T08:26:54.809Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "49510629d89edf569e8263e325c846e0a83afe3d024b3b1a1ea3af57c894dd8c",
+  "signature": "37c6007968a60ec84111a0bacde5345a291053484601ac8997261c2ca4a20643",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-timenodemcp"
 }

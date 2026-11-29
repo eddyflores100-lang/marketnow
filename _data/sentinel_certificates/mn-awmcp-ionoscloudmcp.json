@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3957598",
+  "certificate_id": "MN-SC-2026-0714885",
   "skill_id": "mn-awmcp-ionoscloudmcp",
   "skill_name": "ionoscloud-mcp",
-  "issued_at": "2026-11-22T07:52:37.598Z",
-  "expires_at": "2026-11-29T07:52:37.598Z",
+  "issued_at": "2026-11-29T08:25:14.885Z",
+  "expires_at": "2026-12-06T08:25:14.885Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "27755c86eb6657f7eabc25abecae53e56bd39a69f8d8a5c9b166918da6e177b6",
+  "signature": "c00c9d54bb663a073dcede9f80d36bf302d55ddd37c6f2ca64a157574ae5fede",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-ionoscloudmcp"
 }

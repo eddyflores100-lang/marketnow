@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4178567",
+  "certificate_id": "MN-SC-2026-0924295",
   "skill_id": "mn-real-pixmcp",
   "skill_name": "pix-mcp",
-  "issued_at": "2026-11-22T07:56:18.567Z",
-  "expires_at": "2026-11-29T07:56:18.567Z",
+  "issued_at": "2026-11-29T08:28:44.295Z",
+  "expires_at": "2026-12-06T08:28:44.295Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5c7e4b3072c01bdecf1560c244bd00ffcd96a12371d67b57f42fb3b1ed663d27",
+  "signature": "9222208b4be60ec990f9e506aaa0e833c9d15655327c329907989aa9e268d641",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-pixmcp"
 }

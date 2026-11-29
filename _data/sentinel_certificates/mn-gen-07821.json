@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3818664",
+  "certificate_id": "MN-SC-2026-0579138",
   "skill_id": "mn-gen-07821",
   "skill_name": "mcp-server-taskwarrior",
-  "issued_at": "2026-11-22T07:50:18.664Z",
-  "expires_at": "2026-11-29T07:50:18.664Z",
+  "issued_at": "2026-11-29T08:22:59.138Z",
+  "expires_at": "2026-12-06T08:22:59.138Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "39576008c0f37560a2e07b025dc5c8eab007fc7a2c96f69806ce69775fbd2dac",
+  "signature": "17a69e22f67c1ed4356c6b49f12e3070a1a4238f8f144ba8c98e9cda5282d99d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07821"
 }

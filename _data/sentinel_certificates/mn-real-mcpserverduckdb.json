@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4030212",
+  "certificate_id": "MN-SC-2026-0784047",
   "skill_id": "mn-real-mcpserverduckdb",
   "skill_name": "mcp-server-duckdb",
-  "issued_at": "2026-11-22T07:53:50.212Z",
-  "expires_at": "2026-11-29T07:53:50.212Z",
+  "issued_at": "2026-11-29T08:26:24.047Z",
+  "expires_at": "2026-12-06T08:26:24.047Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2ce97429be5f5da42b60ea0e9f3bf4c66a31b6102ae4ae423b821e4e98bded00",
+  "signature": "f99a6b2acf7b100f215dbebbad0b614814f6541d88a5ac77f9de3f90ecc02ad7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpserverduckdb"
 }

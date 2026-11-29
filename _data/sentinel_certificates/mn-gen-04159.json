@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3768643",
+  "certificate_id": "MN-SC-2026-0536381",
   "skill_id": "mn-gen-04159",
   "skill_name": "forgejo-mcp",
-  "issued_at": "2026-11-22T07:49:28.643Z",
-  "expires_at": "2026-11-29T07:49:28.643Z",
+  "issued_at": "2026-11-29T08:22:16.381Z",
+  "expires_at": "2026-12-06T08:22:16.381Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c332cd48fb8a11be1be892e36a4b2c84ac85afefab2376f5fc6c5b9393ba4166",
+  "signature": "6d2a3fa2039bb3ffd9e8c211716920246af49f497127680828f31c17883be606",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04159"
 }

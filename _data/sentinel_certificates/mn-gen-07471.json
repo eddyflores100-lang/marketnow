@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3811966",
+  "certificate_id": "MN-SC-2026-0572669",
   "skill_id": "mn-gen-07471",
   "skill_name": "mcp-code-sanitizer",
-  "issued_at": "2026-11-22T07:50:11.966Z",
-  "expires_at": "2026-11-29T07:50:11.966Z",
+  "issued_at": "2026-11-29T08:22:52.669Z",
+  "expires_at": "2026-12-06T08:22:52.669Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dae28fca051597498c5f36953e3f90adaf16f57dddce0f6737b6c1432985c715",
+  "signature": "c2872a7be7d1daf0144b28b3ed177aabc61a714b6bf27df1a96edd5e2ecce662",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07471"
 }

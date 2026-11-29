@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4082407",
+  "certificate_id": "MN-SC-2026-0833097",
   "skill_id": "mn-real-tracemcp",
   "skill_name": "trace-mcp",
-  "issued_at": "2026-11-22T07:54:42.407Z",
-  "expires_at": "2026-11-29T07:54:42.407Z",
+  "issued_at": "2026-11-29T08:27:13.097Z",
+  "expires_at": "2026-12-06T08:27:13.097Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cf1b476d26b7ff1deb2095649e25d61190efc2c13e7dec0fbf14881f7c077552",
+  "signature": "71308964718666ac96ea218ca2aaa4ebecc72a6c5d17d05dc7c9005d676f1e2d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-tracemcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3976479",
+  "certificate_id": "MN-SC-2026-0733328",
   "skill_id": "mn-awmcp-mcpserverterminal",
   "skill_name": "mcp-server-terminal",
-  "issued_at": "2026-11-22T07:52:56.479Z",
-  "expires_at": "2026-11-29T07:52:56.479Z",
+  "issued_at": "2026-11-29T08:25:33.328Z",
+  "expires_at": "2026-12-06T08:25:33.328Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cc97a6a70c44e3cf52f285035c3a8e8408717bf5d96a67dfda71a92f72efefc2",
+  "signature": "67a54302c4725071775f89569f9003b6490d1e239bc41a1be993fa9465947848",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpserverterminal"
 }

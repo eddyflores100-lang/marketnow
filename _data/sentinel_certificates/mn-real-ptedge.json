@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4086757",
+  "certificate_id": "MN-SC-2026-0837326",
   "skill_id": "mn-real-ptedge",
   "skill_name": "pt-edge",
-  "issued_at": "2026-11-22T07:54:46.757Z",
-  "expires_at": "2026-11-29T07:54:46.757Z",
+  "issued_at": "2026-11-29T08:27:17.326Z",
+  "expires_at": "2026-12-06T08:27:17.326Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b5da2da92ec6f3d0c758226e32854b247a2317c8a33988f85f61019e0a8c6c53",
+  "signature": "10f4c60095f07e0a975d71b8906305620ec36099efe3a49d721207c53c45da3d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-ptedge"
 }

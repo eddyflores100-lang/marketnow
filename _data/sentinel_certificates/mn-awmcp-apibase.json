@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3905183",
+  "certificate_id": "MN-SC-2026-0663201",
   "skill_id": "mn-awmcp-apibase",
   "skill_name": "APIbase",
-  "issued_at": "2026-11-22T07:51:45.183Z",
-  "expires_at": "2026-11-29T07:51:45.183Z",
+  "issued_at": "2026-11-29T08:24:23.201Z",
+  "expires_at": "2026-12-06T08:24:23.201Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ce606772b06db20431c57971315fad5bad0536070f60f76638f24b25f54764e0",
+  "signature": "d914a2596fbfece36494f5269675d515cd0c1195d42a2a983e101dca15bf9da9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-apibase"
 }

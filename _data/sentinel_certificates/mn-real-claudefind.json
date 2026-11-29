@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4208225",
+  "certificate_id": "MN-SC-2026-0956668",
   "skill_id": "mn-real-claudefind",
   "skill_name": "claude-find",
-  "issued_at": "2026-11-22T07:56:48.225Z",
-  "expires_at": "2026-11-29T07:56:48.225Z",
+  "issued_at": "2026-11-29T08:29:16.668Z",
+  "expires_at": "2026-12-06T08:29:16.668Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b01ccbf58b5e925b0adb16cf014f4e28634052df177e38f863033ed19f65ebe0",
+  "signature": "bbfd6f2c5b1d637c758880b8633a4724ff34805d2525692dc2696fed8685dc01",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-claudefind"
 }

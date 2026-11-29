@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3927730",
+  "certificate_id": "MN-SC-2026-0682116",
   "skill_id": "mn-awmcp-medicalmcp",
   "skill_name": "medical-mcp",
-  "issued_at": "2026-11-22T07:52:07.730Z",
-  "expires_at": "2026-11-29T07:52:07.730Z",
+  "issued_at": "2026-11-29T08:24:42.116Z",
+  "expires_at": "2026-12-06T08:24:42.116Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ab4e99b094b67512da7b3f1f29eb36e74b53a3648cf146d45fa89ac34eee1a37",
+  "signature": "16a5d6870941b5e5e4639ac4d6084f847b39359a7394202bacad7224e46f4ac5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-medicalmcp"
 }

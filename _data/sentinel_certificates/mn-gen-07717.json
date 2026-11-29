@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3816323",
+  "certificate_id": "MN-SC-2026-0576950",
   "skill_id": "mn-gen-07717",
   "skill_name": "mcp-server-logs-sieve",
-  "issued_at": "2026-11-22T07:50:16.323Z",
-  "expires_at": "2026-11-29T07:50:16.323Z",
+  "issued_at": "2026-11-29T08:22:56.950Z",
+  "expires_at": "2026-12-06T08:22:56.950Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "740c17f93f32071637e2455d0f637643fa45c66e893e7867b452e8b21fd3caba",
+  "signature": "58243f8959a8c052c0be8cb4726ab4fcbdaadf9eef47e27bf1603f2c3738a8f7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07717"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3951742",
+  "certificate_id": "MN-SC-2026-0709514",
   "skill_id": "mn-awmcp-mcppfsense",
   "skill_name": "mcp-pfsense",
-  "issued_at": "2026-11-22T07:52:31.742Z",
-  "expires_at": "2026-11-29T07:52:31.742Z",
+  "issued_at": "2026-11-29T08:25:09.514Z",
+  "expires_at": "2026-12-06T08:25:09.514Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cec6df3dbc430dbc39d47aca1dea063bf0108f925cb957f16ec531920d2c2b1b",
+  "signature": "29bc0fb742e4fe2e93a00ecafe05e007b9a0b30ee9bea723a2150bde2a27b476",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcppfsense"
 }

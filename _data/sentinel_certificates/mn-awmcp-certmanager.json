@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3962188",
+  "certificate_id": "MN-SC-2026-0719514",
   "skill_id": "mn-awmcp-certmanager",
   "skill_name": "cert-manager",
-  "issued_at": "2026-11-22T07:52:42.188Z",
-  "expires_at": "2026-11-29T07:52:42.188Z",
+  "issued_at": "2026-11-29T08:25:19.514Z",
+  "expires_at": "2026-12-06T08:25:19.514Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a64cd1bdb50f4c6f6a19a96cf79a1345d6afb431b9c157fc5ca2047b8cc0f943",
+  "signature": "bc6c5c76537316db2b3669497997f9f78e92debeec17b0a289cb4aed71358557",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-certmanager"
 }

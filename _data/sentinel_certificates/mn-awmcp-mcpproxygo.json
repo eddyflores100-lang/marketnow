@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3902013",
+  "certificate_id": "MN-SC-2026-0660336",
   "skill_id": "mn-awmcp-mcpproxygo",
   "skill_name": "mcpproxy-go",
-  "issued_at": "2026-11-22T07:51:42.013Z",
-  "expires_at": "2026-11-29T07:51:42.013Z",
+  "issued_at": "2026-11-29T08:24:20.336Z",
+  "expires_at": "2026-12-06T08:24:20.336Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "59fe9d2d085a2bd074b19d80e4ca325cae3518e866ac802c1ed7c7a865625690",
+  "signature": "5cac0f3267c5e584d0eef9f1267f5642e539c155fe40faf5b9fc92d4d561d8e7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpproxygo"
 }

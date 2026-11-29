@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4182299",
+  "certificate_id": "MN-SC-2026-0932306",
   "skill_id": "mn-real-simplefunctionscli",
   "skill_name": "simplefunctions-cli",
-  "issued_at": "2026-11-22T07:56:22.299Z",
-  "expires_at": "2026-11-29T07:56:22.299Z",
+  "issued_at": "2026-11-29T08:28:52.306Z",
+  "expires_at": "2026-12-06T08:28:52.306Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "255d18829c441e14930e4a780e57c6967fdfdf023d42f2d870507879853d4e57",
+  "signature": "c7e55ed3bd415345601b12d19b9df9e7b30310cbfbad8dae3e9664d836c24651",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-simplefunctionscli"
 }

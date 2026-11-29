@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3751858",
+  "certificate_id": "MN-SC-2026-0520382",
   "skill_id": "mn-gen-02755",
   "skill_name": "context-sync",
-  "issued_at": "2026-11-22T07:49:11.858Z",
-  "expires_at": "2026-11-29T07:49:11.858Z",
+  "issued_at": "2026-11-29T08:22:00.382Z",
+  "expires_at": "2026-12-06T08:22:00.382Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "87cba1f83486d83a4ed4ec39ef45def272b6b59f38b62865d77c749f328850d4",
+  "signature": "d1ecf4af33494fc08dab7a564adcb863c3b862a4cd7025748e8aa357f1789da4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02755"
 }

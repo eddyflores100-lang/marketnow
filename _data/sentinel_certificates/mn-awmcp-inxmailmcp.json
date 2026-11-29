@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4006664",
+  "certificate_id": "MN-SC-2026-0761938",
   "skill_id": "mn-awmcp-inxmailmcp",
   "skill_name": "inxmail-mcp",
-  "issued_at": "2026-11-22T07:53:26.664Z",
-  "expires_at": "2026-11-29T07:53:26.664Z",
+  "issued_at": "2026-11-29T08:26:01.938Z",
+  "expires_at": "2026-12-06T08:26:01.938Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d54f12efa89eaf382447991b4e5d5c70a566cb0cf4e3ba05c3c6457dfd442772",
+  "signature": "3a93b42080fb18a8212fc45a89f4b2e1fb874c7b39cb51c1d3d1b748f1ede075",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-inxmailmcp"
 }

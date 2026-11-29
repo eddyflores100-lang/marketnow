@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3728203",
+  "certificate_id": "MN-SC-2026-0501161",
   "skill_id": "mn-gen-00863",
   "skill_name": "apollo-io-mcp",
-  "issued_at": "2026-11-22T07:48:48.203Z",
-  "expires_at": "2026-11-29T07:48:48.203Z",
+  "issued_at": "2026-11-29T08:21:41.161Z",
+  "expires_at": "2026-12-06T08:21:41.161Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8820f2d1a83e02c56e97c2eb8ebe0da143f2b2bb5a4635ba096e7892c52d5503",
+  "signature": "5dc80933b50a8ddf4a7f730c8422542b2404f0793dfd7bae8562cf99e3f9868c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00863"
 }

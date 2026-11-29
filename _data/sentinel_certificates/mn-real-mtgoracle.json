@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4195017",
+  "certificate_id": "MN-SC-2026-0944119",
   "skill_id": "mn-real-mtgoracle",
   "skill_name": "mtg-oracle",
-  "issued_at": "2026-11-22T07:56:35.017Z",
-  "expires_at": "2026-11-29T07:56:35.017Z",
+  "issued_at": "2026-11-29T08:29:04.119Z",
+  "expires_at": "2026-12-06T08:29:04.119Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "09f0e32016660268dc9cd1e02d9dce0ab67affb6aa99674478eb87752983d3b0",
+  "signature": "de01975689c12cb263a6cbc12b75bbb49f474458c8759b206b8ef5b68974a7e9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mtgoracle"
 }

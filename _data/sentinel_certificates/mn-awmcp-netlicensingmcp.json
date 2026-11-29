@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3958889",
+  "certificate_id": "MN-SC-2026-0716180",
   "skill_id": "mn-awmcp-netlicensingmcp",
   "skill_name": "NetLicensing-MCP",
-  "issued_at": "2026-11-22T07:52:38.889Z",
-  "expires_at": "2026-11-29T07:52:38.889Z",
+  "issued_at": "2026-11-29T08:25:16.180Z",
+  "expires_at": "2026-12-06T08:25:16.180Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ebce1345c9ec681a0bf46906fadd2573ccac87ba7066ffac31f8c5e82e81e2b0",
+  "signature": "ee4f9c294891664cb5d19e194b43760ad2a3ac6b5d2954b50666553389264413",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-netlicensingmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4207377",
+  "certificate_id": "MN-SC-2026-0956067",
   "skill_id": "mn-real-cachlymcp",
   "skill_name": "cachly-mcp",
-  "issued_at": "2026-11-22T07:56:47.377Z",
-  "expires_at": "2026-11-29T07:56:47.377Z",
+  "issued_at": "2026-11-29T08:29:16.067Z",
+  "expires_at": "2026-12-06T08:29:16.067Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "29e822cb66bb8fec093ebd7fa2919c899533a227c03ecd5650945fd5ae25f142",
+  "signature": "d415a28f09715e04d00f9266aedcf7474db6cf6881384666110cad778ae6c63b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cachlymcp"
 }

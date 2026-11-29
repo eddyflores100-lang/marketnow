@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4171209",
+  "certificate_id": "MN-SC-2026-0918181",
   "skill_id": "mn-real-t2000",
   "skill_name": "t2000",
-  "issued_at": "2026-11-22T07:56:11.209Z",
-  "expires_at": "2026-11-29T07:56:11.209Z",
+  "issued_at": "2026-11-29T08:28:38.181Z",
+  "expires_at": "2026-12-06T08:28:38.181Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e1e4078c8e605d3404080767258ed6f38536dd1b966ae034dda88680dbc25b95",
+  "signature": "e906d2756a7126161d391e3a0a265c4862da6e7b1b83de8cd2625852018cc17f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-t2000"
 }

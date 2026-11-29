@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4031819",
+  "certificate_id": "MN-SC-2026-0785400",
   "skill_id": "mn-real-mcpodbcserver",
   "skill_name": "mcp-odbc-server",
-  "issued_at": "2026-11-22T07:53:51.819Z",
-  "expires_at": "2026-11-29T07:53:51.819Z",
+  "issued_at": "2026-11-29T08:26:25.400Z",
+  "expires_at": "2026-12-06T08:26:25.400Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e05b487e05fa9b0e33c5aa5c1336b99111222f248a0207d974b90bcff83bab9f",
+  "signature": "0fbb886e69809f472b501cfbb0f3a57e5c8ecb863a2daf1aa580d8a28fcd251d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpodbcserver"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4130282",
+  "certificate_id": "MN-SC-2026-0879209",
   "skill_id": "mn-real-public",
   "skill_name": "public",
-  "issued_at": "2026-11-22T07:55:30.282Z",
-  "expires_at": "2026-11-29T07:55:30.282Z",
+  "issued_at": "2026-11-29T08:27:59.209Z",
+  "expires_at": "2026-12-06T08:27:59.209Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 0,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e5aacfc4cd84c9bef5ed890e2a131eeb98d65bec7a28ef952d37fa7eb057d898",
+  "signature": "96149a28d51ec42d5d3aabeb05269f8734cf18160dd79c6cd3ccf58815e60dba",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-public"
 }

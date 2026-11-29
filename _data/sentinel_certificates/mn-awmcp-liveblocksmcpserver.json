@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3959043",
+  "certificate_id": "MN-SC-2026-0716310",
   "skill_id": "mn-awmcp-liveblocksmcpserver",
   "skill_name": "liveblocks-mcp-server",
-  "issued_at": "2026-11-22T07:52:39.043Z",
-  "expires_at": "2026-11-29T07:52:39.043Z",
+  "issued_at": "2026-11-29T08:25:16.310Z",
+  "expires_at": "2026-12-06T08:25:16.310Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "60bbe2834bd3c47988ecb5e199872eca2f8b05af87b0858c4bf2311d2fa3b871",
+  "signature": "5ae731bb500908c0298e55bc405b32f5e7eac0359d75098032a5f0ce1d9a79bb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-liveblocksmcpserver"
 }

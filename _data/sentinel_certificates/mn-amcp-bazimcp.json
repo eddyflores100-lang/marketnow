@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3882376",
+  "certificate_id": "MN-SC-2026-0640947",
   "skill_id": "mn-amcp-bazimcp",
   "skill_name": "bazi-mcp",
-  "issued_at": "2026-11-22T07:51:22.376Z",
-  "expires_at": "2026-11-29T07:51:22.376Z",
+  "issued_at": "2026-11-29T08:24:00.947Z",
+  "expires_at": "2026-12-06T08:24:00.947Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "07a519e9d2f957766024a28dc29d1adb6c55e69f4831f3bf19ebe73b1023e04c",
+  "signature": "52c9e23ecfe61520c7f41b091ce78b40191a4c4f90bd884f493ffa591e9248b3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-amcp-bazimcp"
 }

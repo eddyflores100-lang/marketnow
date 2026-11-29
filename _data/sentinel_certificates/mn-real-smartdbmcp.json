@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4036243",
+  "certificate_id": "MN-SC-2026-0789688",
   "skill_id": "mn-real-smartdbmcp",
   "skill_name": "SmartDB_MCP",
-  "issued_at": "2026-11-22T07:53:56.243Z",
-  "expires_at": "2026-11-29T07:53:56.243Z",
+  "issued_at": "2026-11-29T08:26:29.688Z",
+  "expires_at": "2026-12-06T08:26:29.688Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fcd1991e4813e5f73b434bf8ff59f34aa2b345dcd436085e304ecab38c5172dc",
+  "signature": "ee0602795e845d9c26cb602b49fb4bdc20d070f10ff981023b7f56d0d0af5112",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-smartdbmcp"
 }

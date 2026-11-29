@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4103973",
+  "certificate_id": "MN-SC-2026-0853902",
   "skill_id": "mn-real-radar",
   "skill_name": "radar",
-  "issued_at": "2026-11-22T07:55:03.973Z",
-  "expires_at": "2026-11-29T07:55:03.973Z",
+  "issued_at": "2026-11-29T08:27:33.902Z",
+  "expires_at": "2026-12-06T08:27:33.902Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ffea6043d8bdd3bc01323ff3898d1c5ffcf35a6df6cdb26f74c4839786e52cda",
+  "signature": "51507a5d73a03ec2e004a083455ce19d43da3d3f1095e7640ab22ea37f581432",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-radar"
 }

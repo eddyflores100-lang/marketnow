@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3845405",
+  "certificate_id": "MN-SC-2026-0606614",
   "skill_id": "mn-gen-11102",
   "skill_name": "mcp-redis",
-  "issued_at": "2026-11-22T07:50:45.405Z",
-  "expires_at": "2026-11-29T07:50:45.405Z",
+  "issued_at": "2026-11-29T08:23:26.614Z",
+  "expires_at": "2026-12-06T08:23:26.614Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5e43bb32a26da1f3a1fe890f87995790fdf988f73021dbeaf8867708a2052075",
+  "signature": "476a76b8adb0f51084d92122778cb740bafcc45d37f756d7ab5b097b4f9be001",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11102"
 }

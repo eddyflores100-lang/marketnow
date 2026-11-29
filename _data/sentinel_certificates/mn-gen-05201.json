@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3779927",
+  "certificate_id": "MN-SC-2026-0548221",
   "skill_id": "mn-gen-05201",
   "skill_name": "simulator-mcp-server",
-  "issued_at": "2026-11-22T07:49:39.927Z",
-  "expires_at": "2026-11-29T07:49:39.927Z",
+  "issued_at": "2026-11-29T08:22:28.221Z",
+  "expires_at": "2026-12-06T08:22:28.221Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b7470cd8e6dff79e2a58220530695c476b3c5b8f38740a4ca2c90f18330e23d2",
+  "signature": "c2e5f07e38eaa9e9404bffae919199834ad01bfe507d89f4908edaa84cc1d201",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05201"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4114418",
+  "certificate_id": "MN-SC-2026-0864010",
   "skill_id": "mn-real-renounmcp",
   "skill_name": "renoun-mcp",
-  "issued_at": "2026-11-22T07:55:14.418Z",
-  "expires_at": "2026-11-29T07:55:14.418Z",
+  "issued_at": "2026-11-29T08:27:44.010Z",
+  "expires_at": "2026-12-06T08:27:44.010Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "41cd3d5ff24dd048bf1923ddc56084d16bd2f0d851de14c2bca0322ad5c8b4e0",
+  "signature": "d32ebc794c4132612479262aed787766d0f00d47a3edbe39330ec151744b529d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-renounmcp"
 }

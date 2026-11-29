@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3877142",
+  "certificate_id": "MN-SC-2026-0635694",
   "skill_id": "mn-soci-004",
   "skill_name": "facebook-mcp-server",
-  "issued_at": "2026-11-22T07:51:17.142Z",
-  "expires_at": "2026-11-29T07:51:17.142Z",
+  "issued_at": "2026-11-29T08:23:55.694Z",
+  "expires_at": "2026-12-06T08:23:55.694Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "26f564d2b8c1112a4c9385fa3007c6a03c10b5749a6625ce56b675a3db16ac05",
+  "signature": "1f6acdcf03909a5f94fdf81eff85b6e29bc51bf53cf48c5dda4fe135888c5e2f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-soci-004"
 }

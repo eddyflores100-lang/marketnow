@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3897253",
+  "certificate_id": "MN-SC-2026-0655836",
   "skill_id": "mn-awmcp-sylexsearch",
   "skill_name": "sylex-search",
-  "issued_at": "2026-11-22T07:51:37.253Z",
-  "expires_at": "2026-11-29T07:51:37.253Z",
+  "issued_at": "2026-11-29T08:24:15.836Z",
+  "expires_at": "2026-12-06T08:24:15.836Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "88c3afa6ce006cc64d230bfffa1d95fb10c02fbdee33cf93dcdd5e947ee6cd86",
+  "signature": "14fc69c15cd1d3ee156dec93558f39fd3135bbbfd9037e23faa3022f1be7ad92",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-sylexsearch"
 }

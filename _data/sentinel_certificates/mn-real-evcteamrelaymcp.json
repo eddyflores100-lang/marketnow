@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4213016",
+  "certificate_id": "MN-SC-2026-0961109",
   "skill_id": "mn-real-evcteamrelaymcp",
   "skill_name": "evc-team-relay-mcp",
-  "issued_at": "2026-11-22T07:56:53.016Z",
-  "expires_at": "2026-11-29T07:56:53.016Z",
+  "issued_at": "2026-11-29T08:29:21.109Z",
+  "expires_at": "2026-12-06T08:29:21.109Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6fd5d4f21363a7f7e9bbe0003677fe1368b02de8eba8076f9c75468b981f6d86",
+  "signature": "e058773adfe9eefc02d31ee664396e7e46decbd03004ab0576eaf586359d9cbe",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-evcteamrelaymcp"
 }

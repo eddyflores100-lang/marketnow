@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4188697",
+  "certificate_id": "MN-SC-2026-0938158",
   "skill_id": "mn-real-reputation",
   "skill_name": "reputation",
-  "issued_at": "2026-11-22T07:56:28.697Z",
-  "expires_at": "2026-11-29T07:56:28.697Z",
+  "issued_at": "2026-11-29T08:28:58.158Z",
+  "expires_at": "2026-12-06T08:28:58.158Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e631d033f34136c7925d02659bd1e3b74bcd1e4d670f5f036964a8dea7dcf1a1",
+  "signature": "d7ecb510e60280ac3bafbb6a12b18566d16e559b8d040e138ec070c9a0e0069c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-reputation"
 }

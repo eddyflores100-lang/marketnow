@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3773607",
+  "certificate_id": "MN-SC-2026-0542291",
   "skill_id": "mn-gen-04484",
   "skill_name": "git-insight-mcp",
-  "issued_at": "2026-11-22T07:49:33.607Z",
-  "expires_at": "2026-11-29T07:49:33.607Z",
+  "issued_at": "2026-11-29T08:22:22.291Z",
+  "expires_at": "2026-12-06T08:22:22.291Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0753ecad9375b601253e60dde59982e221617ca68e61023db8984e8c8927287f",
+  "signature": "dd91cc0ffe4108ce21e3f65781b386386ba4f524536b6ab81047f2d4fe1244a0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04484"
 }

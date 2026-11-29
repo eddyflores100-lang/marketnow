@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4127837",
+  "certificate_id": "MN-SC-2026-0876915",
   "skill_id": "mn-real-bizdays",
   "skill_name": "bizdays",
-  "issued_at": "2026-11-22T07:55:27.837Z",
-  "expires_at": "2026-11-29T07:55:27.837Z",
+  "issued_at": "2026-11-29T08:27:56.915Z",
+  "expires_at": "2026-12-06T08:27:56.915Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f32cb35e532d707429755a751695f78781b919a593ba775f64b2ea76d5b9df2a",
+  "signature": "d862dd603c796e7f2d0cbd9e990fd3c22dfbdb13f23e4defc8c3454dd6165c86",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-bizdays"
 }

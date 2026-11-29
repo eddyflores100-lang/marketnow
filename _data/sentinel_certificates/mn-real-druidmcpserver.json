@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4029433",
+  "certificate_id": "MN-SC-2026-0783313",
   "skill_id": "mn-real-druidmcpserver",
   "skill_name": "druid-mcp-server",
-  "issued_at": "2026-11-22T07:53:49.433Z",
-  "expires_at": "2026-11-29T07:53:49.433Z",
+  "issued_at": "2026-11-29T08:26:23.313Z",
+  "expires_at": "2026-12-06T08:26:23.313Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4d09beae6195817005da44c6ed52d4775b1d60d7321829bbd443a9b0eeaa6288",
+  "signature": "c48cf5a5b558fe609113e991f6d826e0ad17a24457b406d2275dc67f729a3f18",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-druidmcpserver"
 }

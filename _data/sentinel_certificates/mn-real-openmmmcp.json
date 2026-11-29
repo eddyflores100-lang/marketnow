@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4176898",
+  "certificate_id": "MN-SC-2026-0923180",
   "skill_id": "mn-real-openmmmcp",
   "skill_name": "openmm-mcp",
-  "issued_at": "2026-11-22T07:56:16.898Z",
-  "expires_at": "2026-11-29T07:56:16.898Z",
+  "issued_at": "2026-11-29T08:28:43.180Z",
+  "expires_at": "2026-12-06T08:28:43.180Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2c960283dc0643474c87daa7ee9bab3c5548dabd001d7a9b6fd916c007cedaeb",
+  "signature": "1a7369a326a8ff2067c4f14a1f55fa665f36a75e85df9bf85749be1541de2e38",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-openmmmcp"
 }

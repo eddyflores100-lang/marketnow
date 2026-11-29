@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4007329",
+  "certificate_id": "MN-SC-2026-0762542",
   "skill_id": "mn-awmcp-producthuntmcpserver",
   "skill_name": "producthunt-mcp-server",
-  "issued_at": "2026-11-22T07:53:27.329Z",
-  "expires_at": "2026-11-29T07:53:27.329Z",
+  "issued_at": "2026-11-29T08:26:02.542Z",
+  "expires_at": "2026-12-06T08:26:02.542Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c17fb1312a482c5b8f46aad6317f154418e69820e27a6a53e4aa85d2f74bc99c",
+  "signature": "9e68abc54ef3b720c19b5c4ec9f445f2505d18ebe07632320ba183fce16bc07a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-producthuntmcpserver"
 }

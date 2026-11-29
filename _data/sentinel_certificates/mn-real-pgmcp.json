@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4034081",
+  "certificate_id": "MN-SC-2026-0787496",
   "skill_id": "mn-real-pgmcp",
   "skill_name": "pgmcp",
-  "issued_at": "2026-11-22T07:53:54.081Z",
-  "expires_at": "2026-11-29T07:53:54.081Z",
+  "issued_at": "2026-11-29T08:26:27.496Z",
+  "expires_at": "2026-12-06T08:26:27.496Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "022248d71138f398efc12bc4efcae05f654a4604456decb11e2602d917ccbc1a",
+  "signature": "3bfe5558772b42db97d030ba60ea54ca872e1d18f483bb425532e5c0083831e2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-pgmcp"
 }

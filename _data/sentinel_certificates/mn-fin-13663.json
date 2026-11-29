@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3872695",
+  "certificate_id": "MN-SC-2026-0632278",
   "skill_id": "mn-fin-13663",
   "skill_name": "yahoo-finance-mcp",
-  "issued_at": "2026-11-22T07:51:12.695Z",
-  "expires_at": "2026-11-29T07:51:12.695Z",
+  "issued_at": "2026-11-29T08:23:52.278Z",
+  "expires_at": "2026-12-06T08:23:52.278Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ab61930d14dc82a0203009744d6d7798fa6a1c6ac54d3d284fdde2ed939197d0",
+  "signature": "714b22f559c78745aefbd1807833e6831fa4fb4ae29ea7c69a8c9149ec300df9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-fin-13663"
 }

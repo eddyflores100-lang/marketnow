@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4104346",
+  "certificate_id": "MN-SC-2026-0854273",
   "skill_id": "mn-real-perfettomcprs",
   "skill_name": "perfetto-mcp-rs",
-  "issued_at": "2026-11-22T07:55:04.346Z",
-  "expires_at": "2026-11-29T07:55:04.346Z",
+  "issued_at": "2026-11-29T08:27:34.273Z",
+  "expires_at": "2026-12-06T08:27:34.273Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "019d4ffa17c83bc01f95daf0b38b994b682db5ef0f97bcb35171f21936243549",
+  "signature": "17cea855e37cdd273cc3cdd21e3c710dbab532b934adb429c6f5a979703ce248",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-perfettomcprs"
 }

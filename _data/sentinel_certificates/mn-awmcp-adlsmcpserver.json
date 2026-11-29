@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3954589",
+  "certificate_id": "MN-SC-2026-0712141",
   "skill_id": "mn-awmcp-adlsmcpserver",
   "skill_name": "adls-mcp-server",
-  "issued_at": "2026-11-22T07:52:34.589Z",
-  "expires_at": "2026-11-29T07:52:34.589Z",
+  "issued_at": "2026-11-29T08:25:12.141Z",
+  "expires_at": "2026-12-06T08:25:12.141Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "eb36a0f831e7f5b206eecd2fa8286830876605f87d97c4569db861b977d2ca32",
+  "signature": "981ad837209cf9757a96a36d606ac8d19bf0e631d41a3b1b873db93d6291da10",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-adlsmcpserver"
 }

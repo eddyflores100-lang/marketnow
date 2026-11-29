@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3865155",
+  "certificate_id": "MN-SC-2026-0625041",
   "skill_id": "mn-gen-12968",
   "skill_name": "unified-diff-mcp",
-  "issued_at": "2026-11-22T07:51:05.155Z",
-  "expires_at": "2026-11-29T07:51:05.155Z",
+  "issued_at": "2026-11-29T08:23:45.041Z",
+  "expires_at": "2026-12-06T08:23:45.041Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "960473a3638c89896da3ea13c44ae79226122885bb18d0d610079678e061b209",
+  "signature": "ca905975dac8fc06161d18b2fff4e5e09f0c8fcb5ca4b43ec877dc6b38bb7d96",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12968"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3967520",
+  "certificate_id": "MN-SC-2026-0724602",
   "skill_id": "mn-awmcp-booksmcpserver",
   "skill_name": "books-mcp-server",
-  "issued_at": "2026-11-22T07:52:47.520Z",
-  "expires_at": "2026-11-29T07:52:47.520Z",
+  "issued_at": "2026-11-29T08:25:24.602Z",
+  "expires_at": "2026-12-06T08:25:24.602Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ee9b7e094ed1f7c270fd0f7feebbaed719c7d75c617bb4f7fe989a553fc6cf15",
+  "signature": "53db9224163982ea36b0d39c78e94a5f6492032af7492c8da138faa7a5cb7e14",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-booksmcpserver"
 }

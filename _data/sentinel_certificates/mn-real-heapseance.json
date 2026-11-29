@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4091263",
+  "certificate_id": "MN-SC-2026-0841802",
   "skill_id": "mn-real-heapseance",
   "skill_name": "heap-seance",
-  "issued_at": "2026-11-22T07:54:51.263Z",
-  "expires_at": "2026-11-29T07:54:51.263Z",
+  "issued_at": "2026-11-29T08:27:21.802Z",
+  "expires_at": "2026-12-06T08:27:21.802Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "78711944c78d5904a49ed9a686c54a26583af8b373d3a7694d3f618e9177cc31",
+  "signature": "f8d54d395ed0c29671b81066dd0d66b4399a7f14abde26943c400078ea212f92",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-heapseance"
 }

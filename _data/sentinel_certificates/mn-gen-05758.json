@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3788802",
+  "certificate_id": "MN-SC-2026-0554874",
   "skill_id": "mn-gen-05758",
   "skill_name": "linear-mcp-server",
-  "issued_at": "2026-11-22T07:49:48.802Z",
-  "expires_at": "2026-11-29T07:49:48.802Z",
+  "issued_at": "2026-11-29T08:22:34.874Z",
+  "expires_at": "2026-12-06T08:22:34.874Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a96c64e3ad3c91920e925debb8adb81413b6a41b1429f74d46d0b307900b1d43",
+  "signature": "8f53b0b20a915d6a84f15244ec5017e5a5863debfce3ee2a5c73817d704961e1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05758"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3779511",
+  "certificate_id": "MN-SC-2026-0547849",
   "skill_id": "mn-gen-05177",
   "skill_name": "intervals-mcp-server",
-  "issued_at": "2026-11-22T07:49:39.511Z",
-  "expires_at": "2026-11-29T07:49:39.511Z",
+  "issued_at": "2026-11-29T08:22:27.849Z",
+  "expires_at": "2026-12-06T08:22:27.849Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3cf935c923831f06b137122209bf078c628e88451f6316770bdd478291328fb2",
+  "signature": "b725af78e5fe36f7e8b980916119c4530ea3ed7f5319575969c79d3785ae4e8b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05177"
 }

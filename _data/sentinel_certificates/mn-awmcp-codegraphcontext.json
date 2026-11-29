@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3987534",
+  "certificate_id": "MN-SC-2026-0743388",
   "skill_id": "mn-awmcp-codegraphcontext",
   "skill_name": "CodeGraphContext",
-  "issued_at": "2026-11-22T07:53:07.534Z",
-  "expires_at": "2026-11-29T07:53:07.534Z",
+  "issued_at": "2026-11-29T08:25:43.388Z",
+  "expires_at": "2026-12-06T08:25:43.388Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e3790ae1489355ad276915febe5511fe74d7b878958eca5bbc98401a957f0957",
+  "signature": "317b5aa6f633c78467feb38922936ae97aa9bf745bc9753cab7a28592cae7e98",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-codegraphcontext"
 }

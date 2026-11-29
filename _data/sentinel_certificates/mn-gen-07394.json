@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3811235",
+  "certificate_id": "MN-SC-2026-0572005",
   "skill_id": "mn-gen-07394",
   "skill_name": "mcp-read-website-fast",
-  "issued_at": "2026-11-22T07:50:11.235Z",
-  "expires_at": "2026-11-29T07:50:11.235Z",
+  "issued_at": "2026-11-29T08:22:52.005Z",
+  "expires_at": "2026-12-06T08:22:52.005Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f9f3977b933f5dc1d330ff4ab3a652099ad87d6e24f35bf6a4bdebaf5daa711c",
+  "signature": "bd5b8f5392ae1529f6d61586b7e28e497655e7bee788d37b7ddc4affa70aa074",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07394"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3723732",
+  "certificate_id": "MN-SC-2026-0497360",
   "skill_id": "mn-gen-00408",
   "skill_name": "agentpay-vn",
-  "issued_at": "2026-11-22T07:48:43.732Z",
-  "expires_at": "2026-11-29T07:48:43.732Z",
+  "issued_at": "2026-11-29T08:21:37.360Z",
+  "expires_at": "2026-12-06T08:21:37.360Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "de79485c942ea666d984ed752983da75e18017166300e1b109471c050372e906",
+  "signature": "c7408428e0f1074671c628cde20d184c8d57bc10c3a54618b3c71e3770a3f7ee",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00408"
 }

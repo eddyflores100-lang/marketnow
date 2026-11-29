@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3793596",
+  "certificate_id": "MN-SC-2026-0558972",
   "skill_id": "mn-gen-06260",
   "skill_name": "mcp-audit",
-  "issued_at": "2026-11-22T07:49:53.596Z",
-  "expires_at": "2026-11-29T07:49:53.596Z",
+  "issued_at": "2026-11-29T08:22:38.972Z",
+  "expires_at": "2026-12-06T08:22:38.972Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fd8364533f1a71c7e0c383a410d2b30b4ca69c167fab760a73bef2105d2f68f6",
+  "signature": "5ffa31b011eb56b6dad20c0a2adda26cc155cea6c956b0641fbb4c7e4b08101d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06260"
 }

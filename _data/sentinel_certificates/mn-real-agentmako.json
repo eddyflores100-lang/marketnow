@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4047968",
+  "certificate_id": "MN-SC-2026-0800772",
   "skill_id": "mn-real-agentmako",
   "skill_name": "agentmako",
-  "issued_at": "2026-11-22T07:54:07.968Z",
-  "expires_at": "2026-11-29T07:54:07.968Z",
+  "issued_at": "2026-11-29T08:26:40.772Z",
+  "expires_at": "2026-12-06T08:26:40.772Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "eaf7b4c56821b8a78553a6cf61e58a58015aabfea203e47fe20c9d0050892728",
+  "signature": "c0b7dfc0f76151e209e7e6d510f09779e3b4b569e72243092cdf2d3db705ca64",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-agentmako"
 }

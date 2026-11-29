@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3948477",
+  "certificate_id": "MN-SC-2026-0706325",
   "skill_id": "mn-awmcp-siteshotmcp",
   "skill_name": "site-shot-mcp",
-  "issued_at": "2026-11-22T07:52:28.477Z",
-  "expires_at": "2026-11-29T07:52:28.477Z",
+  "issued_at": "2026-11-29T08:25:06.325Z",
+  "expires_at": "2026-12-06T08:25:06.325Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4c02ec44cea17fa0049747a2d1ec5fd1bf4eadd5ddd1fe49b73e64ead29e66eb",
+  "signature": "fa41e4b1942ddec86778299de5ae93ba108af5a231f96e8a80b0e93dee3626bb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-siteshotmcp"
 }

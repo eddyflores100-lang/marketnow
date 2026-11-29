@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4056332",
+  "certificate_id": "MN-SC-2026-0808580",
   "skill_id": "mn-real-fastmcpsonarqubemetr",
   "skill_name": "fastmcp-sonarqube-metrics",
-  "issued_at": "2026-11-22T07:54:16.332Z",
-  "expires_at": "2026-11-29T07:54:16.332Z",
+  "issued_at": "2026-11-29T08:26:48.580Z",
+  "expires_at": "2026-12-06T08:26:48.580Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3e9bab7f6af8fc88936cc21b5b593e9dcf6164e02ad2853254ecb952460a5143",
+  "signature": "441cb467add6aae98c91fe7c732598c3bce88b4e2ec8e00c9093a6c9db1546c9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-fastmcpsonarqubemetr"
 }

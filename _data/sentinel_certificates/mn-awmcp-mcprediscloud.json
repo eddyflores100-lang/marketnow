@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3963541",
+  "certificate_id": "MN-SC-2026-0720868",
   "skill_id": "mn-awmcp-mcprediscloud",
   "skill_name": "mcp-redis-cloud",
-  "issued_at": "2026-11-22T07:52:43.541Z",
-  "expires_at": "2026-11-29T07:52:43.541Z",
+  "issued_at": "2026-11-29T08:25:20.868Z",
+  "expires_at": "2026-12-06T08:25:20.868Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8d1f87acd0e47fcb055594c344db6df0363029ef2cba8e6e97f8783977524df8",
+  "signature": "c3179521891229ad2ee7e88af03e4ec4e808b9f6a5c5e9d22b49f7f4dbef06ae",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcprediscloud"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3939060",
+  "certificate_id": "MN-SC-2026-0697258",
   "skill_id": "mn-awmcp-zenmcp",
   "skill_name": "zen-mcp",
-  "issued_at": "2026-11-22T07:52:19.060Z",
-  "expires_at": "2026-11-29T07:52:19.060Z",
+  "issued_at": "2026-11-29T08:24:57.258Z",
+  "expires_at": "2026-12-06T08:24:57.258Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "87c4a2687ec0a7869980d0f0ba395f12d65fd16f992c1feb32fb827e11436d57",
+  "signature": "ffd292ee11a69325ba7e0c46d1321d6cad55ded1085ebdef763fd96fb4022d6c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-zenmcp"
 }

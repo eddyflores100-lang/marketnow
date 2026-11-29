@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4202953",
+  "certificate_id": "MN-SC-2026-0951698",
   "skill_id": "mn-real-nocturnusai",
   "skill_name": "nocturnusai",
-  "issued_at": "2026-11-22T07:56:42.953Z",
-  "expires_at": "2026-11-29T07:56:42.953Z",
+  "issued_at": "2026-11-29T08:29:11.698Z",
+  "expires_at": "2026-12-06T08:29:11.698Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fd96de45c6683ae007ab59f6d19b57a27017e077de5531afe459a1dfaf93d635",
+  "signature": "5f85f7173a2563621cb48df5c12877193196d0b9c2a90a8dff5a58686be1320f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-nocturnusai"
 }

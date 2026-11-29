@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3940276",
+  "certificate_id": "MN-SC-2026-0698429",
   "skill_id": "mn-awmcp-tap",
   "skill_name": "tap",
-  "issued_at": "2026-11-22T07:52:20.276Z",
-  "expires_at": "2026-11-29T07:52:20.276Z",
+  "issued_at": "2026-11-29T08:24:58.429Z",
+  "expires_at": "2026-12-06T08:24:58.429Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ab5ce17cff1a1d37e8298f9946c7aa1f12adb4d2685e692603c76b3175026706",
+  "signature": "8145a16a4d75cc524e1bcfe13c1d392062a6a9c5d45031e9d2f983e46e3c6e6c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-tap"
 }

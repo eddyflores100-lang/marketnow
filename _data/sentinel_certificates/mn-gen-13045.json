@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3865549",
+  "certificate_id": "MN-SC-2026-0625444",
   "skill_id": "mn-gen-13045",
   "skill_name": "unsplash-mcp-server",
-  "issued_at": "2026-11-22T07:51:05.549Z",
-  "expires_at": "2026-11-29T07:51:05.549Z",
+  "issued_at": "2026-11-29T08:23:45.444Z",
+  "expires_at": "2026-12-06T08:23:45.444Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "022206ac038a60907980da46b10a5c1c0901bea9e335d272c7bd39fbe26b2836",
+  "signature": "eea6e28195b79f53a7e30a385d2963c1feac78c14bff7bcc9f6b15a118c3be47",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13045"
 }

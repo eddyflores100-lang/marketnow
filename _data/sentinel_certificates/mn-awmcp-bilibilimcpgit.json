@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3949541",
+  "certificate_id": "MN-SC-2026-0707372",
   "skill_id": "mn-awmcp-bilibilimcpgit",
   "skill_name": "bilibili-mcp.git",
-  "issued_at": "2026-11-22T07:52:29.541Z",
-  "expires_at": "2026-11-29T07:52:29.541Z",
+  "issued_at": "2026-11-29T08:25:07.372Z",
+  "expires_at": "2026-12-06T08:25:07.372Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "591cd8df5c401a2be4c472695bfb37081d13417970acf2316262dc1f79235beb",
+  "signature": "9d48572e488243b62d497dbe4f707e7d1ee35de2133db5c5fd8329f2bf4dd58b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-bilibilimcpgit"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4042544",
+  "certificate_id": "MN-SC-2026-0795480",
   "skill_id": "mn-real-mrcdata",
   "skill_name": "mrc-data",
-  "issued_at": "2026-11-22T07:54:02.544Z",
-  "expires_at": "2026-11-29T07:54:02.544Z",
+  "issued_at": "2026-11-29T08:26:35.480Z",
+  "expires_at": "2026-12-06T08:26:35.480Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f396d253696630ee7b803f964b57b52ea3d0fc60ee92a67ee1ef62f111277df0",
+  "signature": "c2ed9d8f95ce48ea395f01e6aca8b51fab36f44dd44f6b58cbe054f406bb9f76",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mrcdata"
 }

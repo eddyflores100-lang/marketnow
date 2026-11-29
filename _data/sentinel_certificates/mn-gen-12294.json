@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3857091",
+  "certificate_id": "MN-SC-2026-0617633",
   "skill_id": "mn-gen-12294",
   "skill_name": "SunoMCP",
-  "issued_at": "2026-11-22T07:50:57.091Z",
-  "expires_at": "2026-11-29T07:50:57.091Z",
+  "issued_at": "2026-11-29T08:23:37.633Z",
+  "expires_at": "2026-12-06T08:23:37.633Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "316a1e16171137e6e9b105c71aa1c9467e19f422d88fb3da5f7009ebab0dc22c",
+  "signature": "40302e2675696169a87a0945b2b75e7fdc440a16c2b1adcd02038eee3cf1729c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12294"
 }

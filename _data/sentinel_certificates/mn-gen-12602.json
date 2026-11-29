@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3859805",
+  "certificate_id": "MN-SC-2026-0620110",
   "skill_id": "mn-gen-12602",
   "skill_name": "mcp-server-thehive",
-  "issued_at": "2026-11-22T07:50:59.805Z",
-  "expires_at": "2026-11-29T07:50:59.805Z",
+  "issued_at": "2026-11-29T08:23:40.110Z",
+  "expires_at": "2026-12-06T08:23:40.110Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "36b156169afcbc7e4b2649344e7efd1d5c97f17c097ededb47186af64902c1ef",
+  "signature": "bf0ab4ca61f233424448855175c1226e2240617d61dfa6c788fad2e8197318eb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12602"
 }

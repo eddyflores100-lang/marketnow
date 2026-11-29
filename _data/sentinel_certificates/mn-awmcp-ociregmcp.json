@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3966462",
+  "certificate_id": "MN-SC-2026-0723605",
   "skill_id": "mn-awmcp-ociregmcp",
   "skill_name": "ocireg-mcp",
-  "issued_at": "2026-11-22T07:52:46.462Z",
-  "expires_at": "2026-11-29T07:52:46.462Z",
+  "issued_at": "2026-11-29T08:25:23.605Z",
+  "expires_at": "2026-12-06T08:25:23.605Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "260971c50c02e22f63bfc930680217f3e9563e9cdc226ad4a8c8ad55f4e73f0e",
+  "signature": "8c292d3fc34b2235e517ab6f5564fa4d1131e1fc3a8ffcd0f1ebaa167728ac4e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-ociregmcp"
 }

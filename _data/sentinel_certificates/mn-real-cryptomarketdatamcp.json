@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4128516",
+  "certificate_id": "MN-SC-2026-0877523",
   "skill_id": "mn-real-cryptomarketdatamcp",
   "skill_name": "crypto-market-data-mcp",
-  "issued_at": "2026-11-22T07:55:28.516Z",
-  "expires_at": "2026-11-29T07:55:28.516Z",
+  "issued_at": "2026-11-29T08:27:57.523Z",
+  "expires_at": "2026-12-06T08:27:57.523Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9b22f412dd4547bcd5031b825985aa5494a913e51454409b06ee0599af17119a",
+  "signature": "7a492b4ae831ff9b54e2a27fa55b60ed53bee83665724d440d4f1e626bbf4427",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cryptomarketdatamcp"
 }

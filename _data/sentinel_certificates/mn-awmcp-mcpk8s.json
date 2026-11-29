@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3965097",
+  "certificate_id": "MN-SC-2026-0722299",
   "skill_id": "mn-awmcp-mcpk8s",
   "skill_name": "mcp-k8s",
-  "issued_at": "2026-11-22T07:52:45.097Z",
-  "expires_at": "2026-11-29T07:52:45.097Z",
+  "issued_at": "2026-11-29T08:25:22.299Z",
+  "expires_at": "2026-12-06T08:25:22.299Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ce98e2925a08002188a6a08f4126cb9acee0dd31e78f8f16ee232130bc6b1c4c",
+  "signature": "1d2ff9e31b25848b9c19a88fe38baed03b65985a8bb731ab02c19927a3a13f2d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpk8s"
 }

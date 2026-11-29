@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4181125",
+  "certificate_id": "MN-SC-2026-0931270",
   "skill_id": "mn-real-sievemcp",
   "skill_name": "sieve-mcp",
-  "issued_at": "2026-11-22T07:56:21.125Z",
-  "expires_at": "2026-11-29T07:56:21.125Z",
+  "issued_at": "2026-11-29T08:28:51.270Z",
+  "expires_at": "2026-12-06T08:28:51.270Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0528937ffbdacc27c66ed7780426c25d415f8ade61db3590dce2094318f2e6eb",
+  "signature": "8f953d5ab829dfd87f1586eb793b486a7b30ffd51941666d644251996f4b172f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-sievemcp"
 }

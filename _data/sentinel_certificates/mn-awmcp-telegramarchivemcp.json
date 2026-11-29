@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4003142",
+  "certificate_id": "MN-SC-2026-0758732",
   "skill_id": "mn-awmcp-telegramarchivemcp",
   "skill_name": "telegram-archive-mcp",
-  "issued_at": "2026-11-22T07:53:23.142Z",
-  "expires_at": "2026-11-29T07:53:23.142Z",
+  "issued_at": "2026-11-29T08:25:58.732Z",
+  "expires_at": "2026-12-06T08:25:58.732Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5299543fb6891b96dec846cc036161fb509e97205c3c4aa28bba81bceb7652bc",
+  "signature": "a0e1f183768d8ffc6f0b7f3642f0890126a5c7a77729b1feedfc4b1d6a081e14",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-telegramarchivemcp"
 }

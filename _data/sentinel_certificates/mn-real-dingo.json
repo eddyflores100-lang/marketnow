@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4111081",
+  "certificate_id": "MN-SC-2026-0860541",
   "skill_id": "mn-real-dingo",
   "skill_name": "dingo",
-  "issued_at": "2026-11-22T07:55:11.081Z",
-  "expires_at": "2026-11-29T07:55:11.081Z",
+  "issued_at": "2026-11-29T08:27:40.541Z",
+  "expires_at": "2026-12-06T08:27:40.541Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "af1a0808cf0cb08b6c18ad8bfe58433098b3f4110b8bdf0520c02fe079ddfc67",
+  "signature": "a55d2b0b2fa188b857045dba2bb3f415311b72df453218ec0382a395ebab3c38",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-dingo"
 }

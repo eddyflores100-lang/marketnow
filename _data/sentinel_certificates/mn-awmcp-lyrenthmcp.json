@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3942745",
+  "certificate_id": "MN-SC-2026-0700693",
   "skill_id": "mn-awmcp-lyrenthmcp",
   "skill_name": "lyrenth-mcp",
-  "issued_at": "2026-11-22T07:52:22.745Z",
-  "expires_at": "2026-11-29T07:52:22.745Z",
+  "issued_at": "2026-11-29T08:25:00.693Z",
+  "expires_at": "2026-12-06T08:25:00.693Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a5170ef4c30e0d027382576c41aa5744388f6bcbe442cc66ad723adac1a5e859",
+  "signature": "cdef79513484c883723afab7e3197bdf44400dc521727843b44e46884b07377f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-lyrenthmcp"
 }

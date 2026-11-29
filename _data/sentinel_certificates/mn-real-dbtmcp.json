@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4040618",
+  "certificate_id": "MN-SC-2026-0793881",
   "skill_id": "mn-real-dbtmcp",
   "skill_name": "dbt-mcp",
-  "issued_at": "2026-11-22T07:54:00.618Z",
-  "expires_at": "2026-11-29T07:54:00.618Z",
+  "issued_at": "2026-11-29T08:26:33.881Z",
+  "expires_at": "2026-12-06T08:26:33.881Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f0e88024967d9ffcf4fdd1decb2ba69091a1024e4b3ff31cd6e887e415776b3a",
+  "signature": "ae490e09d2e19213dcf36f1398e8cc308aaaed2834f6884bc50640dc1404f29a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-dbtmcp"
 }

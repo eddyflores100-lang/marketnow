@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3970486",
+  "certificate_id": "MN-SC-2026-0727502",
   "skill_id": "mn-awmcp-pistonmcp",
   "skill_name": "piston-mcp",
-  "issued_at": "2026-11-22T07:52:50.486Z",
-  "expires_at": "2026-11-29T07:52:50.486Z",
+  "issued_at": "2026-11-29T08:25:27.502Z",
+  "expires_at": "2026-12-06T08:25:27.502Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f0b14f1210a14836d26f6b0421d01850afa2438d2a1b46f3d42f841954046e2f",
+  "signature": "0c29d4e90fefb5235e1f740951bb7484626d731338218ecfcd829933e077d7ad",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-pistonmcp"
 }

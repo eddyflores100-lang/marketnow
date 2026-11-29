@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4201620",
+  "certificate_id": "MN-SC-2026-0950520",
   "skill_id": "mn-real-vmem",
   "skill_name": "vMem",
-  "issued_at": "2026-11-22T07:56:41.620Z",
-  "expires_at": "2026-11-29T07:56:41.620Z",
+  "issued_at": "2026-11-29T08:29:10.520Z",
+  "expires_at": "2026-12-06T08:29:10.520Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1d800ec154288c6951b6cb3b868fa69ba10d90176d2991d3d70fd76a3719d8e1",
+  "signature": "c20d7e1770c504ea015d3f8161e473e6e398c5c294516d57a91ad232773599b8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-vmem"
 }

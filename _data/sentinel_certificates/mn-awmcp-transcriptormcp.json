@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3941316",
+  "certificate_id": "MN-SC-2026-0699359",
   "skill_id": "mn-awmcp-transcriptormcp",
   "skill_name": "transcriptor-mcp",
-  "issued_at": "2026-11-22T07:52:21.316Z",
-  "expires_at": "2026-11-29T07:52:21.316Z",
+  "issued_at": "2026-11-29T08:24:59.359Z",
+  "expires_at": "2026-12-06T08:24:59.359Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e22f6102f6dbeab05b4b1fb70aeba975150a88bb5334b0b8ef59b9ead5b975b3",
+  "signature": "e3adcf07ad98d02503facbd5ca05dd1626f2002402150cb6fe59b627cdf66311",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-transcriptormcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4003615",
+  "certificate_id": "MN-SC-2026-0759137",
   "skill_id": "mn-awmcp-signalmcp",
   "skill_name": "signal-mcp",
-  "issued_at": "2026-11-22T07:53:23.615Z",
-  "expires_at": "2026-11-29T07:53:23.615Z",
+  "issued_at": "2026-11-29T08:25:59.137Z",
+  "expires_at": "2026-12-06T08:25:59.137Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "68c5537e1430d597ea5ea224b23e3a2ab7e312b78be54e31bfe70e29192471b3",
+  "signature": "f3acf17a13f3e4cfbc17c579068fc7cefcc4d33b592fc0fb7997f81ab601fefe",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-signalmcp"
 }

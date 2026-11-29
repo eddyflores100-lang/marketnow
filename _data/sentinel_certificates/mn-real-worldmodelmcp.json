@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4227446",
+  "certificate_id": "MN-SC-2026-0974818",
   "skill_id": "mn-real-worldmodelmcp",
   "skill_name": "world-model-mcp",
-  "issued_at": "2026-11-22T07:57:07.446Z",
-  "expires_at": "2026-11-29T07:57:07.446Z",
+  "issued_at": "2026-11-29T08:29:34.818Z",
+  "expires_at": "2026-12-06T08:29:34.818Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c723da3f3ad88750490644ce11b401e9ec1a4b290dd85cd9f0a2d395d4c653d7",
+  "signature": "a3c4e98ad55a52bf6cfebef6593099fa3fe698837e4e24e95a2b45c3efd1ae0e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-worldmodelmcp"
 }

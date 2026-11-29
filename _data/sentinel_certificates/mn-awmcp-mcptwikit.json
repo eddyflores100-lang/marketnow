@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3995448",
+  "certificate_id": "MN-SC-2026-0752583",
   "skill_id": "mn-awmcp-mcptwikit",
   "skill_name": "mcp-twikit",
-  "issued_at": "2026-11-22T07:53:15.448Z",
-  "expires_at": "2026-11-29T07:53:15.448Z",
+  "issued_at": "2026-11-29T08:25:52.583Z",
+  "expires_at": "2026-12-06T08:25:52.583Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9c02ecd08bc05ccc9827a7c4f64c6d4fe5344992a61bdd8290b1b456a591e77e",
+  "signature": "6cb2aa9e6f64d132496ae2a9eb7ef01cdb3b52755ed3278eefb42018f7befba3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcptwikit"
 }

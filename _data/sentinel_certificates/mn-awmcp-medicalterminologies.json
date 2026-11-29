@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3931439",
+  "certificate_id": "MN-SC-2026-0685574",
   "skill_id": "mn-awmcp-medicalterminologies",
   "skill_name": "medical-terminologies-mcp",
-  "issued_at": "2026-11-22T07:52:11.439Z",
-  "expires_at": "2026-11-29T07:52:11.439Z",
+  "issued_at": "2026-11-29T08:24:45.574Z",
+  "expires_at": "2026-12-06T08:24:45.574Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 6,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8e9dcefbc04d58a481a3e5ed726835b47c5bf908d5cc22fbf28244bf0bbe4d97",
+  "signature": "a6765e6921788286c614c5ae9a7e6d5a6d729499d2b748e5cd8a9cdec83d4bae",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-medicalterminologies"
 }

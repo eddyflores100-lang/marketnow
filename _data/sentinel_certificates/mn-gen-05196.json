@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3779676",
+  "certificate_id": "MN-SC-2026-0547982",
   "skill_id": "mn-gen-05196",
   "skill_name": "mcp-broker",
-  "issued_at": "2026-11-22T07:49:39.676Z",
-  "expires_at": "2026-11-29T07:49:39.676Z",
+  "issued_at": "2026-11-29T08:22:27.982Z",
+  "expires_at": "2026-12-06T08:22:27.982Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b57d7729d9ee049187afded3999cd63a09fc7a1de44763b8c54eca1fd083b3f0",
+  "signature": "5bcae4de107eec59827b1e1b35294952c0029a7eb90725f9ba466efb8266d474",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05196"
 }

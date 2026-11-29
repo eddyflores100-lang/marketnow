@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4110063",
+  "certificate_id": "MN-SC-2026-0859622",
   "skill_id": "mn-real-networkxmcpserver",
   "skill_name": "networkx-mcp-server",
-  "issued_at": "2026-11-22T07:55:10.063Z",
-  "expires_at": "2026-11-29T07:55:10.063Z",
+  "issued_at": "2026-11-29T08:27:39.622Z",
+  "expires_at": "2026-12-06T08:27:39.622Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f6310dbd01a6701d9769a05d784a1265809e10a230a9a37bf3886fddf2c1e6bc",
+  "signature": "b12719343fded26d56bd6c3562ea24714420e981d2f489929a45f0e928969c1f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-networkxmcpserver"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3903335",
+  "certificate_id": "MN-SC-2026-0661577",
   "skill_id": "mn-awmcp-mcpbundles",
   "skill_name": "mcpbundles",
-  "issued_at": "2026-11-22T07:51:43.335Z",
-  "expires_at": "2026-11-29T07:51:43.335Z",
+  "issued_at": "2026-11-29T08:24:21.577Z",
+  "expires_at": "2026-12-06T08:24:21.577Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f417699786a1577d876fd79a12277d7ddc285f9c7dd6fb2ff21398771ecf85c6",
+  "signature": "be3688b84b12a46d735d20bb486ea5a8f28f96c06123d6e22f56feae204f455f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpbundles"
 }

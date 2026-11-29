@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4101045",
+  "certificate_id": "MN-SC-2026-0850858",
   "skill_id": "mn-real-jvmmcpserver",
   "skill_name": "jvm-mcp-server",
-  "issued_at": "2026-11-22T07:55:01.045Z",
-  "expires_at": "2026-11-29T07:55:01.045Z",
+  "issued_at": "2026-11-29T08:27:30.858Z",
+  "expires_at": "2026-12-06T08:27:30.858Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "50bece6a84ac08b65e4181ebe91768af68f85647780b5539b4b5c23a27becdf0",
+  "signature": "a663a69d9ad0326c6906913648ee9bd8c414247c3a64021fd18192f12894e8b3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-jvmmcpserver"
 }

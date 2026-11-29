@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4218809",
+  "certificate_id": "MN-SC-2026-0966635",
   "skill_id": "mn-real-nouzmcp",
   "skill_name": "NOUZ-MCP",
-  "issued_at": "2026-11-22T07:56:58.809Z",
-  "expires_at": "2026-11-29T07:56:58.809Z",
+  "issued_at": "2026-11-29T08:29:26.635Z",
+  "expires_at": "2026-12-06T08:29:26.635Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f73823f06ff327b981c72c5fa459eac92e3e28889684dc2cb3c884c4c0dd7070",
+  "signature": "e78b76a24626f24b31b0eece4c5ee053576aabcf19275ef680764ce7ad191cf3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-nouzmcp"
 }

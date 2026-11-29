@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4191134",
+  "certificate_id": "MN-SC-2026-0940512",
   "skill_id": "mn-real-anticsmcp",
   "skill_name": "antics-mcp",
-  "issued_at": "2026-11-22T07:56:31.134Z",
-  "expires_at": "2026-11-29T07:56:31.134Z",
+  "issued_at": "2026-11-29T08:29:00.512Z",
+  "expires_at": "2026-12-06T08:29:00.512Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "97a785c7e7fcfa1f2f89cbe6c18ef78f10fa154504f0ec0e4fb19640e5a6765b",
+  "signature": "87aae74ce6de864ad1989e2a593c3218c20c75b1699c2de42267d50f5b5d048e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-anticsmcp"
 }

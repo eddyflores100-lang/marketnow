@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3885833",
+  "certificate_id": "MN-SC-2026-0644411",
   "skill_id": "mn-awmcp-elisym",
   "skill_name": "elisym",
-  "issued_at": "2026-11-22T07:51:25.833Z",
-  "expires_at": "2026-11-29T07:51:25.833Z",
+  "issued_at": "2026-11-29T08:24:04.411Z",
+  "expires_at": "2026-12-06T08:24:04.411Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "75a7d2892bc005b282d18b1bc942447ed1bbb57f057a1fc32fa68793035b8abd",
+  "signature": "95b593acd6a8284164ce2d4f64569438f207325e3c022954c5f590ba449fa9a5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-elisym"
 }

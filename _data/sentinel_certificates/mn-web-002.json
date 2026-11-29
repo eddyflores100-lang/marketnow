@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3877882",
+  "certificate_id": "MN-SC-2026-0636308",
   "skill_id": "mn-web-002",
   "skill_name": "google-search",
-  "issued_at": "2026-11-22T07:51:17.882Z",
-  "expires_at": "2026-11-29T07:51:17.882Z",
+  "issued_at": "2026-11-29T08:23:56.308Z",
+  "expires_at": "2026-12-06T08:23:56.308Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0baf284c9f79a618330e495ec474266ea699d3efe18de5a7e5865d41d2ebbded",
+  "signature": "2f7b03fb7c0d8e56d653c5fb7d650b487af8510f7538e97425fe482af5c7f0e6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-web-002"
 }

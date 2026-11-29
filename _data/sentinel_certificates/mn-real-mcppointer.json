@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4064462",
+  "certificate_id": "MN-SC-2026-0816069",
   "skill_id": "mn-real-mcppointer",
   "skill_name": "mcp-pointer",
-  "issued_at": "2026-11-22T07:54:24.462Z",
-  "expires_at": "2026-11-29T07:54:24.462Z",
+  "issued_at": "2026-11-29T08:26:56.069Z",
+  "expires_at": "2026-12-06T08:26:56.069Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0563be1f28af990f4117f6b7b0473c3dc3b644a69a310cdd158c110111d7e8ca",
+  "signature": "bc8b76927b320587b0173d6c3e5fd71c674ef32773d39751b8b6477b8f92d96c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcppointer"
 }

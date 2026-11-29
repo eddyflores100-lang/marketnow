@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3918250",
+  "certificate_id": "MN-SC-2026-0673172",
   "skill_id": "mn-awmcp-smithsonianmcp",
   "skill_name": "smithsonian-mcp",
-  "issued_at": "2026-11-22T07:51:58.250Z",
-  "expires_at": "2026-11-29T07:51:58.250Z",
+  "issued_at": "2026-11-29T08:24:33.172Z",
+  "expires_at": "2026-12-06T08:24:33.172Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c25bfcb3b6942b4c77b20781cc02efb58c15b8625bf274a162a21bd2c9e877fe",
+  "signature": "a4e6edcde969e74fa2b6493071c6dd85eed0ff5d1f865ee056f6d556125b2e96",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-smithsonianmcp"
 }

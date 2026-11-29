@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3754123",
+  "certificate_id": "MN-SC-2026-0522545",
   "skill_id": "mn-blo-02931",
   "skill_name": "crypto-rss-mcp",
-  "issued_at": "2026-11-22T07:49:14.123Z",
-  "expires_at": "2026-11-29T07:49:14.123Z",
+  "issued_at": "2026-11-29T08:22:02.545Z",
+  "expires_at": "2026-12-06T08:22:02.545Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b3b093451a45d8b6348630b4d991ab216bb141ba3e67062a3a70be1a81dd4d2d",
+  "signature": "71cfa102be55c27882f1ff28c44ddd16a41275bfaf6790be2f0eab4f662fee38",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-blo-02931"
 }

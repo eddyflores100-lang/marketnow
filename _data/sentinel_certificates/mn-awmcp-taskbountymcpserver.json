@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3991295",
+  "certificate_id": "MN-SC-2026-0748722",
   "skill_id": "mn-awmcp-taskbountymcpserver",
   "skill_name": "taskbounty-mcp-server",
-  "issued_at": "2026-11-22T07:53:11.295Z",
-  "expires_at": "2026-11-29T07:53:11.295Z",
+  "issued_at": "2026-11-29T08:25:48.722Z",
+  "expires_at": "2026-12-06T08:25:48.722Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a2fd2127eb0ca4967fb4be215256e53295ceb3525dea75ee0e8068f396b47943",
+  "signature": "90a1abb076b809566503427ac1d8bcf42b9553ba00ad9659cd8266ec1c1e2fd0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-taskbountymcpserver"
 }

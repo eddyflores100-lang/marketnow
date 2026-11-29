@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4222811",
+  "certificate_id": "MN-SC-2026-0970345",
   "skill_id": "mn-real-pinrag",
   "skill_name": "pinrag",
-  "issued_at": "2026-11-22T07:57:02.811Z",
-  "expires_at": "2026-11-29T07:57:02.811Z",
+  "issued_at": "2026-11-29T08:29:30.345Z",
+  "expires_at": "2026-12-06T08:29:30.345Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d804b4e9b32f4045a02cafd8fcdf81e62209329227b79790a1a633b1adc86191",
+  "signature": "1843a59d210266875c8d5265dd18fef1646545504cfb795c01a85539d7832d38",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-pinrag"
 }

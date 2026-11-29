@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3868203",
+  "certificate_id": "MN-SC-2026-0627771",
   "skill_id": "mn-gen-13256",
   "skill_name": "gateway",
-  "issued_at": "2026-11-22T07:51:08.203Z",
-  "expires_at": "2026-11-29T07:51:08.203Z",
+  "issued_at": "2026-11-29T08:23:47.771Z",
+  "expires_at": "2026-12-06T08:23:47.771Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dd29dffc2051bb911826dafd97f9cdb3b47075de9164269980707fb475b52977",
+  "signature": "da950f706bc4fe6399bac8c12f9bafbb6973fdf98a45670d5364c758f88518dc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13256"
 }

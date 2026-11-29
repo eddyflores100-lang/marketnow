@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4172677",
+  "certificate_id": "MN-SC-2026-0919497",
   "skill_id": "mn-real-mylinedchartmcpchart",
   "skill_name": "mylinedchart-mcp-chart-context",
-  "issued_at": "2026-11-22T07:56:12.677Z",
-  "expires_at": "2026-11-29T07:56:12.677Z",
+  "issued_at": "2026-11-29T08:28:39.497Z",
+  "expires_at": "2026-12-06T08:28:39.497Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2410b23f1e8da095956dba0a2db6c5e32f4af2961e43fdaf74da67cb4e7f8102",
+  "signature": "a824bd3475b3856ff1cf5dbe58024f6eaa519aa1b79a50e2cae998ca6b578f68",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mylinedchartmcpchart"
 }

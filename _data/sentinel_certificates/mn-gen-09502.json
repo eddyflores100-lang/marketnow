@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3831280",
+  "certificate_id": "MN-SC-2026-0591441",
   "skill_id": "mn-gen-09502",
   "skill_name": "ai-toolkit",
-  "issued_at": "2026-11-22T07:50:31.280Z",
-  "expires_at": "2026-11-29T07:50:31.280Z",
+  "issued_at": "2026-11-29T08:23:11.441Z",
+  "expires_at": "2026-12-06T08:23:11.441Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9eef861c36feee1d3ddc7b0136f550aabe43edcec063a550b860d2b16e3723b8",
+  "signature": "674361acb87212b1e96e3c74697dca33ed9370d64191c170aaa6b1448fd9ca24",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09502"
 }

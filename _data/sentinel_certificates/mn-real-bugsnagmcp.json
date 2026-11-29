@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4094745",
+  "certificate_id": "MN-SC-2026-0844956",
   "skill_id": "mn-real-bugsnagmcp",
   "skill_name": "bugsnag-mcp",
-  "issued_at": "2026-11-22T07:54:54.745Z",
-  "expires_at": "2026-11-29T07:54:54.745Z",
+  "issued_at": "2026-11-29T08:27:24.956Z",
+  "expires_at": "2026-12-06T08:27:24.956Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0d6c9e76c3b4a5003e621ef1905cb5dc984e11c5f916d1a33443baaa99588bc6",
+  "signature": "3bdefbb797f0a1c18e57eea9491ba49555c62e52a9d1729d909101addb02f7d2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-bugsnagmcp"
 }

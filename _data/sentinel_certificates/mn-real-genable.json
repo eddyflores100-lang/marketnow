@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4062883",
+  "certificate_id": "MN-SC-2026-0814682",
   "skill_id": "mn-real-genable",
   "skill_name": "genable",
-  "issued_at": "2026-11-22T07:54:22.883Z",
-  "expires_at": "2026-11-29T07:54:22.883Z",
+  "issued_at": "2026-11-29T08:26:54.682Z",
+  "expires_at": "2026-12-06T08:26:54.682Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "88455482869a660ad03b6aa2219930599c643bf64cf2c59bedb4e11865def87a",
+  "signature": "baa111d1b4def038a0ca5adad10c3f7ea338c05d83cf107f3dbf4bc23c006396",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-genable"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3759324",
+  "certificate_id": "MN-SC-2026-0527646",
   "skill_id": "mn-gen-03409",
   "skill_name": "mcp-dock",
-  "issued_at": "2026-11-22T07:49:19.324Z",
-  "expires_at": "2026-11-29T07:49:19.324Z",
+  "issued_at": "2026-11-29T08:22:07.646Z",
+  "expires_at": "2026-12-06T08:22:07.646Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "53e1b7e050e8f31fc49b4ccf02b18cb2edd2f66664783f9f6944f29a6e4c041b",
+  "signature": "f5b0508aaf563ea7f2518e72beaaa00473053b67a7bf0344584501e865edc182",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03409"
 }

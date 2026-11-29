@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4119605",
+  "certificate_id": "MN-SC-2026-0868978",
   "skill_id": "mn-real-cerebrochainmcpserve",
   "skill_name": "cerebrochain-mcp-server",
-  "issued_at": "2026-11-22T07:55:19.605Z",
-  "expires_at": "2026-11-29T07:55:19.605Z",
+  "issued_at": "2026-11-29T08:27:48.978Z",
+  "expires_at": "2026-12-06T08:27:48.978Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9df0a90ce223d78986149da0277ad0587cccdbce27c0d8b5b5cbd1368e60220d",
+  "signature": "827fb2e3a9bf7f450f495a3077c3cc646eebf02801c576c3749b83d83c418bef",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cerebrochainmcpserve"
 }

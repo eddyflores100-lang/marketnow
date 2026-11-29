@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4147555",
+  "certificate_id": "MN-SC-2026-0896380",
   "skill_id": "mn-real-argentumcore",
   "skill_name": "argentum-core",
-  "issued_at": "2026-11-22T07:55:47.555Z",
-  "expires_at": "2026-11-29T07:55:47.555Z",
+  "issued_at": "2026-11-29T08:28:16.380Z",
+  "expires_at": "2026-12-06T08:28:16.380Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c407af32f05d90ec7d51b07308542be1f11d71b6bf577e88d9ae67dcd2ca9897",
+  "signature": "f5b097aaff534457779523141e55277afbc4f0894521dac653daaabe8d935340",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-argentumcore"
 }

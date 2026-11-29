@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3967380",
+  "certificate_id": "MN-SC-2026-0724480",
   "skill_id": "mn-awmcp-kubefwd",
   "skill_name": "kubefwd",
-  "issued_at": "2026-11-22T07:52:47.380Z",
-  "expires_at": "2026-11-29T07:52:47.380Z",
+  "issued_at": "2026-11-29T08:25:24.480Z",
+  "expires_at": "2026-12-06T08:25:24.480Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "217e931727de1fea634f6d12b0a5a1e6e5b220f465a9468ea5b2472a814e86a4",
+  "signature": "578f6dfef6b36676e983839047ff960595ef436a0d389c7a8f44954b007255b1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-kubefwd"
 }

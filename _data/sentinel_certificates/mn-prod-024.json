@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3876759",
+  "certificate_id": "MN-SC-2026-0635569",
   "skill_id": "mn-prod-024",
   "skill_name": "spreadsheet-mcp",
-  "issued_at": "2026-11-22T07:51:16.759Z",
-  "expires_at": "2026-11-29T07:51:16.759Z",
+  "issued_at": "2026-11-29T08:23:55.569Z",
+  "expires_at": "2026-12-06T08:23:55.569Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4be409d488c59944a6bb4e2151fea996b079d5d5d35ac0af295b9d9250a9ba30",
+  "signature": "255d1500afe100a9111325a9008a074f04cc463e6cbb40ca4af9b7cad2e4a522",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-prod-024"
 }

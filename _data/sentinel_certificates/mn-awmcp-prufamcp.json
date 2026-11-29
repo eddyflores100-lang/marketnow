@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3946402",
+  "certificate_id": "MN-SC-2026-0704472",
   "skill_id": "mn-awmcp-prufamcp",
   "skill_name": "prufa-mcp",
-  "issued_at": "2026-11-22T07:52:26.402Z",
-  "expires_at": "2026-11-29T07:52:26.402Z",
+  "issued_at": "2026-11-29T08:25:04.472Z",
+  "expires_at": "2026-12-06T08:25:04.472Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c0da8363631fdb97807d327ce06c1d62956cc3141e8555c821ffa0e2256b0f1e",
+  "signature": "97672f471e3c9767b14a8e602eb2bdfe86f8d585aca206909397e2de102691a6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-prufamcp"
 }

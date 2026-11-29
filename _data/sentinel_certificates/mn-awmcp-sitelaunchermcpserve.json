@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3965509",
+  "certificate_id": "MN-SC-2026-0722647",
   "skill_id": "mn-awmcp-sitelaunchermcpserve",
   "skill_name": "sitelauncher-mcp-server",
-  "issued_at": "2026-11-22T07:52:45.510Z",
-  "expires_at": "2026-11-29T07:52:45.510Z",
+  "issued_at": "2026-11-29T08:25:22.647Z",
+  "expires_at": "2026-12-06T08:25:22.647Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "49469247555989f78bde72107cb7bc4e1351716b01e74ee3059180e62394ac99",
+  "signature": "d59baf05601c1e20253ac8d798b17e456dfd97b66cf1a9dd5665143e5fc62e96",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-sitelaunchermcpserve"
 }

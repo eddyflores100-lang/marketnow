@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3881439",
+  "certificate_id": "MN-SC-2026-0640085",
   "skill_id": "mn-amcp-davinciresolvemcp",
   "skill_name": "davinci-resolve-mcp",
-  "issued_at": "2026-11-22T07:51:21.439Z",
-  "expires_at": "2026-11-29T07:51:21.439Z",
+  "issued_at": "2026-11-29T08:24:00.085Z",
+  "expires_at": "2026-12-06T08:24:00.085Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -30,14 +30,14 @@
   "artifact": {
     "bound": true,
     "source": "npm",
-    "version": "5.2.7",
-    "shasum": "f7ef693de5d105a329504e23bea92090930e6524",
-    "integrity": "sha512-eU61fRzgp95fGjUnIvbDEgR9eD4ou8RLZwM+M2F3V+Yy/FJqDXYu5ibltruUCatTjywxw6GuUb/vKp8wu9taHg==",
-    "tarball_bytes": 3502534,
-    "resolved_at": "2026-11-13T13:19:26.453Z"
+    "version": "5.7.2",
+    "shasum": "d292d1cafa22f395a71b4be81c4f894910d00b3d",
+    "integrity": "sha512-ZHrKJ0w5XMXsfWhR8NMp/W5t+JsPMO23KR2Hrp8AsaUh7iZFC40by10nIVpODgQbL8eJMGZ7rSHFMfdzPI00Bw==",
+    "tarball_bytes": 3563741,
+    "resolved_at": "2026-11-28T14:27:04.806Z"
   },
   "cert_v": 2,
-  "signature": "53c5bd69100c775bc9d348441d079ffc0811e1807919227a788705b113cbca2b",
+  "signature": "0b601b4c2df4c946253129b53aa87af9b392bfcf507cdab883eb6495bd098586",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-amcp-davinciresolvemcp"
 }

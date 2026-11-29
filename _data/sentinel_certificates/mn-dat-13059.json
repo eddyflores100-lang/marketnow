@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3865663",
+  "certificate_id": "MN-SC-2026-0625575",
   "skill_id": "mn-dat-13059",
   "skill_name": "OpenDataMCP",
-  "issued_at": "2026-11-22T07:51:05.663Z",
-  "expires_at": "2026-11-29T07:51:05.663Z",
+  "issued_at": "2026-11-29T08:23:45.575Z",
+  "expires_at": "2026-12-06T08:23:45.575Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fda96be14521198572e30b6540a168b9d735c2d15a2090011ebb9e8048859d01",
+  "signature": "a5eb542f3c3929b07d937847785c1214cba866953b4c460cd92bc437f39a428d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-dat-13059"
 }

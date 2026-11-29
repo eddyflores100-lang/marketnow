@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4047265",
+  "certificate_id": "MN-SC-2026-0800137",
   "skill_id": "mn-real-axint",
   "skill_name": "axint",
-  "issued_at": "2026-11-22T07:54:07.265Z",
-  "expires_at": "2026-11-29T07:54:07.265Z",
+  "issued_at": "2026-11-29T08:26:40.137Z",
+  "expires_at": "2026-12-06T08:26:40.137Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "30680fb083bb5d7f08c577cc3654238ad398af47f0e168e2c916020558a587d5",
+  "signature": "78d9c92b8665e6534c54e8f7ccf8da8e313557c82b9113dfa3c924fa15cbd82e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-axint"
 }

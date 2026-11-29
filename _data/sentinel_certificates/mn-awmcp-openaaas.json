@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3905348",
+  "certificate_id": "MN-SC-2026-0663362",
   "skill_id": "mn-awmcp-openaaas",
   "skill_name": "OpenAaaS",
-  "issued_at": "2026-11-22T07:51:45.348Z",
-  "expires_at": "2026-11-29T07:51:45.348Z",
+  "issued_at": "2026-11-29T08:24:23.362Z",
+  "expires_at": "2026-12-06T08:24:23.362Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "98ded381f3c510501029fbe187dc748b4905487da7fd65e714effb1f8ddb9f8e",
+  "signature": "21f67f9e993e8e508e4c8f7d41fd50cde4d9f5abe27e6284cc20f4bf0f04d67f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-openaaas"
 }

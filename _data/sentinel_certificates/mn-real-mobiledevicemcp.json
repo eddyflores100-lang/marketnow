@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4080105",
+  "certificate_id": "MN-SC-2026-0830913",
   "skill_id": "mn-real-mobiledevicemcp",
   "skill_name": "mobile-device-mcp",
-  "issued_at": "2026-11-22T07:54:40.105Z",
-  "expires_at": "2026-11-29T07:54:40.105Z",
+  "issued_at": "2026-11-29T08:27:10.913Z",
+  "expires_at": "2026-12-06T08:27:10.913Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "183d027c84fc924408163cd7b52e2ffb8a63167303415a8ca46303569224daa8",
+  "signature": "dffda4c8556213cb20ed17a43f3fff9aafff0d02502dbfa4e234b344b154baa3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mobiledevicemcp"
 }

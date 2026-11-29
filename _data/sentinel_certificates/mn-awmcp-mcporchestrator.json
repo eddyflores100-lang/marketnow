@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3900914",
+  "certificate_id": "MN-SC-2026-0659289",
   "skill_id": "mn-awmcp-mcporchestrator",
   "skill_name": "mcp-orchestrator",
-  "issued_at": "2026-11-22T07:51:40.914Z",
-  "expires_at": "2026-11-29T07:51:40.914Z",
+  "issued_at": "2026-11-29T08:24:19.289Z",
+  "expires_at": "2026-12-06T08:24:19.289Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a29e5e2e62cd8ae632f9f5060148eb397219567a3febad02779748ddb262670c",
+  "signature": "5ef1cd9e67270b803d2624494f394137696b3b977330697895262bf1ff38fe02",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcporchestrator"
 }

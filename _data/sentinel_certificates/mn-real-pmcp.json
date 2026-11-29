@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4009038",
+  "certificate_id": "MN-SC-2026-0764099",
   "skill_id": "mn-real-pmcp",
   "skill_name": "pmcp",
-  "issued_at": "2026-11-22T07:53:29.038Z",
-  "expires_at": "2026-11-29T07:53:29.038Z",
+  "issued_at": "2026-11-29T08:26:04.099Z",
+  "expires_at": "2026-12-06T08:26:04.099Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8ec3f19ad88d8f89ae011e5385a91cd5bc596c4080c4ed015a193de53016a5bc",
+  "signature": "2c8a63c0d3c2aaab283d7d415001c929bbb5bcc9bbebff6e019bb3623b13b219",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-pmcp"
 }

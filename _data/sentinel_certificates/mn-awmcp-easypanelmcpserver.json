@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3957335",
+  "certificate_id": "MN-SC-2026-0714631",
   "skill_id": "mn-awmcp-easypanelmcpserver",
   "skill_name": "easypanel-mcp-server",
-  "issued_at": "2026-11-22T07:52:37.335Z",
-  "expires_at": "2026-11-29T07:52:37.335Z",
+  "issued_at": "2026-11-29T08:25:14.631Z",
+  "expires_at": "2026-12-06T08:25:14.631Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3d2624ebfa75adaab2bafe71ba7e23f9b6f0044d3a58723b0df3d3c0fe13c5be",
+  "signature": "8cdbb2da12f64287f6cc1d6eee2830181e753f63a929e4ae41c85ff027e4bfbb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-easypanelmcpserver"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3816037",
+  "certificate_id": "MN-SC-2026-0576629",
   "skill_id": "mn-gen-07705",
   "skill_name": "langfuse",
-  "issued_at": "2026-11-22T07:50:16.037Z",
-  "expires_at": "2026-11-29T07:50:16.037Z",
+  "issued_at": "2026-11-29T08:22:56.629Z",
+  "expires_at": "2026-12-06T08:22:56.629Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f08077670127fbf287cf727f041720fbedd6c813a3b7853e201e5dd4f190283a",
+  "signature": "ee907087f26dd4ee9ab2788183f87a62ea9c95c57e3e5456a43a629e5e18a2fe",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07705"
 }

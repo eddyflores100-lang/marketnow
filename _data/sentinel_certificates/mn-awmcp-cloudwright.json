@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-3968690",
+  "certificate_id": "MN-SC-2026-0725807",
   "skill_id": "mn-awmcp-cloudwright",
   "skill_name": "cloudwright",
-  "issued_at": "2026-11-22T07:52:48.690Z",
-  "expires_at": "2026-11-29T07:52:48.690Z",
+  "issued_at": "2026-11-29T08:25:25.807Z",
+  "expires_at": "2026-12-06T08:25:25.807Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4fc510143ae1be8b3bab7c633a9990b063dff58f155086be38f70da328722e3f",
+  "signature": "b1193a1bd2f4986570e1da149725ed74ea7aa340f2cd6f567eb928399fd835b2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-cloudwright"
 }

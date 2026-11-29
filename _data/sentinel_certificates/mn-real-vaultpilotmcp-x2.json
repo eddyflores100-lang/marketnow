@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-4185450",
+  "certificate_id": "MN-SC-2026-0935169",
   "skill_id": "mn-real-vaultpilotmcp-x2",
   "skill_name": "vaultpilot-mcp",
-  "issued_at": "2026-11-22T07:56:25.450Z",
-  "expires_at": "2026-11-29T07:56:25.450Z",
+  "issued_at": "2026-11-29T08:28:55.169Z",
+  "expires_at": "2026-12-06T08:28:55.169Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1cf14a92f325af11e8c384e13fe812fbcdc317d1c02f7cc35624f8bc3f50fac3",
+  "signature": "119c62ad8b92fa6d15356188b621b006be217d0db194181284a646f5849a477f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-vaultpilotmcp-x2"
 }
