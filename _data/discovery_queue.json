@@ -1,17 +1,23 @@
 {
   "schema": "marketnow-discovery-queue/1.0",
-  "generated_at": "2026-11-29T07:51:34.502Z",
+  "generated_at": "2026-12-05T11:00:44.366Z",
   "mode": "queue — review before import",
-  "note": "Candidatos descubiertos (awesome-mcp + GitHub Search, L1.7 pre-filtrado). La importación al catálogo es deliberada (flujo dev): exige actualizar la constelación de conteos (skills-lite, free-skills, stats-base.discovery, catalog-meta, mcp.json, ai-plugin.json, landing) y regenerar certification.json para no recrear el drift F-02. Consumir con scripts/auto-discover-mcp.mjs --import + sync de conteos.",
+  "note": "Candidatos descubiertos (awesome-mcp + GitHub Search + mcpservers.org sitemaps + Smithery registry + npm search, L1.7 pre-filtrado). Glama: bloqueado (render client-side, sin API pública). La importación al catálogo es deliberada (flujo dev): exige actualizar la constelación de conteos (skills-lite, free-skills, stats-base.discovery, catalog-meta, mcp.json, ai-plugin.json, landing) y regenerar certification.json para no recrear el drift F-02. Consumir con scripts/auto-discover-mcp.mjs --import + sync de conteos.",
   "stats": {
-    "discovered_awesome": 5059,
-    "discovered_github": 776,
-    "already_in_catalog": 4140,
-    "imported": 1507,
-    "replaced": 0,
-    "marked_synthetic": 0,
-    "total_before": 71198,
-    "total_after": 72705
+    "discovered_mcpservers_org": 14466,
+    "discovered_smithery": 500,
+    "discovered_npm": 1516,
+    "cross_validated": 8,
+    "already_in_catalog": 4119,
+    "already_in_queue": 563,
+    "enriched_github": 1875,
+    "enrichment_backlog": 8070,
+    "npm_enriched": 289,
+    "smithery_only": 0,
+    "l17_blocked": 0,
+    "queued_new": 0,
+    "queued_total": 2000,
+    "glama": "blocked — client-side rendering, no public API (documented)"
   },
   "entries": [
     {
