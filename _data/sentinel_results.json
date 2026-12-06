@@ -1,20 +1,20 @@
 {
   "audit_type": "sentinel-l16-batch",
-  "timestamp": "2026-11-29T06:20:25.375Z",
+  "timestamp": "2026-12-06T06:29:34.947Z",
   "tools": {
     "semgrep": {
       "rules": 18,
       "findings": 0
     },
     "gitleaks": {
-      "findings": 609
+      "findings": 610
     },
     "osv": {
       "vulnerabilities": 1
     }
   },
   "totals": {
-    "critical": 609,
+    "critical": 610,
     "high": 0,
     "medium": 0
   },
@@ -22,13 +22,13 @@
   "secret_findings": [
     {
       "rule": "generic-api-key",
-      "file": "_data/atc-test-vectors/ATC-2026-4794938.json",
+      "file": "_data/atc-test-vectors/ATC-2026-6448551.json",
       "startLine": 11,
       "secret": "dGVz…tleQ"
     },
     {
       "rule": "generic-api-key",
-      "file": "_data/atc-test-vectors/ATC-2026-6448551.json",
+      "file": "_data/atc-test-vectors/ATC-2026-4794938.json",
       "startLine": 11,
       "secret": "dGVz…tleQ"
     },
@@ -47,104 +47,116 @@
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 40580,
+      "startLine": 33026,
       "secret": "corb…al48"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 46107,
+      "startLine": 38553,
       "secret": "Bris…2026"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 46873,
+      "startLine": 39319,
       "secret": "Timu…in86"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 52629,
+      "startLine": 45075,
       "secret": "prav…1180"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 69627,
+      "startLine": 62073,
       "secret": "irin…-oss"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 69698,
+      "startLine": 62144,
       "secret": "irin…-oss"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 73085,
+      "startLine": 65531,
       "secret": "Eric…g799"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 83325,
+      "startLine": 75771,
       "secret": "sach…le27"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 91256,
+      "startLine": 83702,
       "secret": "noor…izen"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 103437,
+      "startLine": 95883,
       "secret": "eddy…lang"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 103721,
+      "startLine": 96167,
       "secret": "ansh…1976"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 109250,
+      "startLine": 101696,
       "secret": "Kalp…0212"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 116438,
+      "startLine": 108884,
       "secret": "caij…prog"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 127525,
+      "startLine": 119971,
       "secret": "loui…g007"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 140417,
+      "startLine": 132863,
       "secret": "cred…1984"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 140488,
+      "startLine": 132934,
       "secret": "tiob…1987"
     },
     {
       "rule": "generic-api-key",
       "file": "_data/discovery_queue.json",
-      "startLine": 140559,
+      "startLine": 133005,
       "secret": "zovu…1974"
+    },
+    {
+      "rule": "generic-api-key",
+      "file": "_data/discovery_queue.json",
+      "startLine": 137420,
+      "secret": "Ognj…ic28"
+    },
+    {
+      "rule": "github-pat",
+      "file": "aep-marketplace/api/security.js",
+      "startLine": 27,
+      "secret": "ghp_…XXXX"
     },
     {
       "rule": "aws-access-token",
@@ -157,12 +169,6 @@
       "file": "aep-marketplace/api/security.js",
       "startLine": 45,
       "secret": "AKIA…2026"
-    },
-    {
-      "rule": "github-pat",
-      "file": "aep-marketplace/api/security.js",
-      "startLine": 27,
-      "secret": "ghp_…XXXX"
     },
     {
       "rule": "generic-api-key",
@@ -375,16 +381,16 @@
       "secret": "MCow…AyEA"
     },
     {
-      "rule": "jwt",
-      "file": "aep-marketplace/public/playground.js",
-      "startLine": 10,
-      "secret": "eyJh…dXJl"
-    },
-    {
       "rule": "generic-api-key",
       "file": "aep-marketplace/public/playground.js",
       "startLine": 29,
       "secret": "MCow…8CM="
+    },
+    {
+      "rule": "jwt",
+      "file": "aep-marketplace/public/playground.js",
+      "startLine": 10,
+      "secret": "eyJh…dXJl"
     },
     {
       "rule": "generic-api-key",
