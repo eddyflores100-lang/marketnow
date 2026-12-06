@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0506384",
+  "certificate_id": "MN-SC-2026-6124296",
   "skill_id": "mn-gen-01317",
   "skill_name": "my-bear-mcp-server",
-  "issued_at": "2026-11-29T08:21:46.384Z",
-  "expires_at": "2026-12-06T08:21:46.384Z",
+  "issued_at": "2026-12-06T08:35:24.296Z",
+  "expires_at": "2026-12-13T08:35:24.296Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c4a63cbc23ec5e5b17ba854110fba13d267815d9e7a9ed850dce3890b0634c1e",
+  "signature": "12d560a95d8efdf662b1bc0c86ae1c7a92bdbe6a00e9b6576c6d3c668db342db",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01317"
 }

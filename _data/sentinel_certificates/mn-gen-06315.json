@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0560509",
+  "certificate_id": "MN-SC-2026-6167539",
   "skill_id": "mn-gen-06315",
   "skill_name": "mcp-bridge",
-  "issued_at": "2026-11-29T08:22:40.509Z",
-  "expires_at": "2026-12-06T08:22:40.509Z",
+  "issued_at": "2026-12-06T08:36:07.539Z",
+  "expires_at": "2026-12-13T08:36:07.539Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 6,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "25c510da49f94d6d05d6f61f440035399a570e9428f708e0e6d4cc4d3e752c20",
+  "signature": "e49f4014c61adb9e4356af8e85e2072fe67a185b4f0f0907621552dd50a8a797",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06315"
 }

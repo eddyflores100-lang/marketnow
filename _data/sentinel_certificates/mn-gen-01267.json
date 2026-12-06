@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0505670",
+  "certificate_id": "MN-SC-2026-6123822",
   "skill_id": "mn-gen-01267",
   "skill_name": "balldontlie-mcp",
-  "issued_at": "2026-11-29T08:21:45.670Z",
-  "expires_at": "2026-12-06T08:21:45.670Z",
+  "issued_at": "2026-12-06T08:35:23.822Z",
+  "expires_at": "2026-12-13T08:35:23.822Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5aa9551823b6b5e71e7194d6a062b482d9ec2fbd02798c074f45d25204ff3cca",
+  "signature": "278ef56390ccd98aeddbddcb49d8184662fa707cf6591bf968542256610489df",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01267"
 }

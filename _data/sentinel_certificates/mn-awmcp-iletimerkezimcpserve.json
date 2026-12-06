@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0760234",
+  "certificate_id": "MN-SC-2026-6308962",
   "skill_id": "mn-awmcp-iletimerkezimcpserve",
   "skill_name": "iletimerkezi-mcp-server",
-  "issued_at": "2026-11-29T08:26:00.234Z",
-  "expires_at": "2026-12-06T08:26:00.234Z",
+  "issued_at": "2026-12-06T08:38:28.962Z",
+  "expires_at": "2026-12-13T08:38:28.962Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9814e03f045728b12be3ddd20066e0af85ae9de4d4a00b9bc3efa9ab295e9524",
+  "signature": "e7e7162cf04e37bd5d43cdc9ab014ed1c1cb288cfb9abcc9514f54e4f11d3dc8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-iletimerkezimcpserve"
 }

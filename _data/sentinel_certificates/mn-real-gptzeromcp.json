@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0827178",
+  "certificate_id": "MN-SC-2026-6355397",
   "skill_id": "mn-real-gptzeromcp",
   "skill_name": "gptzero-mcp",
-  "issued_at": "2026-11-29T08:27:07.178Z",
-  "expires_at": "2026-12-06T08:27:07.178Z",
+  "issued_at": "2026-12-06T08:39:15.397Z",
+  "expires_at": "2026-12-13T08:39:15.397Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "63536d99337a3d782c8f0992bf2b5394c1a622bbc734f3fb4c71fc325143d8f6",
+  "signature": "15e473c3606207f43f0584e01e166c52ff3e56de3786fa57187779bc1de9e9c3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-gptzeromcp"
 }

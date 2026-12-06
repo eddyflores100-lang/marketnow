@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0516811",
+  "certificate_id": "MN-SC-2026-6131790",
   "skill_id": "mn-gen-02448",
   "skill_name": "clockify-mcp",
-  "issued_at": "2026-11-29T08:21:56.811Z",
-  "expires_at": "2026-12-06T08:21:56.811Z",
+  "issued_at": "2026-12-06T08:35:31.790Z",
+  "expires_at": "2026-12-13T08:35:31.790Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f20b8c0c540848067b3324bf740bb7a7656cf44794195f21a85473eeb2d899f2",
+  "signature": "93f20a65ca4632441f67fae6729f57e357dbd6f24449b86445e1f43365717b0a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02448"
 }

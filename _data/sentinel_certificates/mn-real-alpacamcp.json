@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0915165",
+  "certificate_id": "MN-SC-2026-6424564",
   "skill_id": "mn-real-alpacamcp",
   "skill_name": "alpaca-mcp",
-  "issued_at": "2026-11-29T08:28:35.165Z",
-  "expires_at": "2026-12-06T08:28:35.165Z",
+  "issued_at": "2026-12-06T08:40:24.564Z",
+  "expires_at": "2026-12-13T08:40:24.564Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7ce33b3ae12d2c2d327e14077f619e961db361948fbcf4918176299df3dd2466",
+  "signature": "a8920f5ccc5cd0d568b9dd7fd9e9d50bbe811a52bd8ddef64196edce6fa0ec1f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-alpacamcp"
 }

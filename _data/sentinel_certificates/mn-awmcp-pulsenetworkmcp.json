@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0643414",
+  "certificate_id": "MN-SC-2026-6225111",
   "skill_id": "mn-awmcp-pulsenetworkmcp",
   "skill_name": "pulsenetwork-mcp",
-  "issued_at": "2026-11-29T08:24:03.414Z",
-  "expires_at": "2026-12-06T08:24:03.414Z",
+  "issued_at": "2026-12-06T08:37:05.111Z",
+  "expires_at": "2026-12-13T08:37:05.111Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4d8dedd13b4043bb6156af21888adeaa147771cb666c45e3b5d97801d4342a0e",
+  "signature": "4597006578029846aa946c4a42ce11b907aa713b011892e6769e71890fe71ceb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-pulsenetworkmcp"
 }

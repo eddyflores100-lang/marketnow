@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0541492",
+  "certificate_id": "MN-SC-2026-6149689",
   "skill_id": "mn-gen-04435",
   "skill_name": "git-mcp-server",
-  "issued_at": "2026-11-29T08:22:21.492Z",
-  "expires_at": "2026-12-06T08:22:21.492Z",
+  "issued_at": "2026-12-06T08:35:49.689Z",
+  "expires_at": "2026-12-13T08:35:49.689Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c60802380be05017db7f89b70057b2b2eefd6e1406fff147c408bac85eb52469",
+  "signature": "3191822e4978b57d99d7c2342932b1135086fb51171d50a4e7053cbaecf36ae6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04435"
 }

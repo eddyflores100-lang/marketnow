@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0864381",
+  "certificate_id": "MN-SC-2026-6389011",
   "skill_id": "mn-real-mcpgnuunits",
   "skill_name": "mcp-gnu-units",
-  "issued_at": "2026-11-29T08:27:44.381Z",
-  "expires_at": "2026-12-06T08:27:44.381Z",
+  "issued_at": "2026-12-06T08:39:49.011Z",
+  "expires_at": "2026-12-13T08:39:49.011Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "77e53de5b11164531de25da203ef42b6a3fda057ccdc7155c6021903e52eb3e6",
+  "signature": "3eafc026c0ee9c64aa96791f882e02bb09f36a2bd47fd9939e76fe3767834efd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpgnuunits"
 }

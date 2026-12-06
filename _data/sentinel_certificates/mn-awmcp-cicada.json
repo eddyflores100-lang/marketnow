@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0745938",
+  "certificate_id": "MN-SC-2026-6299478",
   "skill_id": "mn-awmcp-cicada",
   "skill_name": "cicada",
-  "issued_at": "2026-11-29T08:25:45.938Z",
-  "expires_at": "2026-12-06T08:25:45.938Z",
+  "issued_at": "2026-12-06T08:38:19.478Z",
+  "expires_at": "2026-12-13T08:38:19.478Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4c6172fce8533ea24f377ff5307c64176efe1c1afd0452141bc3b1f23f93bed8",
+  "signature": "fcaf9ecb8ad47dc3032cb99c3c1320bb11f45367554843018cc10afc0034a085",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-cicada"
 }

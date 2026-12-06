@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0921423",
+  "certificate_id": "MN-SC-2026-6428802",
   "skill_id": "mn-real-graphaavemcp",
   "skill_name": "graph-aave-mcp",
-  "issued_at": "2026-11-29T08:28:41.423Z",
-  "expires_at": "2026-12-06T08:28:41.423Z",
+  "issued_at": "2026-12-06T08:40:28.802Z",
+  "expires_at": "2026-12-13T08:40:28.802Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5e1b1e6564466320f11afe834726cdf85034d7fe7bcfa35dedb728a19a1e8604",
+  "signature": "68222c60e6e6b22bd2cd358b053abe271eaca7cab88457dc1dfd71bb23f45e77",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-graphaavemcp"
 }

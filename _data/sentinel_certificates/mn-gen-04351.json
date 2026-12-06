@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0540260",
+  "certificate_id": "MN-SC-2026-6148600",
   "skill_id": "mn-gen-04351",
   "skill_name": "gemini-mcp-tool",
-  "issued_at": "2026-11-29T08:22:20.260Z",
-  "expires_at": "2026-12-06T08:22:20.260Z",
+  "issued_at": "2026-12-06T08:35:48.600Z",
+  "expires_at": "2026-12-13T08:35:48.600Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 6,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "858cb99dbbc0037aa41000899c63b09a68edeb89d245e43f41768991a81f49d5",
+  "signature": "4335925a7057a7fb22ad151f9ec1a4e2a1c74aaab39f64dd5dec0a06e6562532",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04351"
 }

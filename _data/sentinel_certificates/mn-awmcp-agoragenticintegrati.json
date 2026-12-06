@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0646018",
+  "certificate_id": "MN-SC-2026-6226629",
   "skill_id": "mn-awmcp-agoragenticintegrati",
   "skill_name": "agoragentic-integrations",
-  "issued_at": "2026-11-29T08:24:06.018Z",
-  "expires_at": "2026-12-06T08:24:06.018Z",
+  "issued_at": "2026-12-06T08:37:06.629Z",
+  "expires_at": "2026-12-13T08:37:06.629Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 6,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "68ee55e1d414adde884019f4dffaa7b244821bc44a581c5ceacd49d59032a0a6",
+  "signature": "5b2ddf73ba28d85f8f02cc2e1d5deaaa2260508176bcdf39f6d69e1e1e1ff1bb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agoragenticintegrati"
 }

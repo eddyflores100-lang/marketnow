@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0690264",
+  "certificate_id": "MN-SC-2026-6254709",
   "skill_id": "mn-awmcp-fhirmcpserver",
   "skill_name": "fhir-mcp-server",
-  "issued_at": "2026-11-29T08:24:50.264Z",
-  "expires_at": "2026-12-06T08:24:50.264Z",
+  "issued_at": "2026-12-06T08:37:34.709Z",
+  "expires_at": "2026-12-13T08:37:34.709Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6db95ae25f731be43c287d8101fc888b7197cfcd193cbc0d2fa907f8f1d58cf0",
+  "signature": "20532a788b38fe2239129eabec4a154d00d5b4da28c3df44b02c6f02948adee3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-fhirmcpserver"
 }

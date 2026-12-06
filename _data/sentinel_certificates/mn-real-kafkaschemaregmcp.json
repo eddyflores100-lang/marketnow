@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0793258",
+  "certificate_id": "MN-SC-2026-6332080",
   "skill_id": "mn-real-kafkaschemaregmcp",
   "skill_name": "kafka-schema-reg-mcp",
-  "issued_at": "2026-11-29T08:26:33.258Z",
-  "expires_at": "2026-12-06T08:26:33.258Z",
+  "issued_at": "2026-12-06T08:38:52.080Z",
+  "expires_at": "2026-12-13T08:38:52.080Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "21acab62a857fb8dfa396ebacbe6f47b12df74f2682c3543b29d482ba29dc0df",
+  "signature": "93210af188cc8261108f520eda5216afd2a04153c4ac89673cd3f5501411075f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-kafkaschemaregmcp"
 }

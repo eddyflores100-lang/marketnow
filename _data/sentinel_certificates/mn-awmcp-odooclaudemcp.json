@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0721401",
+  "certificate_id": "MN-SC-2026-6280892",
   "skill_id": "mn-awmcp-odooclaudemcp",
   "skill_name": "odoo-claude-mcp",
-  "issued_at": "2026-11-29T08:25:21.401Z",
-  "expires_at": "2026-12-06T08:25:21.401Z",
+  "issued_at": "2026-12-06T08:38:00.892Z",
+  "expires_at": "2026-12-13T08:38:00.892Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f28f45796cc1e211eea63ea621a25c3216c0ceb1f66d7790bd8bcc43731484d0",
+  "signature": "9498a00f85e8950e516afe97dc83f8936c63c40420ed67f25876c1931dc0b992",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-odooclaudemcp"
 }

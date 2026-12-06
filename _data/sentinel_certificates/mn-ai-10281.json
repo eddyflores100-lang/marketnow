@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0600830",
+  "certificate_id": "MN-SC-2026-6194976",
   "skill_id": "mn-ai-10281",
   "skill_name": "pdf-tools-mcp",
-  "issued_at": "2026-11-29T08:23:20.830Z",
-  "expires_at": "2026-12-06T08:23:20.830Z",
+  "issued_at": "2026-12-06T08:36:34.976Z",
+  "expires_at": "2026-12-13T08:36:34.976Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1b37833e06ba15db768a666429f090703b27612f9d2a4ac082c420b4f2b0bf5c",
+  "signature": "48790cd6fa87685a4ac78f7a44ca07bd5a18a6ba679ce31c6db85db836bacbb3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-10281"
 }

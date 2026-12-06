@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0732892",
+  "certificate_id": "MN-SC-2026-6289107",
   "skill_id": "mn-awmcp-pyatsmcp",
   "skill_name": "pyATS_MCP",
-  "issued_at": "2026-11-29T08:25:32.892Z",
-  "expires_at": "2026-12-06T08:25:32.892Z",
+  "issued_at": "2026-12-06T08:38:09.107Z",
+  "expires_at": "2026-12-13T08:38:09.107Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "35bc9f0f429064c3e173d75f180208ef4deb84fd2ad57780a9b2d67b79fbd17c",
+  "signature": "f8760cce012327f28a3ac650e9d2c1c92bbf3b741ef8dfe6347afa81bedf020b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-pyatsmcp"
 }

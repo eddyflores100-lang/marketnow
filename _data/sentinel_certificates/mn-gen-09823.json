@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0597753",
+  "certificate_id": "MN-SC-2026-6192639",
   "skill_id": "mn-gen-09823",
   "skill_name": "ollama-mcp-bridge",
-  "issued_at": "2026-11-29T08:23:17.753Z",
-  "expires_at": "2026-12-06T08:23:17.753Z",
+  "issued_at": "2026-12-06T08:36:32.639Z",
+  "expires_at": "2026-12-13T08:36:32.639Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e3f7513e8d65864b2137707ada16506bb54e4aff48142cdbc7afecfd0b4e570c",
+  "signature": "3209e4d69677e6bd91a59b6f3fd9b18901a233e159d090b881ce512c69849174",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09823"
 }

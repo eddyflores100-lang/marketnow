@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0622882",
+  "certificate_id": "MN-SC-2026-6211197",
   "skill_id": "mn-gen-12786",
   "skill_name": "hyperliquid-info-mcp",
-  "issued_at": "2026-11-29T08:23:42.882Z",
-  "expires_at": "2026-12-06T08:23:42.882Z",
+  "issued_at": "2026-12-06T08:36:51.197Z",
+  "expires_at": "2026-12-13T08:36:51.197Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "70cf6edcba3dd249e4683b265130b2d6f9ddd161ccab022d604b505a5dff694a",
+  "signature": "d402eab114f00f439d86bfba12490722810d7ff3d559d960d611c97fde8bc8d0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12786"
 }

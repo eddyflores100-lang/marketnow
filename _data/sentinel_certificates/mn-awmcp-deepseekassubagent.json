@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0742888",
+  "certificate_id": "MN-SC-2026-6297197",
   "skill_id": "mn-awmcp-deepseekassubagent",
   "skill_name": "deepseek-as-subagent",
-  "issued_at": "2026-11-29T08:25:42.888Z",
-  "expires_at": "2026-12-06T08:25:42.888Z",
+  "issued_at": "2026-12-06T08:38:17.197Z",
+  "expires_at": "2026-12-13T08:38:17.197Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "21fda1b2c0c2f144b2ac6ae4bd52d825a25c6e5652de9586fe68e473244595b7",
+  "signature": "97e3c86391bffaf5c8cfc8468f46996c42c8bc22dc128172e50a07becc60f2b5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-deepseekassubagent"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0783566",
+  "certificate_id": "MN-SC-2026-6325566",
   "skill_id": "mn-real-mcptimeplus",
   "skill_name": "mcp-timeplus",
-  "issued_at": "2026-11-29T08:26:23.566Z",
-  "expires_at": "2026-12-06T08:26:23.566Z",
+  "issued_at": "2026-12-06T08:38:45.566Z",
+  "expires_at": "2026-12-13T08:38:45.566Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2e6e244e9953c473b2702fd55e7b795139d46c96dbb44bda79b880a6a9077f12",
+  "signature": "13901f737b5b82972d61ab33d47b77276b8de27c6391a114c8aa70f090fd90bb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcptimeplus"
 }

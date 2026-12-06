@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0662404",
+  "certificate_id": "MN-SC-2026-6237166",
   "skill_id": "mn-awmcp-pluggedinmcpproxy",
   "skill_name": "pluggedin-mcp-proxy",
-  "issued_at": "2026-11-29T08:24:22.404Z",
-  "expires_at": "2026-12-06T08:24:22.404Z",
+  "issued_at": "2026-12-06T08:37:17.166Z",
+  "expires_at": "2026-12-13T08:37:17.166Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7803429e1a3a8050074bac60514fe3a868c8dec68e7af16a5c5b963aa080254b",
+  "signature": "75790312e0b76d989f1380067155d2d6b207866366abb2c8c3a0c3907ad31d99",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-pluggedinmcpproxy"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0586053",
+  "certificate_id": "MN-SC-2026-6185611",
   "skill_id": "mn-gen-08915",
   "skill_name": "MemoryMesh",
-  "issued_at": "2026-11-29T08:23:06.053Z",
-  "expires_at": "2026-12-06T08:23:06.053Z",
+  "issued_at": "2026-12-06T08:36:25.611Z",
+  "expires_at": "2026-12-13T08:36:25.611Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cbfa71b550c512ec96e9eef4c4b5e53767ad513b611d9344e201ef4f12a5aa00",
+  "signature": "1f9dd1112662f62a03698db327fb0b8395d24ad91cdd4cfe0670cd3354a21c58",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-08915"
 }

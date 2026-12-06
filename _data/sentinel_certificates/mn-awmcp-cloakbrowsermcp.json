@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0706859",
+  "certificate_id": "MN-SC-2026-6266084",
   "skill_id": "mn-awmcp-cloakbrowsermcp",
   "skill_name": "cloakbrowser-mcp",
-  "issued_at": "2026-11-29T08:25:06.859Z",
-  "expires_at": "2026-12-06T08:25:06.859Z",
+  "issued_at": "2026-12-06T08:37:46.084Z",
+  "expires_at": "2026-12-13T08:37:46.084Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "85e53a93f5b6912be539bf6113133b732dd33fb6eb402bfd7a3937a69425d1d3",
+  "signature": "16eb6f9ff19452e038923b9a86b2dbe51773c4addf9f3e660d8285cd1c7a5d7e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-cloakbrowsermcp"
 }

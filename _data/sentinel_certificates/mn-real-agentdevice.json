@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0800413",
+  "certificate_id": "MN-SC-2026-6336715",
   "skill_id": "mn-real-agentdevice",
   "skill_name": "agent-device",
-  "issued_at": "2026-11-29T08:26:40.413Z",
-  "expires_at": "2026-12-06T08:26:40.413Z",
+  "issued_at": "2026-12-06T08:38:56.715Z",
+  "expires_at": "2026-12-13T08:38:56.715Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "18e3e196f234e320a74345d173fa20259e9aa572a5c3b28b04f673195537e2c2",
+  "signature": "25a928bf213584b45001456f880d40b769f97a2b3a35a496fed15d9c2f7ac309",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-agentdevice"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0944783",
+  "certificate_id": "MN-SC-2026-6442243",
   "skill_id": "mn-real-tftoracle",
   "skill_name": "tft-oracle",
-  "issued_at": "2026-11-29T08:29:04.783Z",
-  "expires_at": "2026-12-06T08:29:04.783Z",
+  "issued_at": "2026-12-06T08:40:42.243Z",
+  "expires_at": "2026-12-13T08:40:42.243Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b70c8faad5f62fa8500d93500a4c96da6a08e12a5324b2dadb7c450022dc5d47",
+  "signature": "339fecfc581a18445df044db2af7eaa05cc979f32334a1b0395cfa4c9bbae8da",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-tftoracle"
 }

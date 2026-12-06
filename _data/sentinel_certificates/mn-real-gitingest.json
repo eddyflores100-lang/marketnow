@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0832460",
+  "certificate_id": "MN-SC-2026-6359265",
   "skill_id": "mn-real-gitingest",
   "skill_name": "gitingest",
-  "issued_at": "2026-11-29T08:27:12.460Z",
-  "expires_at": "2026-12-06T08:27:12.460Z",
+  "issued_at": "2026-12-06T08:39:19.265Z",
+  "expires_at": "2026-12-13T08:39:19.265Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "34b6eb027aa9264c6073eb380d6934e6cb0557fab3a24fb9464db0ad1f5e4c72",
+  "signature": "98cb09f8678c5af6ca688041a2b61857be58cee8b98bcf7c57432436a8eb8b29",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-gitingest"
 }

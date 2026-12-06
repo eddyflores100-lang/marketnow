@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0956899",
+  "certificate_id": "MN-SC-2026-6450246",
   "skill_id": "mn-real-mcpserverchatsum",
   "skill_name": "mcp-server-chatsum",
-  "issued_at": "2026-11-29T08:29:16.899Z",
-  "expires_at": "2026-12-06T08:29:16.899Z",
+  "issued_at": "2026-12-06T08:40:50.246Z",
+  "expires_at": "2026-12-13T08:40:50.246Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fb7c7c01d56d663c7f2b5ecb7db4248aa5686ae7a347a07a37771d3cfbb8440a",
+  "signature": "5576952ef005ac439f0510f5cb1eae4332f6af0140e36dfdb6b5f462ca7f7c8c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpserverchatsum"
 }

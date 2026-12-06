@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0757593",
+  "certificate_id": "MN-SC-2026-6306965",
   "skill_id": "mn-awmcp-solmailmcp",
   "skill_name": "solmail-mcp",
-  "issued_at": "2026-11-29T08:25:57.593Z",
-  "expires_at": "2026-12-06T08:25:57.593Z",
+  "issued_at": "2026-12-06T08:38:26.965Z",
+  "expires_at": "2026-12-13T08:38:26.965Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9bcdc07bc366f5819c103f225c55f7db27e7ff0786d980ff80649d9d871b0e0e",
+  "signature": "bba5afeb239d4641912c64cc645a939c37453fdbe7f8a4a3b1600c30a812c8a9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-solmailmcp"
 }

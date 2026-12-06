@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0535899",
+  "certificate_id": "MN-SC-2026-6145655",
   "skill_id": "mn-gen-04084",
   "skill_name": "fizzy-mcp",
-  "issued_at": "2026-11-29T08:22:15.899Z",
-  "expires_at": "2026-12-06T08:22:15.899Z",
+  "issued_at": "2026-12-06T08:35:45.655Z",
+  "expires_at": "2026-12-13T08:35:45.655Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9859ada00071b97af6999d9c48854858c28e688c8b29725e86a40389053a3e28",
+  "signature": "62d488826ee2ffa9dc41f44da0b6d90383441be693107e967e3e9032c2cda7d2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04084"
 }

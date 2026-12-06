@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0936744",
+  "certificate_id": "MN-SC-2026-6436382",
   "skill_id": "mn-real-yolfiagent",
   "skill_name": "yolfi-agent",
-  "issued_at": "2026-11-29T08:28:56.744Z",
-  "expires_at": "2026-12-06T08:28:56.744Z",
+  "issued_at": "2026-12-06T08:40:36.382Z",
+  "expires_at": "2026-12-13T08:40:36.382Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0a848c92438329754ff31a12dbe0293e961f8085d4814cf14694e226a66e0d15",
+  "signature": "1b097a3482321a7dda05ec435a2181aa479da5ac8233062c7df3ec02026a4b66",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-yolfiagent"
 }

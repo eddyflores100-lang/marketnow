@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0617397",
+  "certificate_id": "MN-SC-2026-6207101",
   "skill_id": "mn-gen-12276",
   "skill_name": "substack-mcp",
-  "issued_at": "2026-11-29T08:23:37.397Z",
-  "expires_at": "2026-12-06T08:23:37.397Z",
+  "issued_at": "2026-12-06T08:36:47.101Z",
+  "expires_at": "2026-12-13T08:36:47.101Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a0ee47de6b75e178f8307eee66ccb63d4410b630c4e4f0ed8c3c242cd78f216c",
+  "signature": "35891af1e63e36cdb63d5e2c6d430fd4482aef7ba54bb7624bd566b6f565c962",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12276"
 }

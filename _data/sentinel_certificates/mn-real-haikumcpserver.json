@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0892105",
+  "certificate_id": "MN-SC-2026-6408062",
   "skill_id": "mn-real-haikumcpserver",
   "skill_name": "haiku-mcp-server",
-  "issued_at": "2026-11-29T08:28:12.105Z",
-  "expires_at": "2026-12-06T08:28:12.105Z",
+  "issued_at": "2026-12-06T08:40:08.062Z",
+  "expires_at": "2026-12-13T08:40:08.062Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dfb9d46a233f93e0daca9ffb0dac0feddc07802c604d1ce8e0fc09e6b724d642",
+  "signature": "2a870764517fdc964241a43272665104a25f8873e3b1400779efa4ae416d6848",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-haikumcpserver"
 }

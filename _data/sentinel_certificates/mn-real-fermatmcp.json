@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0859091",
+  "certificate_id": "MN-SC-2026-6385581",
   "skill_id": "mn-real-fermatmcp",
   "skill_name": "fermat-mcp",
-  "issued_at": "2026-11-29T08:27:39.091Z",
-  "expires_at": "2026-12-06T08:27:39.091Z",
+  "issued_at": "2026-12-06T08:39:45.581Z",
+  "expires_at": "2026-12-13T08:39:45.581Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3026d41352403966348db3cd9715cf8deb759ab317077939c97b0de90dc621e8",
+  "signature": "e97a6e3d8a0a9f4e4a8cee5d31fd6fd2fa22d63270aaa407bbc77a953696c435",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-fermatmcp"
 }

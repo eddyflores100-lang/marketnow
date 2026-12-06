@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0684195",
+  "certificate_id": "MN-SC-2026-6253408",
   "skill_id": "mn-awmcp-heoragentmcp",
   "skill_name": "heor-agent-mcp",
-  "issued_at": "2026-11-29T08:24:44.195Z",
-  "expires_at": "2026-12-06T08:24:44.195Z",
+  "issued_at": "2026-12-06T08:37:33.408Z",
+  "expires_at": "2026-12-13T08:37:33.408Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 6,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "14d60ff8c44926300722138e5f4bb897bcebe25a8e6b7c94078255f950cb6bb2",
+  "signature": "b4a9562cc05d292bc2acf9893c99012540f5f65cc73dccc7c2258e56845b0b70",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-heoragentmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0732190",
+  "certificate_id": "MN-SC-2026-6288650",
   "skill_id": "mn-awmcp-agybridge",
   "skill_name": "agy-bridge",
-  "issued_at": "2026-11-29T08:25:32.190Z",
-  "expires_at": "2026-12-06T08:25:32.190Z",
+  "issued_at": "2026-12-06T08:38:08.650Z",
+  "expires_at": "2026-12-13T08:38:08.650Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cbadace498d79c0796aee06f0e93611a285ea4d275d4712bc0cea79b95a13302",
+  "signature": "9d7cac81d270aacf83c6c2574a9c98ac25b4e21008d66cd00abc22436ebacec6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agybridge"
 }

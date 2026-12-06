@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0805132",
+  "certificate_id": "MN-SC-2026-6339925",
   "skill_id": "mn-real-npmmcp",
   "skill_name": "npm-mcp",
-  "issued_at": "2026-11-29T08:26:45.132Z",
-  "expires_at": "2026-12-06T08:26:45.132Z",
+  "issued_at": "2026-12-06T08:38:59.925Z",
+  "expires_at": "2026-12-13T08:38:59.925Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1faf053925d674b8c19a0987e9b2b80ca687943a0a578809ca3d0ee3721d1301",
+  "signature": "539ea2c38e358efe39d85a4e2045d5504c832d0a507a374b9525f5ae47d86fdb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-npmmcp"
 }

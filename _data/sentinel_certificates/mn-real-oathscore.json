@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0918415",
+  "certificate_id": "MN-SC-2026-6426807",
   "skill_id": "mn-real-oathscore",
   "skill_name": "oathscore",
-  "issued_at": "2026-11-29T08:28:38.415Z",
-  "expires_at": "2026-12-06T08:28:38.415Z",
+  "issued_at": "2026-12-06T08:40:26.807Z",
+  "expires_at": "2026-12-13T08:40:26.807Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7426c76fe862708cd480844b1ebbd91aa1118afc0061d1aa31b2994406dc08de",
+  "signature": "3b4e644914243d03460689fe9ebf57d8e47a234c085f3991533170c6c2330849",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-oathscore"
 }

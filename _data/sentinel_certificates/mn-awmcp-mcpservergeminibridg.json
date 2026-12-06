@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0650991",
+  "certificate_id": "MN-SC-2026-6230150",
   "skill_id": "mn-awmcp-mcpservergeminibridg",
   "skill_name": "mcp-server-gemini-bridge",
-  "issued_at": "2026-11-29T08:24:10.991Z",
-  "expires_at": "2026-12-06T08:24:10.991Z",
+  "issued_at": "2026-12-06T08:37:10.150Z",
+  "expires_at": "2026-12-13T08:37:10.150Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "adb7e67e986b3c36a4b833507e75b5904e2d335e3bf1e02b57cac85a519c46ed",
+  "signature": "3c63d5d19d3263803e2739c5812454a21239f21b7450bc4161b758557b33d007",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpservergeminibridg"
 }

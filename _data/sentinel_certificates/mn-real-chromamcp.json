@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0779980",
+  "certificate_id": "MN-SC-2026-6323663",
   "skill_id": "mn-real-chromamcp",
   "skill_name": "chroma-mcp",
-  "issued_at": "2026-11-29T08:26:19.980Z",
-  "expires_at": "2026-12-06T08:26:19.980Z",
+  "issued_at": "2026-12-06T08:38:43.663Z",
+  "expires_at": "2026-12-13T08:38:43.663Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f3c09ef5fa639853157a172f6b18da9a122788128c576cdefb392637bbe00d67",
+  "signature": "b6b9c499ef27d5bd417c8533a6f919033177e1976b5980a26342d091e4c9bda2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-chromamcp"
 }

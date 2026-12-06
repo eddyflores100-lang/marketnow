@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0822125",
+  "certificate_id": "MN-SC-2026-6351987",
   "skill_id": "mn-real-repograph",
   "skill_name": "repo-graph",
-  "issued_at": "2026-11-29T08:27:02.125Z",
-  "expires_at": "2026-12-06T08:27:02.125Z",
+  "issued_at": "2026-12-06T08:39:11.987Z",
+  "expires_at": "2026-12-13T08:39:11.987Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "304a90971a2b7d589ce9063769e0171d5f3266f3e5ee1e9549305f4b9f4d42c8",
+  "signature": "04d515fd54abfad0acb7889547a460480c249580b4cc8389f84b841391e15c33",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-repograph"
 }

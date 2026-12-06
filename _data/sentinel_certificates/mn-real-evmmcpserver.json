@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0917411",
+  "certificate_id": "MN-SC-2026-6426089",
   "skill_id": "mn-real-evmmcpserver",
   "skill_name": "evm-mcp-server",
-  "issued_at": "2026-11-29T08:28:37.411Z",
-  "expires_at": "2026-12-06T08:28:37.411Z",
+  "issued_at": "2026-12-06T08:40:26.089Z",
+  "expires_at": "2026-12-13T08:40:26.089Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "470fcad970d4347b271b949fb676b3d996864c57b67db0b8ef053fbea79943a4",
+  "signature": "013295d70f694483835fde6451b5caaf2cb2a7aaef3696bc86501929b3428ec6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-evmmcpserver"
 }

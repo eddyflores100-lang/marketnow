@@ -1,18 +1,18 @@
 {
-  "certificate_id": "MN-SC-2026-0748980",
+  "certificate_id": "MN-SC-2026-6300528",
   "skill_id": "mn-awmcp-mcpsshmanager",
   "skill_name": "mcp-ssh-manager",
-  "issued_at": "2026-11-29T08:25:48.980Z",
-  "expires_at": "2026-12-06T08:25:48.980Z",
+  "issued_at": "2026-12-06T08:38:20.528Z",
+  "expires_at": "2026-12-13T08:38:20.528Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
-  "overall_score": 9,
+  "overall_score": 5,
   "max_score": 10,
-  "risk_level": "medium",
+  "risk_level": "high",
   "risk_breakdown": {
-    "l15_l16_l17": "medium",
+    "l15_l16_l17": "high",
     "l17_quarantine_recommended": false,
     "l2": "not_available",
-    "final": "medium"
+    "final": "high"
   },
   "layers_run": {
     "l15": true,
@@ -23,7 +23,7 @@
     "l15_findings": 1,
     "l16_semgrep_findings": 0,
     "l16_secret_findings": 0,
-    "l16_osv_findings": 0,
+    "l16_osv_findings": 2,
     "l2_execution_status": null
   },
   "artifact": {
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e24cadf76439893864fab6a125e189995396826ed3239db075bf152dbb4c1535",
+  "signature": "247cecdd06589c92f038009b2a92d82c0f87709b99a23860ffb90f0d784b2076",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpsshmanager"
 }

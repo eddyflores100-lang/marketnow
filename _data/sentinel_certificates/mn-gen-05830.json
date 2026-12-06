@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0555833",
+  "certificate_id": "MN-SC-2026-6160348",
   "skill_id": "mn-gen-05830",
   "skill_name": "llmwiki",
-  "issued_at": "2026-11-29T08:22:35.833Z",
-  "expires_at": "2026-12-06T08:22:35.833Z",
+  "issued_at": "2026-12-06T08:36:00.348Z",
+  "expires_at": "2026-12-13T08:36:00.348Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1e87f5103f211db02a4df5fea4b1ca59cca872a4eac936e971f39e1f43fd617d",
+  "signature": "64036354ca316123c934de53ddba6228a50d26b9175c6d9a7dbcec01ccd2ebf6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05830"
 }

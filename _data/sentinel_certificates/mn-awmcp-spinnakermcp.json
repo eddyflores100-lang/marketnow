@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0713599",
+  "certificate_id": "MN-SC-2026-6275190",
   "skill_id": "mn-awmcp-spinnakermcp",
   "skill_name": "spinnaker-mcp",
-  "issued_at": "2026-11-29T08:25:13.599Z",
-  "expires_at": "2026-12-06T08:25:13.599Z",
+  "issued_at": "2026-12-06T08:37:55.190Z",
+  "expires_at": "2026-12-13T08:37:55.190Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "99ab3711b48d5e72f5ccda9302d7cdd79714c97a462f3ca21942c4588f8bc4cd",
+  "signature": "89fd1cc8caa821d79f2f5b83ccd64b883a01c56d099ad9931f95560d604725b3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-spinnakermcp"
 }

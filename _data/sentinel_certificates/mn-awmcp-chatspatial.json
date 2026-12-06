@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0680668",
+  "certificate_id": "MN-SC-2026-6250980",
   "skill_id": "mn-awmcp-chatspatial",
   "skill_name": "ChatSpatial",
-  "issued_at": "2026-11-29T08:24:40.668Z",
-  "expires_at": "2026-12-06T08:24:40.668Z",
+  "issued_at": "2026-12-06T08:37:30.980Z",
+  "expires_at": "2026-12-13T08:37:30.980Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "be4d435f31a2f2a1a5b8377d140d166b18d9f381eae823cac1e189daf4f48b3e",
+  "signature": "296b7a5b5217a040ccabc65c4ba3d8dace2ae948b86e12bc755920382a4cd640",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-chatspatial"
 }

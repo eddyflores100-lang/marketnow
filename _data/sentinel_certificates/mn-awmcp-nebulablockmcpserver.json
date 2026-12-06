@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0718126",
+  "certificate_id": "MN-SC-2026-6278570",
   "skill_id": "mn-awmcp-nebulablockmcpserver",
   "skill_name": "nebulablock-mcp-server",
-  "issued_at": "2026-11-29T08:25:18.126Z",
-  "expires_at": "2026-12-06T08:25:18.126Z",
+  "issued_at": "2026-12-06T08:37:58.570Z",
+  "expires_at": "2026-12-13T08:37:58.570Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f13d50cdf7c1cb889ba0e51670d54d91bd79ee4e7dd9ad0bf4966d9b290083de",
+  "signature": "40cb30a39651be5c63c8ea8be052a45286c395daf1db3f4c580962299a978418",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-nebulablockmcpserver"
 }

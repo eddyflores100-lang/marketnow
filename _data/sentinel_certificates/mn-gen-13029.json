@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0625193",
+  "certificate_id": "MN-SC-2026-6212918",
   "skill_id": "mn-gen-13029",
   "skill_name": "unphurl-mcp",
-  "issued_at": "2026-11-29T08:23:45.193Z",
-  "expires_at": "2026-12-06T08:23:45.193Z",
+  "issued_at": "2026-12-06T08:36:52.918Z",
+  "expires_at": "2026-12-13T08:36:52.918Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d5a1a4e4036cc016cd093565f8d360bdf1e87d51bdf60af4b38b66750dfdec16",
+  "signature": "661cbfc2b8eca6701b9bfe7263cf5e3c79617e0d6ffa0ea0771bb26383643351",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13029"
 }

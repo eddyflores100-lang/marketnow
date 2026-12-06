@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0859760",
+  "certificate_id": "MN-SC-2026-6385969",
   "skill_id": "mn-real-filtermcpserver",
   "skill_name": "filter-mcp-server",
-  "issued_at": "2026-11-29T08:27:39.760Z",
-  "expires_at": "2026-12-06T08:27:39.760Z",
+  "issued_at": "2026-12-06T08:39:45.969Z",
+  "expires_at": "2026-12-13T08:39:45.969Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d26fb1c8b41e0b7c9ee38810f9f2fc83a5eeb4691e365d71c598467ebfabe4e4",
+  "signature": "c1b25cc08dbad7121b0a9a14a3be7ee90cc81c0a37ce29771a11cdcf39815fc7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-filtermcpserver"
 }

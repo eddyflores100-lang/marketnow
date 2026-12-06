@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0942287",
+  "certificate_id": "MN-SC-2026-6440430",
   "skill_id": "mn-real-dolphin",
   "skill_name": "dolphin",
-  "issued_at": "2026-11-29T08:29:02.287Z",
-  "expires_at": "2026-12-06T08:29:02.287Z",
+  "issued_at": "2026-12-06T08:40:40.430Z",
+  "expires_at": "2026-12-13T08:40:40.430Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c4304d51d9172550e2e813cb0c34ca9739d5512a7a35bf424837e8e2a8987d0c",
+  "signature": "f31040554e797c2ea3349101118d12618ec6dcb1590c76784929f7e68b7eba3b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-dolphin"
 }

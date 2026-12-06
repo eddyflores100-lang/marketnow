@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0673016",
+  "certificate_id": "MN-SC-2026-6245253",
   "skill_id": "mn-awmcp-texttomodel",
   "skill_name": "text-to-model",
-  "issued_at": "2026-11-29T08:24:33.016Z",
-  "expires_at": "2026-12-06T08:24:33.016Z",
+  "issued_at": "2026-12-06T08:37:25.253Z",
+  "expires_at": "2026-12-13T08:37:25.253Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "812edad89c61c8fa5910177bba3dace06364615a77d2e02116f9093a710d31b9",
+  "signature": "84956564f3ff5301cacf4ae45fb514386fb2fb65b59ce704998e82faee0b35c6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-texttomodel"
 }

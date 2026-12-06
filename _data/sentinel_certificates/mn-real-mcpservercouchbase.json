@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0780499",
+  "certificate_id": "MN-SC-2026-6323966",
   "skill_id": "mn-real-mcpservercouchbase",
   "skill_name": "mcp-server-couchbase",
-  "issued_at": "2026-11-29T08:26:20.499Z",
-  "expires_at": "2026-12-06T08:26:20.499Z",
+  "issued_at": "2026-12-06T08:38:43.966Z",
+  "expires_at": "2026-12-13T08:38:43.966Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "27e6a36fb92f7fe7e3e2601966cc789d1f2e6f99995a66b4ba4da94b4d32d198",
+  "signature": "fa71710d533f7588d2d6ac767bd5b0b3956f6089f7700348215b6f3590747733",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpservercouchbase"
 }

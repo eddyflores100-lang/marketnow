@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0630657",
+  "certificate_id": "MN-SC-2026-6216768",
   "skill_id": "mn-gen-13506",
   "skill_name": "wopee-mcp",
-  "issued_at": "2026-11-29T08:23:50.657Z",
-  "expires_at": "2026-12-06T08:23:50.657Z",
+  "issued_at": "2026-12-06T08:36:56.768Z",
+  "expires_at": "2026-12-13T08:36:56.768Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "978c1486ff446f3824fd91fd7a6ebc47b7878f403445db774954875e9ac87fe8",
+  "signature": "b74d636f7b8e798038b7ccdb823054ce611dfadf86168691a119777ffd815e53",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13506"
 }

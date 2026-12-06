@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0793515",
+  "certificate_id": "MN-SC-2026-6332204",
   "skill_id": "mn-real-agrobrmcp",
   "skill_name": "agrobr-mcp",
-  "issued_at": "2026-11-29T08:26:33.515Z",
-  "expires_at": "2026-12-06T08:26:33.515Z",
+  "issued_at": "2026-12-06T08:38:52.204Z",
+  "expires_at": "2026-12-13T08:38:52.204Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d0bbfc84ce392ffdf21d4be10b7c58f10014f6aeed10a1408b5d7b8f83e5c04b",
+  "signature": "9520488967ef21b0f53f5625d7b114de91438a50b862800134d282d319d570dc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-agrobrmcp"
 }

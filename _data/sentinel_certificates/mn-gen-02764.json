@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0520907",
+  "certificate_id": "MN-SC-2026-6134612",
   "skill_id": "mn-gen-02764",
   "skill_name": "mcp-context-forge",
-  "issued_at": "2026-11-29T08:22:00.907Z",
-  "expires_at": "2026-12-06T08:22:00.907Z",
+  "issued_at": "2026-12-06T08:35:34.612Z",
+  "expires_at": "2026-12-13T08:35:34.612Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dfd0a17ae855ebabf8e381936f31b5eb3c46bec2ecfb76935414d00cbc1473a7",
+  "signature": "5a6df06d42eb88be4c651459eb978c35640044ca1f6b35b0a8bb56b194c15b45",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02764"
 }

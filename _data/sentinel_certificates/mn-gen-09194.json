@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0588887",
+  "certificate_id": "MN-SC-2026-6187642",
   "skill_id": "mn-gen-09194",
   "skill_name": "monarch-mcp-server",
-  "issued_at": "2026-11-29T08:23:08.887Z",
-  "expires_at": "2026-12-06T08:23:08.887Z",
+  "issued_at": "2026-12-06T08:36:27.642Z",
+  "expires_at": "2026-12-13T08:36:27.642Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "45bc8e1ed822f6655c867919c5596bddc75d871735addf22924f7981b8788006",
+  "signature": "e4b7549afa7a002010e744367e9f36c44860faad33bfd6d98f449076daeeaa73",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09194"
 }

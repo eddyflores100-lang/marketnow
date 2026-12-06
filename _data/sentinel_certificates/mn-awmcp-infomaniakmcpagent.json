@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0717686",
+  "certificate_id": "MN-SC-2026-6278277",
   "skill_id": "mn-awmcp-infomaniakmcpagent",
   "skill_name": "infomaniak-mcp-agent",
-  "issued_at": "2026-11-29T08:25:17.686Z",
-  "expires_at": "2026-12-06T08:25:17.686Z",
+  "issued_at": "2026-12-06T08:37:58.277Z",
+  "expires_at": "2026-12-13T08:37:58.277Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5e3bbe6be47d1ffc3450fa08a62827860fcfa693562422bfe86295c464ed1436",
+  "signature": "71646686f182d5a111c902f190716e4c743377c1fb6030951fabf63c750c6291",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-infomaniakmcpagent"
 }

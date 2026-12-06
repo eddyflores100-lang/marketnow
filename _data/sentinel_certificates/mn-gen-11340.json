@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0609876",
+  "certificate_id": "MN-SC-2026-6201632",
   "skill_id": "mn-gen-11340",
   "skill_name": "rss-feeds-mcp",
-  "issued_at": "2026-11-29T08:23:29.876Z",
-  "expires_at": "2026-12-06T08:23:29.876Z",
+  "issued_at": "2026-12-06T08:36:41.632Z",
+  "expires_at": "2026-12-13T08:36:41.632Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "aeee7f5d62c75126eabffbfe9c16564afddf3a03ec19d930759825d955c42bed",
+  "signature": "1a32bc32d3d730b9aed4689a2d001c1d50e0d2f03443eade5e5199780a0b9b02",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11340"
 }

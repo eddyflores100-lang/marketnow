@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0958632",
+  "certificate_id": "MN-SC-2026-6451410",
   "skill_id": "mn-real-annota",
   "skill_name": "annota",
-  "issued_at": "2026-11-29T08:29:18.632Z",
-  "expires_at": "2026-12-06T08:29:18.632Z",
+  "issued_at": "2026-12-06T08:40:51.410Z",
+  "expires_at": "2026-12-13T08:40:51.410Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6bb26b3e1220d4b49cb70eb0e602a82787bf9df11813404fed0f72ee149afce7",
+  "signature": "5bc2bb051c5df61584e9a4310cbb2f31024530895864bd89519e977620d416fd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-annota"
 }

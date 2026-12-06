@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0904238",
+  "certificate_id": "MN-SC-2026-6416792",
   "skill_id": "mn-real-blocknativemcp",
   "skill_name": "blocknative-mcp",
-  "issued_at": "2026-11-29T08:28:24.238Z",
-  "expires_at": "2026-12-06T08:28:24.238Z",
+  "issued_at": "2026-12-06T08:40:16.792Z",
+  "expires_at": "2026-12-13T08:40:16.792Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cf6133636a38b135338812d7a0390a654d563d1a18f9c05bdec20298114fdf2b",
+  "signature": "496e9905cef28b04f0701691205b5cdfd9042fa7af08c1e0057ec1958ee6383a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-blocknativemcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0753896",
+  "certificate_id": "MN-SC-2026-6304441",
   "skill_id": "mn-awmcp-agentmq",
   "skill_name": "agent-mq",
-  "issued_at": "2026-11-29T08:25:53.896Z",
-  "expires_at": "2026-12-06T08:25:53.896Z",
+  "issued_at": "2026-12-06T08:38:24.441Z",
+  "expires_at": "2026-12-13T08:38:24.441Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9e047a35a0067fa8f3197591e0025403ccc04e7fbbeb129cfb80d2b857a7ac89",
+  "signature": "2413bbd0a63638b7bca0a50f6555d2d3ffcf9229124430d388b3132814d92c43",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agentmq"
 }

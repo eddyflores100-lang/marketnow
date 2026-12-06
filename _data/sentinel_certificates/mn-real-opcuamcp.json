@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0866660",
+  "certificate_id": "MN-SC-2026-6390745",
   "skill_id": "mn-real-opcuamcp",
   "skill_name": "opcua-mcp",
-  "issued_at": "2026-11-29T08:27:46.660Z",
-  "expires_at": "2026-12-06T08:27:46.660Z",
+  "issued_at": "2026-12-06T08:39:50.745Z",
+  "expires_at": "2026-12-13T08:39:50.745Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "440a553ce9641503a2e2e0a3b8edb4eceff03596fcf17a986897a67008a31709",
+  "signature": "26da61250399cb8bf25dbf929f0290a9af65161cb0b3a8b4a3d53127a6484db5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-opcuamcp"
 }

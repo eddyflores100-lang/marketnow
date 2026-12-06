@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0724127",
+  "certificate_id": "MN-SC-2026-6283033",
   "skill_id": "mn-awmcp-mcpnutanix",
   "skill_name": "mcp-nutanix",
-  "issued_at": "2026-11-29T08:25:24.127Z",
-  "expires_at": "2026-12-06T08:25:24.127Z",
+  "issued_at": "2026-12-06T08:38:03.033Z",
+  "expires_at": "2026-12-13T08:38:03.033Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3b16eff09dfcbcbd3817ddd22dedd92f1e85229236527823127206b3fcf93774",
+  "signature": "cf9261e5c50915b9dd781fff4d224f7dadb2de4e5a366bd5db6ccc67d647eb0c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpnutanix"
 }

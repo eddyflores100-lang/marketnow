@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0520107",
+  "certificate_id": "MN-SC-2026-6134057",
   "skill_id": "mn-gen-02737",
   "skill_name": "context-awesome",
-  "issued_at": "2026-11-29T08:22:00.107Z",
-  "expires_at": "2026-12-06T08:22:00.107Z",
+  "issued_at": "2026-12-06T08:35:34.057Z",
+  "expires_at": "2026-12-13T08:35:34.057Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d351cdd618422e643f21ff9ac8e222b66731f67f91821753765a65a3b8a40a25",
+  "signature": "1c268e447fabc74bd52f06025b22bbf99548bf1eb0fc9458f28b9271719b90ea",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02737"
 }

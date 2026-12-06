@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0971153",
+  "certificate_id": "MN-SC-2026-6460140",
   "skill_id": "mn-real-localfaissmcp",
   "skill_name": "local_faiss_mcp",
-  "issued_at": "2026-11-29T08:29:31.153Z",
-  "expires_at": "2026-12-06T08:29:31.153Z",
+  "issued_at": "2026-12-06T08:41:00.140Z",
+  "expires_at": "2026-12-13T08:41:00.140Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5b714cf1707931862573f918189bdb0f294661a2b24ac12cfdb7317727dff47e",
+  "signature": "a7b6c25f225b930fa6fd6b965181b0f7ce37e359097e00316c7d1544445218fb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-localfaissmcp"
 }

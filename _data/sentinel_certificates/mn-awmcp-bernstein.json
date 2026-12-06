@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0734485",
+  "certificate_id": "MN-SC-2026-6290355",
   "skill_id": "mn-awmcp-bernstein",
   "skill_name": "bernstein",
-  "issued_at": "2026-11-29T08:25:34.485Z",
-  "expires_at": "2026-12-06T08:25:34.485Z",
+  "issued_at": "2026-12-06T08:38:10.355Z",
+  "expires_at": "2026-12-13T08:38:10.355Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b35cac3e199beda1df0027753e8072a5f885d6b21f032c1ae4dd1d596b1c178a",
+  "signature": "03609efc0e0952b2fa0f0abb57959dea5a8f47ad866da9d5ba09c1d752151298",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-bernstein"
 }

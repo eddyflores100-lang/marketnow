@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0862828",
+  "certificate_id": "MN-SC-2026-6388009",
   "skill_id": "mn-real-mcpr",
   "skill_name": "MCPR",
-  "issued_at": "2026-11-29T08:27:42.828Z",
-  "expires_at": "2026-12-06T08:27:42.828Z",
+  "issued_at": "2026-12-06T08:39:48.009Z",
+  "expires_at": "2026-12-13T08:39:48.009Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e264b481123aa7c4bef18399c0d8cfca5827ac154c8b21a9b4e3137901c0c0a2",
+  "signature": "d8527d8b8d7660cb82454067d743fee61b82975944d717c5271bb1e30997eaae",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpr"
 }

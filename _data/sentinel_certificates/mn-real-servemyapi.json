@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0822745",
+  "certificate_id": "MN-SC-2026-6352430",
   "skill_id": "mn-real-servemyapi",
   "skill_name": "serveMyAPI",
-  "issued_at": "2026-11-29T08:27:02.745Z",
-  "expires_at": "2026-12-06T08:27:02.745Z",
+  "issued_at": "2026-12-06T08:39:12.430Z",
+  "expires_at": "2026-12-13T08:39:12.430Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "939f39925d888dbd45a1d1d9a84a9cfac486c8c131919d0647c7cabd46ff7dc4",
+  "signature": "beb11305238b517894b83348efe37ed55dbd115c54e741ccccd5ff6e4da8e66d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-servemyapi"
 }

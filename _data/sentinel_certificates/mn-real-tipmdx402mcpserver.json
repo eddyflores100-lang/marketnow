@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0845469",
+  "certificate_id": "MN-SC-2026-6376488",
   "skill_id": "mn-real-tipmdx402mcpserver",
   "skill_name": "tip-md-x402-mcp-server",
-  "issued_at": "2026-11-29T08:27:25.469Z",
-  "expires_at": "2026-12-06T08:27:25.469Z",
+  "issued_at": "2026-12-06T08:39:36.488Z",
+  "expires_at": "2026-12-13T08:39:36.488Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d0aa3389ce26f87e2ff1905bcfc0985e3e63d3dcd7e564872e566f0100d96630",
+  "signature": "68b13589333f058dc46ffd50a5bffe05475ac5077e257af129ef602783eada8b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-tipmdx402mcpserver"
 }

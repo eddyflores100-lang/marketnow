@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0596125",
+  "certificate_id": "MN-SC-2026-6191564",
   "skill_id": "mn-net-09716",
   "skill_name": "obsidian-local-rest-api",
-  "issued_at": "2026-11-29T08:23:16.125Z",
-  "expires_at": "2026-12-06T08:23:16.125Z",
+  "issued_at": "2026-12-06T08:36:31.565Z",
+  "expires_at": "2026-12-13T08:36:31.565Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a62da36bc34212f98109be1954debad1f33dede3a729298cbdee84f5e2e10bb6",
+  "signature": "82731408b29e2c99a45256a44d0c88c3b2168d471c9522222553c03798df87e0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-net-09716"
 }

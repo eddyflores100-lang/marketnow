@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0520762",
+  "certificate_id": "MN-SC-2026-6134505",
   "skill_id": "mn-gen-02761",
   "skill_name": "context7",
-  "issued_at": "2026-11-29T08:22:00.762Z",
-  "expires_at": "2026-12-06T08:22:00.762Z",
+  "issued_at": "2026-12-06T08:35:34.505Z",
+  "expires_at": "2026-12-13T08:35:34.505Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1b761caaa4e2cae30169c1bef28dfe74c0ee80c00fb2452c2cc4eb4718457f15",
+  "signature": "c651bf608d43e2900a1df1e67428311b0572a0cc11bd901eadf10e1f4df53890",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02761"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0829198",
+  "certificate_id": "MN-SC-2026-6356856",
   "skill_id": "mn-real-uiannotatormcp",
   "skill_name": "ui-annotator-mcp",
-  "issued_at": "2026-11-29T08:27:09.198Z",
-  "expires_at": "2026-12-06T08:27:09.198Z",
+  "issued_at": "2026-12-06T08:39:16.856Z",
+  "expires_at": "2026-12-13T08:39:16.856Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d8da2eba555e4e77d82422290cfa5e8cd2fe931a51ad3f23beb881d6b4f5d98b",
+  "signature": "02c9f4df7a967e6e11f30f9069d6980cf8b8a15eaf15b092f9dcabe4d884277a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-uiannotatormcp"
 }

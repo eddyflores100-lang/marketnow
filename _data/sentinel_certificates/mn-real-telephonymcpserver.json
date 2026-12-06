@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0768828",
+  "certificate_id": "MN-SC-2026-6315801",
   "skill_id": "mn-real-telephonymcpserver",
   "skill_name": "telephony-mcp-server",
-  "issued_at": "2026-11-29T08:26:08.828Z",
-  "expires_at": "2026-12-06T08:26:08.828Z",
+  "issued_at": "2026-12-06T08:38:35.801Z",
+  "expires_at": "2026-12-13T08:38:35.801Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "36dccb6c84049aebcf84f0606865bdafe5652f27061bffe2398c774f96f5c4fe",
+  "signature": "771ee56e99c8e49260dcad9643cbb8e5de1a0f013694107d8c70cba492071ac9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-telephonymcpserver"
 }

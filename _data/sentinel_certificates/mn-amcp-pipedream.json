@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0639353",
+  "certificate_id": "MN-SC-2026-6222433",
   "skill_id": "mn-amcp-pipedream",
   "skill_name": "pipedream",
-  "issued_at": "2026-11-29T08:23:59.353Z",
-  "expires_at": "2026-12-06T08:23:59.353Z",
+  "issued_at": "2026-12-06T08:37:02.433Z",
+  "expires_at": "2026-12-13T08:37:02.433Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a38de6a723ef29f42e1f3b6ac218c63fad83152ec07f602cf08ea368153eaae0",
+  "signature": "b95427bb83e49daa6a0a8954c4999dedfec7c90a28644c275491520b4a134cd2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-amcp-pipedream"
 }

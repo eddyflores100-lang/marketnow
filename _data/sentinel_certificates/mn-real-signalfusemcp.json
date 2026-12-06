@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0898503",
+  "certificate_id": "MN-SC-2026-6412622",
   "skill_id": "mn-real-signalfusemcp",
   "skill_name": "signalfuse-mcp",
-  "issued_at": "2026-11-29T08:28:18.503Z",
-  "expires_at": "2026-12-06T08:28:18.503Z",
+  "issued_at": "2026-12-06T08:40:12.622Z",
+  "expires_at": "2026-12-13T08:40:12.622Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b7d43341604debff5e5c34ac8fd999fab1fd31031e25ce0d16679217d4ef1060",
+  "signature": "63df1137051ca13661e716d2856d7ba0c75c691b8cfb822aeb081eb623ed4075",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-signalfusemcp"
 }

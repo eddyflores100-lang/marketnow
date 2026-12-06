@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0685127",
+  "certificate_id": "MN-SC-2026-6254009",
   "skill_id": "mn-awmcp-ariamcpserver",
   "skill_name": "aria-mcp-server",
-  "issued_at": "2026-11-29T08:24:45.127Z",
-  "expires_at": "2026-12-06T08:24:45.127Z",
+  "issued_at": "2026-12-06T08:37:34.009Z",
+  "expires_at": "2026-12-13T08:37:34.009Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "eac2d47f2c00afa728eaf26546d676204ed12996d5428194c27bff04d8a544b3",
+  "signature": "fb8c37a5dba2e90b03e1ef08bd7fcc7a7d61980514e62e4ee89532acee66b1ee",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-ariamcpserver"
 }

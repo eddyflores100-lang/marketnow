@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0656950",
+  "certificate_id": "MN-SC-2026-6232740",
   "skill_id": "mn-awmcp-openapimcpgateway",
   "skill_name": "openapi-mcp-gateway",
-  "issued_at": "2026-11-29T08:24:16.950Z",
-  "expires_at": "2026-12-06T08:24:16.950Z",
+  "issued_at": "2026-12-06T08:37:12.740Z",
+  "expires_at": "2026-12-13T08:37:12.740Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ca64a71322e1d05850b0c1a0c25bed5b8ddc2b06d2a7b1012ad664d8b1d25780",
+  "signature": "de99061063b8e6b5e18170f79565e5b48c800fe2c093f05c68aab6f62bf174ed",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-openapimcpgateway"
 }

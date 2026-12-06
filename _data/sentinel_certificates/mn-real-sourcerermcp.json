@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0843067",
+  "certificate_id": "MN-SC-2026-6370730",
   "skill_id": "mn-real-sourcerermcp",
   "skill_name": "sourcerer-mcp",
-  "issued_at": "2026-11-29T08:27:23.067Z",
-  "expires_at": "2026-12-06T08:27:23.067Z",
+  "issued_at": "2026-12-06T08:39:30.730Z",
+  "expires_at": "2026-12-13T08:39:30.730Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "243a7795fca5e39b06be9c89d86d5bc27a2d9606d02c731e7ce98da1a56cfa39",
+  "signature": "c70a75d6072e20f29dfbe1b8a457864eb3b9003796ad5afc9fb53d1d5dc1009b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-sourcerermcp"
 }

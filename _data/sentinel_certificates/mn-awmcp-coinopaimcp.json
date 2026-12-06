@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0642523",
+  "certificate_id": "MN-SC-2026-6224450",
   "skill_id": "mn-awmcp-coinopaimcp",
   "skill_name": "coinopai-mcp",
-  "issued_at": "2026-11-29T08:24:02.523Z",
-  "expires_at": "2026-12-06T08:24:02.523Z",
+  "issued_at": "2026-12-06T08:37:04.450Z",
+  "expires_at": "2026-12-13T08:37:04.450Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4317cecce69caaee938299e198205f07bf396c3b8f97c07c80b8d9abf83e2e49",
+  "signature": "db531d494d86bf77ff98b0d49cdc1d18c0a9a7be4ab89e32671b0a0a6daab3ac",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-coinopaimcp"
 }

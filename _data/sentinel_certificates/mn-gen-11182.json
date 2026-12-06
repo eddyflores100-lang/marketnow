@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0608135",
+  "certificate_id": "MN-SC-2026-6200193",
   "skill_id": "mn-gen-11182",
   "skill_name": "replicate-flux-mcp",
-  "issued_at": "2026-11-29T08:23:28.135Z",
-  "expires_at": "2026-12-06T08:23:28.135Z",
+  "issued_at": "2026-12-06T08:36:40.193Z",
+  "expires_at": "2026-12-13T08:36:40.193Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9082f70f7571863b7f75e59b1d555b8424962811260bda1472e9f95c5d239c9f",
+  "signature": "fae20b8c62ef2974a541623cba21c257074fa5692c7f0da5dfce7c46bd1fcda0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11182"
 }

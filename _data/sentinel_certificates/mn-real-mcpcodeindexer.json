@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0798862",
+  "certificate_id": "MN-SC-2026-6335788",
   "skill_id": "mn-real-mcpcodeindexer",
   "skill_name": "mcp-code-indexer",
-  "issued_at": "2026-11-29T08:26:38.862Z",
-  "expires_at": "2026-12-06T08:26:38.862Z",
+  "issued_at": "2026-12-06T08:38:55.788Z",
+  "expires_at": "2026-12-13T08:38:55.788Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ace84699f610894b04691938eec92b43a35ad15c358243846db49eeb26e04d12",
+  "signature": "00498825fca13047fae76a599aec4e78f0ea3110d3c6ce92fd0a64892dfd2516",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpcodeindexer"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0801038",
+  "certificate_id": "MN-SC-2026-6337129",
   "skill_id": "mn-real-aspnetcoredebuggermc",
   "skill_name": "aspnetcore-debugger-mcp",
-  "issued_at": "2026-11-29T08:26:41.038Z",
-  "expires_at": "2026-12-06T08:26:41.038Z",
+  "issued_at": "2026-12-06T08:38:57.129Z",
+  "expires_at": "2026-12-13T08:38:57.129Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ce14cc94b7bfd3d64154071d36b3c0a981fd65db8659e1fa1d456ded4980a27a",
+  "signature": "348766ea6d7a372191e03c8054c6f39aafb91aff503a7287fb24f0d0f6f47af4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-aspnetcoredebuggermc"
 }

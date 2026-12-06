@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0864901",
+  "certificate_id": "MN-SC-2026-6389463",
   "skill_id": "mn-real-cli-x3",
   "skill_name": "cli",
-  "issued_at": "2026-11-29T08:27:44.901Z",
-  "expires_at": "2026-12-06T08:27:44.901Z",
+  "issued_at": "2026-12-06T08:39:49.463Z",
+  "expires_at": "2026-12-13T08:39:49.463Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7f10834a8eb658fa4c3fb4ffb11c3ea4ae01a1b0d613e72857d8678e6b6e9f15",
+  "signature": "f7cf1accc576eb9df92be55130cebe67f5021d34818b36c24e31a6cb0b24b829",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cli-x3"
 }

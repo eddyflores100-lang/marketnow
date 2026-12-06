@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0905427",
+  "certificate_id": "MN-SC-2026-6417868",
   "skill_id": "mn-real-chainlistmcp",
   "skill_name": "chainlist-mcp",
-  "issued_at": "2026-11-29T08:28:25.427Z",
-  "expires_at": "2026-12-06T08:28:25.427Z",
+  "issued_at": "2026-12-06T08:40:17.868Z",
+  "expires_at": "2026-12-13T08:40:17.868Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4e67cf56ddc18b602446e9f893fcf4a8cd527c6717880f22012b97cc10076e4b",
+  "signature": "0e745c6c240a7c86dac7a1c247491774cacbf655d4e8ffb5f858c1e1123ae828",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-chainlistmcp"
 }

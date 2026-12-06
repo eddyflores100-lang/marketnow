@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0871881",
+  "certificate_id": "MN-SC-2026-6394408",
   "skill_id": "mn-real-atmosporemcp",
   "skill_name": "atmospore-mcp",
-  "issued_at": "2026-11-29T08:27:51.881Z",
-  "expires_at": "2026-12-06T08:27:51.881Z",
+  "issued_at": "2026-12-06T08:39:54.408Z",
+  "expires_at": "2026-12-13T08:39:54.408Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "539d196588a34dd15dc0c126754b3726268ac0abe755c6b8b780b398a6cd2a46",
+  "signature": "f0994775f14793eeb8ae513edc894ae79fc607c77566e1b6b5dcd8c421fe679d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-atmosporemcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0901898",
+  "certificate_id": "MN-SC-2026-6414874",
   "skill_id": "mn-real-mcpdexscreener",
   "skill_name": "mcp-dexscreener",
-  "issued_at": "2026-11-29T08:28:21.898Z",
-  "expires_at": "2026-12-06T08:28:21.898Z",
+  "issued_at": "2026-12-06T08:40:14.874Z",
+  "expires_at": "2026-12-13T08:40:14.874Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c51d358740cdbd29f2dbe343ae3fc44948dda8d5b67cf63b7389324b75d7dc15",
+  "signature": "d87331e62bc434c2d611136ced2f8c42c92a6aaf22ab016bc05b8f69dc0099cf",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpdexscreener"
 }

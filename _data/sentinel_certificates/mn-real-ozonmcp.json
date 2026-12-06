@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0870323",
+  "certificate_id": "MN-SC-2026-6393345",
   "skill_id": "mn-real-ozonmcp",
   "skill_name": "ozon-mcp",
-  "issued_at": "2026-11-29T08:27:50.323Z",
-  "expires_at": "2026-12-06T08:27:50.323Z",
+  "issued_at": "2026-12-06T08:39:53.345Z",
+  "expires_at": "2026-12-13T08:39:53.345Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "48015df89bef7b1c7aae9b6b788ec2cf31584fb15dea8f8e7a0b745eaf7fb58e",
+  "signature": "d800fe70a4b6954f0b2a5ae5c240bf30a0459f2f1cc38993d2ba58d72b27ec47",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-ozonmcp"
 }

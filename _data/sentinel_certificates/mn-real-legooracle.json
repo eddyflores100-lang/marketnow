@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0962437",
+  "certificate_id": "MN-SC-2026-6453873",
   "skill_id": "mn-real-legooracle",
   "skill_name": "lego-oracle",
-  "issued_at": "2026-11-29T08:29:22.437Z",
-  "expires_at": "2026-12-06T08:29:22.437Z",
+  "issued_at": "2026-12-06T08:40:53.873Z",
+  "expires_at": "2026-12-13T08:40:53.873Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6eb49c50abb6c339bd6c43e7edaf4d63ccf7a321b349d77ede8af7abfa3b7ffc",
+  "signature": "e2bb64f9427e99641d98355447f0db33092e592ead9f5440f32cdf7a74778944",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-legooracle"
 }

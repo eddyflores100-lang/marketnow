@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0910989",
+  "certificate_id": "MN-SC-2026-6421547",
   "skill_id": "mn-real-fundingratesmcp",
   "skill_name": "funding-rates-mcp",
-  "issued_at": "2026-11-29T08:28:30.989Z",
-  "expires_at": "2026-12-06T08:28:30.989Z",
+  "issued_at": "2026-12-06T08:40:21.547Z",
+  "expires_at": "2026-12-13T08:40:21.547Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "04f1d4ba1c8664b27b775c102e4794826f8b20682a566bd7b26d4b28b26e361c",
+  "signature": "39d7202eac93cf66cd81af1f54083832cb554d625697e77c913d7c305fa50af3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-fundingratesmcp"
 }

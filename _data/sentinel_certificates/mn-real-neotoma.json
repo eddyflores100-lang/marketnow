@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0968338",
+  "certificate_id": "MN-SC-2026-6458315",
   "skill_id": "mn-real-neotoma",
   "skill_name": "neotoma",
-  "issued_at": "2026-11-29T08:29:28.338Z",
-  "expires_at": "2026-12-06T08:29:28.338Z",
+  "issued_at": "2026-12-06T08:40:58.315Z",
+  "expires_at": "2026-12-13T08:40:58.315Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b8a90832dbdcda7fb05604ea453102dcec78ec0533935937ceb6fc7eba687f3f",
+  "signature": "5613fa0fd231e2048dc38b0693a1e17c9d38f9a48c3e758bc3c6f243b12c4ab4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-neotoma"
 }

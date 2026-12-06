@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0500978",
+  "certificate_id": "MN-SC-2026-6120847",
   "skill_id": "mn-net-00850",
   "skill_name": "fable",
-  "issued_at": "2026-11-29T08:21:40.978Z",
-  "expires_at": "2026-12-06T08:21:40.978Z",
+  "issued_at": "2026-12-06T08:35:20.847Z",
+  "expires_at": "2026-12-13T08:35:20.847Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b54a8a241adc10e7edb0aca822e5b19aecf330444c2fabb447e9192d80666dfa",
+  "signature": "87db580300b8deb770d0a5493a6524d296087f662ba8991c8ff604d60eb7da4a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-net-00850"
 }

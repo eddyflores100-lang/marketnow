@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0644712",
+  "certificate_id": "MN-SC-2026-6225828",
   "skill_id": "mn-awmcp-agentforge",
   "skill_name": "agentforge",
-  "issued_at": "2026-11-29T08:24:04.712Z",
-  "expires_at": "2026-12-06T08:24:04.712Z",
+  "issued_at": "2026-12-06T08:37:05.828Z",
+  "expires_at": "2026-12-13T08:37:05.828Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a7573cf2b76bcccde01803507427ef29e1e788eb527c566a6f109cddeb7546a2",
+  "signature": "f2213371881749721e85eedf8c722d8db2d41129fb0437d1e6c342eaa95d8f0a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agentforge"
 }

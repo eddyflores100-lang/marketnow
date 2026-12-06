@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0835707",
+  "certificate_id": "MN-SC-2026-6361540",
   "skill_id": "mn-real-pagecast",
   "skill_name": "pagecast",
-  "issued_at": "2026-11-29T08:27:15.707Z",
-  "expires_at": "2026-12-06T08:27:15.707Z",
+  "issued_at": "2026-12-06T08:39:21.540Z",
+  "expires_at": "2026-12-13T08:39:21.540Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6a13e473c795b68cb45294ee20ab271d3dd37c313085f739de41f500e1d8f28b",
+  "signature": "255ab8c1f7c754b638d654deca70d74c2806d29b0ae20fb2b7e0ed098feb8f48",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-pagecast"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0847778",
+  "certificate_id": "MN-SC-2026-6378044",
   "skill_id": "mn-real-mcppandoc",
   "skill_name": "mcp-pandoc",
-  "issued_at": "2026-11-29T08:27:27.778Z",
-  "expires_at": "2026-12-06T08:27:27.778Z",
+  "issued_at": "2026-12-06T08:39:38.044Z",
+  "expires_at": "2026-12-13T08:39:38.044Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "92be0eb238853e06d2a05cbe5ed5aac9a39b3e21130fef44569865e9651d43c7",
+  "signature": "c7ba55cbff13283951d7e6501a52abdeffdb59122a674ecdf1839f2d0179938b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcppandoc"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0679942",
+  "certificate_id": "MN-SC-2026-6250515",
   "skill_id": "mn-awmcp-tentramcp",
   "skill_name": "tentra-mcp",
-  "issued_at": "2026-11-29T08:24:39.942Z",
-  "expires_at": "2026-12-06T08:24:39.942Z",
+  "issued_at": "2026-12-06T08:37:30.515Z",
+  "expires_at": "2026-12-13T08:37:30.515Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e7c47bfcac90549a88942cd33ce23b8500bbaa77723f48b373a1b53fb1682f67",
+  "signature": "b4cd0ebca73e623e1eb2016f0cc821d3312099521648f343cf95a59ff30b36dc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-tentramcp"
 }

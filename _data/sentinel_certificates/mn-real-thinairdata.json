@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0788501",
+  "certificate_id": "MN-SC-2026-6329057",
   "skill_id": "mn-real-thinairdata",
   "skill_name": "thinair-data",
-  "issued_at": "2026-11-29T08:26:28.501Z",
-  "expires_at": "2026-12-06T08:26:28.501Z",
+  "issued_at": "2026-12-06T08:38:49.057Z",
+  "expires_at": "2026-12-13T08:38:49.057Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "692b65cb841d0a8ea7ce65e9cf5af3ac8de6ad0d01f6c4165258ba9e6a5fe6b1",
+  "signature": "3c83276b4b59b725009a7ce4ab5e2aa2e53d1673559e5f3b8e568524bf07dee3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-thinairdata"
 }

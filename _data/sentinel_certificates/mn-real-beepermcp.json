@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0900908",
+  "certificate_id": "MN-SC-2026-6414258",
   "skill_id": "mn-real-beepermcp",
   "skill_name": "beeper-mcp",
-  "issued_at": "2026-11-29T08:28:20.908Z",
-  "expires_at": "2026-12-06T08:28:20.908Z",
+  "issued_at": "2026-12-06T08:40:14.258Z",
+  "expires_at": "2026-12-13T08:40:14.258Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d1b51fca4ade7dcd977c2678800f719f5efd5c7346771c64a7b22a8d68307b3e",
+  "signature": "79c8c2d88fe99ea87e11400c0c2891193b927139ea6cc535aff64660f218403f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-beepermcp"
 }

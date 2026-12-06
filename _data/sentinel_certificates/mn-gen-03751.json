@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0530941",
+  "certificate_id": "MN-SC-2026-6141967",
   "skill_id": "mn-gen-03751",
   "skill_name": "metoro-mcp-server",
-  "issued_at": "2026-11-29T08:22:10.941Z",
-  "expires_at": "2026-12-06T08:22:10.941Z",
+  "issued_at": "2026-12-06T08:35:41.967Z",
+  "expires_at": "2026-12-13T08:35:41.967Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b428b060d6da6d0b28600682ca72c41e9e40888326e4858581ccd25e2be57b44",
+  "signature": "dde12f44964de5a6d8e9852e52b1e4b5bafd2576756699be129555a609dd1c20",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03751"
 }

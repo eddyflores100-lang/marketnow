@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0744735",
+  "certificate_id": "MN-SC-2026-6298354",
   "skill_id": "mn-awmcp-maxmspmcpserver",
   "skill_name": "MaxMSP-MCP-Server",
-  "issued_at": "2026-11-29T08:25:44.735Z",
-  "expires_at": "2026-12-06T08:25:44.735Z",
+  "issued_at": "2026-12-06T08:38:18.354Z",
+  "expires_at": "2026-12-13T08:38:18.354Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4ea5f3a266795116fd0cc08a733f58fc8cc64c92122b81aa6e5cc02e4960aa2b",
+  "signature": "d07ce6e1023cb96bead5f17a3da4e8b1434264644292df01bd39497c18e6a5d8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-maxmspmcpserver"
 }

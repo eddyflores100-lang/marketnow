@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0507421",
+  "certificate_id": "MN-SC-2026-6124896",
   "skill_id": "mn-gen-01415",
   "skill_name": "bitcoin-mcp",
-  "issued_at": "2026-11-29T08:21:47.421Z",
-  "expires_at": "2026-12-06T08:21:47.421Z",
+  "issued_at": "2026-12-06T08:35:24.896Z",
+  "expires_at": "2026-12-13T08:35:24.896Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9a2715a1b50165c03a4dea10e34c6e83e34419a57c68bb912aaca271c332ffa9",
+  "signature": "5334d0512f25dcbeeb69fb07c738acdcdb49f30cc6379ba84b20ed567361ac90",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01415"
 }

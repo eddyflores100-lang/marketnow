@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0957021",
+  "certificate_id": "MN-SC-2026-6450327",
   "skill_id": "mn-real-chatcrystal",
   "skill_name": "ChatCrystal",
-  "issued_at": "2026-11-29T08:29:17.021Z",
-  "expires_at": "2026-12-06T08:29:17.021Z",
+  "issued_at": "2026-12-06T08:40:50.327Z",
+  "expires_at": "2026-12-13T08:40:50.327Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e399fdb3ff3419b2b42990a429c84db94fb12c90a3fc0cd02ea74b54624485bd",
+  "signature": "7dbdb72217075bf522ab842e8ed43d0e114dc63217e7bc851772f83ab1f35fc0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-chatcrystal"
 }

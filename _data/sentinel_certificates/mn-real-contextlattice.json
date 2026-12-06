@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0975540",
+  "certificate_id": "MN-SC-2026-6463263",
   "skill_id": "mn-real-contextlattice",
   "skill_name": "ContextLattice",
-  "issued_at": "2026-11-29T08:29:35.540Z",
-  "expires_at": "2026-12-06T08:29:35.540Z",
+  "issued_at": "2026-12-06T08:41:03.263Z",
+  "expires_at": "2026-12-13T08:41:03.263Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "932a581b76fd8b2d70e346e84e6581e56d5fec5dee819cd6bb96059b4388f096",
+  "signature": "8e2b2407b16452763418ded37f3a586c25d941f026e26d60a33e31c6d44e6732",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-contextlattice"
 }

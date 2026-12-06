@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0819037",
+  "certificate_id": "MN-SC-2026-6350112",
   "skill_id": "mn-real-higressopsmcpserver",
   "skill_name": "higress-ops-mcp-server",
-  "issued_at": "2026-11-29T08:26:59.037Z",
-  "expires_at": "2026-12-06T08:26:59.037Z",
+  "issued_at": "2026-12-06T08:39:10.112Z",
+  "expires_at": "2026-12-13T08:39:10.112Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5f5e48d4972d9af33131ce71b5f1256ee63f690c904dbbd22cb612b264377e3d",
+  "signature": "0108ae19ad678293b26235f33625a1c4191f6bf90f600cfe815b8e159cc4e411",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-higressopsmcpserver"
 }

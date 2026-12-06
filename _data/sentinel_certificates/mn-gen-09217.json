@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0589692",
+  "certificate_id": "MN-SC-2026-6188172",
   "skill_id": "mn-gen-09217",
   "skill_name": "monzo-mcp",
-  "issued_at": "2026-11-29T08:23:09.692Z",
-  "expires_at": "2026-12-06T08:23:09.692Z",
+  "issued_at": "2026-12-06T08:36:28.172Z",
+  "expires_at": "2026-12-13T08:36:28.172Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "da6c3abe02ece8813057d458b42fb46837b516cbdef9400d0ad88dfffa19bedd",
+  "signature": "810434efcba9525626e1ba779ec89b215e547fa53f08352ed6ce1819478f83d3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09217"
 }

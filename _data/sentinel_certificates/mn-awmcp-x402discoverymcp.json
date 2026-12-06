@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0663545",
+  "certificate_id": "MN-SC-2026-6238094",
   "skill_id": "mn-awmcp-x402discoverymcp",
   "skill_name": "x402-discovery-mcp",
-  "issued_at": "2026-11-29T08:24:23.545Z",
-  "expires_at": "2026-12-06T08:24:23.545Z",
+  "issued_at": "2026-12-06T08:37:18.094Z",
+  "expires_at": "2026-12-13T08:37:18.094Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7307caaec13cfb883f07d710e25b33c67484bb39616805ff2c4fd6d6a178c9f2",
+  "signature": "91bff05b17f857bf36d72ae3425322b100391fa3f5aaacb48b1ac6eb95d00d4e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-x402discoverymcp"
 }

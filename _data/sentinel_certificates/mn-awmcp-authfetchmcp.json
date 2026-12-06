@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0707686",
+  "certificate_id": "MN-SC-2026-6266589",
   "skill_id": "mn-awmcp-authfetchmcp",
   "skill_name": "auth-fetch-mcp",
-  "issued_at": "2026-11-29T08:25:07.686Z",
-  "expires_at": "2026-12-06T08:25:07.686Z",
+  "issued_at": "2026-12-06T08:37:46.589Z",
+  "expires_at": "2026-12-13T08:37:46.589Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 4,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "02544798e623d1a4bfc9cf090f0b37077710fa2520da723faa7962349766c89d",
+  "signature": "8ef90641581c129fff85899df764bbf5b352da3979f6cbe87e0ddf25ac5ecc06",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-authfetchmcp"
 }

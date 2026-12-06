@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0667071",
+  "certificate_id": "MN-SC-2026-6240848",
   "skill_id": "mn-awmcp-myinstantsmcp",
   "skill_name": "myinstants-mcp",
-  "issued_at": "2026-11-29T08:24:27.071Z",
-  "expires_at": "2026-12-06T08:24:27.071Z",
+  "issued_at": "2026-12-06T08:37:20.848Z",
+  "expires_at": "2026-12-13T08:37:20.848Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d1afcaae324a261ae58d23d5963cb51e727fa25c5dfc06c662f6fb7face1e324",
+  "signature": "d5a35eea05a35fb7ce92159514677a7630775c4b3abc08f0bbfe3cf99ebb16c3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-myinstantsmcp"
 }

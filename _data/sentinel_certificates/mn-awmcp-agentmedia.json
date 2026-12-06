@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0677291",
+  "certificate_id": "MN-SC-2026-6248408",
   "skill_id": "mn-awmcp-agentmedia",
   "skill_name": "agent-media",
-  "issued_at": "2026-11-29T08:24:37.291Z",
-  "expires_at": "2026-12-06T08:24:37.291Z",
+  "issued_at": "2026-12-06T08:37:28.408Z",
+  "expires_at": "2026-12-13T08:37:28.408Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ca658075a9f85f958e7f2b5a45d0cbb156b8fd167a871ceffb9b70e68adb0913",
+  "signature": "cb8771e2ca4c24c00300afd4481c3f03039376432f94c79a6c2501eb4d5ca08b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agentmedia"
 }

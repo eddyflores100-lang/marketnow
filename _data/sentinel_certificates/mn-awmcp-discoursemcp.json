@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0756266",
+  "certificate_id": "MN-SC-2026-6306026",
   "skill_id": "mn-awmcp-discoursemcp",
   "skill_name": "discourse-mcp",
-  "issued_at": "2026-11-29T08:25:56.266Z",
-  "expires_at": "2026-12-06T08:25:56.266Z",
+  "issued_at": "2026-12-06T08:38:26.026Z",
+  "expires_at": "2026-12-13T08:38:26.026Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2a4bcf6c5428de4611b8a09d9a40003237b0c141a147853b49e5e2c5bc59448e",
+  "signature": "6955fe5fab8fbbe75ca429111afd0f5633aac3fa2b31b985492e0d4d551a381d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-discoursemcp"
 }

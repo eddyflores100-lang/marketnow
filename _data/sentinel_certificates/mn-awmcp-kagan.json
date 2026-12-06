@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0739970",
+  "certificate_id": "MN-SC-2026-6295259",
   "skill_id": "mn-awmcp-kagan",
   "skill_name": "kagan",
-  "issued_at": "2026-11-29T08:25:39.970Z",
-  "expires_at": "2026-12-06T08:25:39.970Z",
+  "issued_at": "2026-12-06T08:38:15.259Z",
+  "expires_at": "2026-12-13T08:38:15.259Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "156bbb92b1d3f22e5a59a6facc6bdf12e2019f2ae586153e7e04ecd42aa240d8",
+  "signature": "48bb620abe026413b4b7f9e9dbf1774425c2b590cd608cc13188cbc3087b1596",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-kagan"
 }

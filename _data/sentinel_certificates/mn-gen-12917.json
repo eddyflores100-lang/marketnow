@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0624772",
+  "certificate_id": "MN-SC-2026-6212638",
   "skill_id": "mn-gen-12917",
   "skill_name": "copilot-mcp",
-  "issued_at": "2026-11-29T08:23:44.772Z",
-  "expires_at": "2026-12-06T08:23:44.772Z",
+  "issued_at": "2026-12-06T08:36:52.638Z",
+  "expires_at": "2026-12-13T08:36:52.638Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "35e3ec5019a42316ef77c7095764334b39c8b2157b1763d7b9b5ce4cfad0142b",
+  "signature": "2f08d8207a02e22fe327f280e537ef33a10478fe13f58a3b18a42967e0734a0c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12917"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0651446",
+  "certificate_id": "MN-SC-2026-6230413",
   "skill_id": "mn-awmcp-mcpserveropenaibridg",
   "skill_name": "mcp-server-openai-bridge",
-  "issued_at": "2026-11-29T08:24:11.446Z",
-  "expires_at": "2026-12-06T08:24:11.446Z",
+  "issued_at": "2026-12-06T08:37:10.413Z",
+  "expires_at": "2026-12-13T08:37:10.413Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e9a417dc0157831172a7c8b8eeab33901ae4d9da84d21a939e4f61abdf9caf24",
+  "signature": "3df12363a2c7dd748cb4578ff2322de0aca702e50c72d97c63928329b0120fe7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpserveropenaibridg"
 }

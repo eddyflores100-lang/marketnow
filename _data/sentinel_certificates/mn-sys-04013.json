@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0534012",
+  "certificate_id": "MN-SC-2026-6144333",
   "skill_id": "mn-sys-04013",
   "skill_name": "filesystem-mcp",
-  "issued_at": "2026-11-29T08:22:14.012Z",
-  "expires_at": "2026-12-06T08:22:14.012Z",
+  "issued_at": "2026-12-06T08:35:44.333Z",
+  "expires_at": "2026-12-13T08:35:44.333Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ae872c66fa6339cc56edbfbc5011bc21ebb20fe66bb8d81eb37d4d09cb3d07ab",
+  "signature": "c981fdc5d8cda2919cdb16fb337f6220bf61e10b9dd854374b472b038632c4b5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-sys-04013"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0839875",
+  "certificate_id": "MN-SC-2026-6368631",
   "skill_id": "mn-real-rootlymcpserver",
   "skill_name": "rootly-mcp-server",
-  "issued_at": "2026-11-29T08:27:19.875Z",
-  "expires_at": "2026-12-06T08:27:19.875Z",
+  "issued_at": "2026-12-06T08:39:28.631Z",
+  "expires_at": "2026-12-13T08:39:28.631Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "88f51ecee2400b13d113f79e903e1273181192802181e34eea1a3f4569c0cc53",
+  "signature": "6d76f0c4605ba538dce79b0f7d05bc32e8d93921297257cab567e2b9da72ec6e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-rootlymcpserver"
 }

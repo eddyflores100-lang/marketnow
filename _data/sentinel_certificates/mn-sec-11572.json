@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0612043",
+  "certificate_id": "MN-SC-2026-6203318",
   "skill_id": "mn-sec-11572",
   "skill_name": "mcp-security-hub",
-  "issued_at": "2026-11-29T08:23:32.043Z",
-  "expires_at": "2026-12-06T08:23:32.043Z",
+  "issued_at": "2026-12-06T08:36:43.318Z",
+  "expires_at": "2026-12-13T08:36:43.318Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f19beb88e31d3d73aa4543c0f8871bebba2fb83aeca29d56ae9da47c65dd6202",
+  "signature": "988ea6894ca701569db09ef9321dc4440841299cbd525f5279a6efcad6e16cc4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-sec-11572"
 }

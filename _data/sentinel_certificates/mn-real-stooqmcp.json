@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0899224",
+  "certificate_id": "MN-SC-2026-6413149",
   "skill_id": "mn-real-stooqmcp",
   "skill_name": "stooq-mcp",
-  "issued_at": "2026-11-29T08:28:19.224Z",
-  "expires_at": "2026-12-06T08:28:19.224Z",
+  "issued_at": "2026-12-06T08:40:13.149Z",
+  "expires_at": "2026-12-13T08:40:13.149Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "653ad4b9b26c6a652e688d5e16b8cf8ae74cde80109a1e63f2ade38efc54b49c",
+  "signature": "9369beaf45eac1fefdc8db1b8ed32fd47f4e413a3ec4f2066c255a82ae65756e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-stooqmcp"
 }

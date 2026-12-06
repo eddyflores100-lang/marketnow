@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0603168",
+  "certificate_id": "MN-SC-2026-6196711",
   "skill_id": "mn-gen-10641",
   "skill_name": "prediction-market-mcp",
-  "issued_at": "2026-11-29T08:23:23.168Z",
-  "expires_at": "2026-12-06T08:23:23.168Z",
+  "issued_at": "2026-12-06T08:36:36.711Z",
+  "expires_at": "2026-12-13T08:36:36.711Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7c5da2bdbbd709469982c6eef8b52b6f7ca57bc2fa205dff77f602a0a536edd9",
+  "signature": "1db2d3501a68a5e021aa890a908b418623c0752b155d454e25c4bc20b5b1f3ca",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-10641"
 }

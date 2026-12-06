@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0594801",
+  "certificate_id": "MN-SC-2026-6190561",
   "skill_id": "mn-gen-09659",
   "skill_name": "npm-package-docs-mcp",
-  "issued_at": "2026-11-29T08:23:14.801Z",
-  "expires_at": "2026-12-06T08:23:14.801Z",
+  "issued_at": "2026-12-06T08:36:30.561Z",
+  "expires_at": "2026-12-13T08:36:30.561Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9cb3754d0d7d6ccb07c69eeed130bb1c1a88e45be4caf1595938ae7f91740eec",
+  "signature": "a3248407fe69c23842f73f3fb61d1e6d75eaa15d3ee30d19ae2ab1b821d05583",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09659"
 }

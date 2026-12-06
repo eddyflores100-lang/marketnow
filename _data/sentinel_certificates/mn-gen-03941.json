@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0532937",
+  "certificate_id": "MN-SC-2026-6143567",
   "skill_id": "mn-gen-03941",
   "skill_name": "fec-mcp-server",
-  "issued_at": "2026-11-29T08:22:12.937Z",
-  "expires_at": "2026-12-06T08:22:12.937Z",
+  "issued_at": "2026-12-06T08:35:43.567Z",
+  "expires_at": "2026-12-13T08:35:43.567Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6abb05ac42ae17137b53a18e8738ceac27ec615ddb3d0449d7ac6554f954e68e",
+  "signature": "996602b1834f4ae5ec24ea265756700838b1c539e7426b1fc1e76a296ddac129",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03941"
 }

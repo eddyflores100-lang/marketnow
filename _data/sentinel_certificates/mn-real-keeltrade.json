@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0903423",
+  "certificate_id": "MN-SC-2026-6415982",
   "skill_id": "mn-real-keeltrade",
   "skill_name": "keel-trade",
-  "issued_at": "2026-11-29T08:28:23.423Z",
-  "expires_at": "2026-12-06T08:28:23.423Z",
+  "issued_at": "2026-12-06T08:40:15.982Z",
+  "expires_at": "2026-12-13T08:40:15.982Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bcd2a6b6d82077719041608d748464cd6dd449546e526d3aacd6550699db114e",
+  "signature": "be117280edda427298ee8419c12a1cb4cf62ef5ff208dcc9dda5f3d7becbf70e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-keeltrade"
 }

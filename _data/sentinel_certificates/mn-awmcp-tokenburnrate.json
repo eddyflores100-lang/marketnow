@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0719863",
+  "certificate_id": "MN-SC-2026-6279716",
   "skill_id": "mn-awmcp-tokenburnrate",
   "skill_name": "TokenBurnRate",
-  "issued_at": "2026-11-29T08:25:19.863Z",
-  "expires_at": "2026-12-06T08:25:19.863Z",
+  "issued_at": "2026-12-06T08:37:59.716Z",
+  "expires_at": "2026-12-13T08:37:59.716Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d20dc5e6c3ffbd84352186c417b04780939b1f3528797a0dd9ee960af2958c5a",
+  "signature": "9e8e9a9c6f99d4311c90bc8edef202cb529f21b834decab2fac7f7b22c4d9f57",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-tokenburnrate"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0633902",
+  "certificate_id": "MN-SC-2026-6218983",
   "skill_id": "mn-leg-00051",
   "skill_name": "sec-filings-mcp",
-  "issued_at": "2026-11-29T08:23:53.902Z",
-  "expires_at": "2026-12-06T08:23:53.902Z",
+  "issued_at": "2026-12-06T08:36:58.983Z",
+  "expires_at": "2026-12-13T08:36:58.983Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "24d4fdaea97eca6d83521efb46f7b90de3856b5d27e88e80e58393649d4c4e36",
+  "signature": "50da9eb268ade0cfedd2503e8d4bb7348c9927c4e25bb85ccd5a508b63f3f265",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-leg-00051"
 }

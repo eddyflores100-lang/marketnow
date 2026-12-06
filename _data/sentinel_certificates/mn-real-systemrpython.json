@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0933276",
+  "certificate_id": "MN-SC-2026-6434043",
   "skill_id": "mn-real-systemrpython",
   "skill_name": "systemr-python",
-  "issued_at": "2026-11-29T08:28:53.276Z",
-  "expires_at": "2026-12-06T08:28:53.276Z",
+  "issued_at": "2026-12-06T08:40:34.043Z",
+  "expires_at": "2026-12-13T08:40:34.043Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "537853ab6cb6de303da23c2067cbb6885e1a775861db7719e6d9e9114323bfb5",
+  "signature": "bca73b324361bfd3093c729c706db536197e41e768734feaf75df554e012ba2b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-systemrpython"
 }

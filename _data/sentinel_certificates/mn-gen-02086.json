@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0513508",
+  "certificate_id": "MN-SC-2026-6129260",
   "skill_id": "mn-gen-02086",
   "skill_name": "context-cli",
-  "issued_at": "2026-11-29T08:21:53.508Z",
-  "expires_at": "2026-12-06T08:21:53.508Z",
+  "issued_at": "2026-12-06T08:35:29.260Z",
+  "expires_at": "2026-12-13T08:35:29.260Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "22532da913b89834e8d400249f1fe4098603818a7c321e7b38eebff72f3cf77c",
+  "signature": "3c3227e2e14b32383db995fa6cdfa04e111e012b3bfd6d4336c410b3a0503c09",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02086"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0913482",
+  "certificate_id": "MN-SC-2026-6423342",
   "skill_id": "mn-real-uniswappoolspymcp",
   "skill_name": "uniswap-poolspy-mcp",
-  "issued_at": "2026-11-29T08:28:33.482Z",
-  "expires_at": "2026-12-06T08:28:33.482Z",
+  "issued_at": "2026-12-06T08:40:23.342Z",
+  "expires_at": "2026-12-13T08:40:23.342Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5dc789b650eb0e9f2520cbc30fefa8c9437ad47172a29696e0b4fb0b9ce95e00",
+  "signature": "29459c75167e63917533ac1ddf8f511c8fb1a36f7c62e84ba998f258f0c56b66",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-uniswappoolspymcp"
 }

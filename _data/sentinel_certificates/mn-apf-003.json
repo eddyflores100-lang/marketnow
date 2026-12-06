@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0633144",
+  "certificate_id": "MN-SC-2026-6218440",
   "skill_id": "mn-apf-003",
   "skill_name": "token-optimizer-mcp",
-  "issued_at": "2026-11-29T08:23:53.144Z",
-  "expires_at": "2026-12-06T08:23:53.144Z",
+  "issued_at": "2026-12-06T08:36:58.440Z",
+  "expires_at": "2026-12-13T08:36:58.440Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "651097cf176cb9faf95a2830b5d1ed388c251165bef6240fe3dc9f1e7f248c00",
+  "signature": "aaf8198bc5d6e6513072a2c2256e00f2c525972fa1e24465a3c7caa49d4cb63a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-apf-003"
 }

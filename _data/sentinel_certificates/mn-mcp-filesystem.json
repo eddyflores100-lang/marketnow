@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0636963",
+  "certificate_id": "MN-SC-2026-6221075",
   "skill_id": "mn-mcp-filesystem",
   "skill_name": "MCP Filesystem Server (Official)",
-  "issued_at": "2026-11-29T08:23:56.963Z",
-  "expires_at": "2026-12-06T08:23:56.963Z",
+  "issued_at": "2026-12-06T08:37:01.075Z",
+  "expires_at": "2026-12-13T08:37:01.075Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 4,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a460be90e08be6b107efb49afb676f552fce779cf75f7aa822452874115637bf",
+  "signature": "8b4b800a63c33d172c978e8615b12e835a1e275d7d4dab3c1ac121304be7c648",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-mcp-filesystem"
 }

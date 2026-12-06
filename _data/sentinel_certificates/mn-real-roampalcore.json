@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0974184",
+  "certificate_id": "MN-SC-2026-6462361",
   "skill_id": "mn-real-roampalcore",
   "skill_name": "roampal-core",
-  "issued_at": "2026-11-29T08:29:34.184Z",
-  "expires_at": "2026-12-06T08:29:34.184Z",
+  "issued_at": "2026-12-06T08:41:02.361Z",
+  "expires_at": "2026-12-13T08:41:02.361Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f5eabf63f1e449f82fc4864e215beca8fedfa94ed91ab7b1d7cf3d32e2631bee",
+  "signature": "5819e1f0b8abbf93716b3dbeee39ad32cf15ea694c83e43feb6e83057649b8fb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-roampalcore"
 }

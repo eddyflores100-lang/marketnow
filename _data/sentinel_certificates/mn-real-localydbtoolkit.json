@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0779472",
+  "certificate_id": "MN-SC-2026-6323350",
   "skill_id": "mn-real-localydbtoolkit",
   "skill_name": "local-ydb-toolkit",
-  "issued_at": "2026-11-29T08:26:19.472Z",
-  "expires_at": "2026-12-06T08:26:19.472Z",
+  "issued_at": "2026-12-06T08:38:43.350Z",
+  "expires_at": "2026-12-13T08:38:43.350Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "82d210828b922ba1ff23d588af4872b694f3057f4a0ab0b3af6886cc3b4aa813",
+  "signature": "296fd71c4d1bcfa860faa3c3763c939b8d8ca0034e1be8ba899449c9c11f7ef7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-localydbtoolkit"
 }

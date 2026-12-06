@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0854407",
+  "certificate_id": "MN-SC-2026-6382255",
   "skill_id": "mn-real-perseus",
   "skill_name": "perseus",
-  "issued_at": "2026-11-29T08:27:34.407Z",
-  "expires_at": "2026-12-06T08:27:34.407Z",
+  "issued_at": "2026-12-06T08:39:42.255Z",
+  "expires_at": "2026-12-13T08:39:42.255Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4736f4e0d5093ae66416e6f3a7db0a48b4769db2f626d84004ab721c20acb4da",
+  "signature": "c49295bf5b010f72ef98b9ac17d9122c2c11a4e3aa4576c3041a4248f6b2b62b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-perseus"
 }

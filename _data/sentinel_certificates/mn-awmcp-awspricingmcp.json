@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0724261",
+  "certificate_id": "MN-SC-2026-6283097",
   "skill_id": "mn-awmcp-awspricingmcp",
   "skill_name": "aws-pricing-mcp",
-  "issued_at": "2026-11-29T08:25:24.261Z",
-  "expires_at": "2026-12-06T08:25:24.261Z",
+  "issued_at": "2026-12-06T08:38:03.097Z",
+  "expires_at": "2026-12-13T08:38:03.097Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "174a30e3ecc0b2fc01f78f05180c71b7fc71aa02b953e019277177638ea0f66d",
+  "signature": "df5cefe39f297878867ce270cc1550fedea75b12c5043914e80b7d29c451cfe0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-awspricingmcp"
 }

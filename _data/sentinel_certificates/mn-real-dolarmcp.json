@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0889985",
+  "certificate_id": "MN-SC-2026-6406461",
   "skill_id": "mn-real-dolarmcp",
   "skill_name": "dolar-mcp",
-  "issued_at": "2026-11-29T08:28:09.985Z",
-  "expires_at": "2026-12-06T08:28:09.985Z",
+  "issued_at": "2026-12-06T08:40:06.461Z",
+  "expires_at": "2026-12-13T08:40:06.461Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d30005e656650a8ad7246773a1e52b836d4e7e43dda145e882889246486418ba",
+  "signature": "445d9a116b0b923cfac54b192989672646d58704e2b2987a05ee11541a911072",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-dolarmcp"
 }

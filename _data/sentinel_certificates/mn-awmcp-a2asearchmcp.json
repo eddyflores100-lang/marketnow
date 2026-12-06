@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0643743",
+  "certificate_id": "MN-SC-2026-6225314",
   "skill_id": "mn-awmcp-a2asearchmcp",
   "skill_name": "a2asearch-mcp",
-  "issued_at": "2026-11-29T08:24:03.743Z",
-  "expires_at": "2026-12-06T08:24:03.743Z",
+  "issued_at": "2026-12-06T08:37:05.314Z",
+  "expires_at": "2026-12-13T08:37:05.314Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b85dc93d0aad996a805e11d62578f453f60ebf8b7c22d1b62cf7d53409d29472",
+  "signature": "e3337dd6ee7eeb4c8977b3327d9d915cb8424372f7bf8bcc6d3d83961c6ae1f7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-a2asearchmcp"
 }

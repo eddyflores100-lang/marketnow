@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0547010",
+  "certificate_id": "MN-SC-2026-6153331",
   "skill_id": "mn-gen-04999",
   "skill_name": "human-in-the-loop",
-  "issued_at": "2026-11-29T08:22:27.010Z",
-  "expires_at": "2026-12-06T08:22:27.010Z",
+  "issued_at": "2026-12-06T08:35:53.331Z",
+  "expires_at": "2026-12-13T08:35:53.331Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b92d7e3234438c44f990c0f4b56fd23394a82d029188c2b070e9e47cf6f387f7",
+  "signature": "56841abb13b51ed4da5143ec2c8cbd8a6c3a3bf9ba9974bb7a386aec690fdd44",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04999"
 }

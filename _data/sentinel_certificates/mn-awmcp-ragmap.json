@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0653165",
+  "certificate_id": "MN-SC-2026-6231363",
   "skill_id": "mn-awmcp-ragmap",
   "skill_name": "ragmap",
-  "issued_at": "2026-11-29T08:24:13.165Z",
-  "expires_at": "2026-12-06T08:24:13.165Z",
+  "issued_at": "2026-12-06T08:37:11.363Z",
+  "expires_at": "2026-12-13T08:37:11.363Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9e4b9b60e38c006a1ae6249011bb2e0c491c7eb2101caa0f8c724c753a973a85",
+  "signature": "3b69370192351335b75f8d8c68f5e4616139fde3e03a457c7c7dc49b17063034",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-ragmap"
 }

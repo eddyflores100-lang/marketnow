@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0648835",
+  "certificate_id": "MN-SC-2026-6228595",
   "skill_id": "mn-awmcp-mcpmcpserver",
   "skill_name": "mcpmcp-server",
-  "issued_at": "2026-11-29T08:24:08.835Z",
-  "expires_at": "2026-12-06T08:24:08.835Z",
+  "issued_at": "2026-12-06T08:37:08.595Z",
+  "expires_at": "2026-12-13T08:37:08.595Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c0ba82dcea0ef6a423c3f8de0ab6880da878fd5febe320f93121aecb30c69a87",
+  "signature": "380dfb746d98899be2e1198497cd9306d11ceacf7a7fa47c44487f1f70e19295",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpmcpserver"
 }

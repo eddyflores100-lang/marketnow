@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0639037",
+  "certificate_id": "MN-SC-2026-6222176",
   "skill_id": "mn-amcp-blendermcp",
   "skill_name": "blender-mcp",
-  "issued_at": "2026-11-29T08:23:59.037Z",
-  "expires_at": "2026-12-06T08:23:59.037Z",
+  "issued_at": "2026-12-06T08:37:02.176Z",
+  "expires_at": "2026-12-13T08:37:02.176Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1f5511e32e2345b9471b5be14ae2ee3c6f9a81dfab78d0da0b3941f53f3e3f59",
+  "signature": "00b40e3fa7373c300fd0e050cbefa3aa8e620f9ced9ebfd54b6f4f321379d806",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-amcp-blendermcp"
 }

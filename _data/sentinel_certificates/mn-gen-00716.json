@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0499537",
+  "certificate_id": "MN-SC-2026-6119951",
   "skill_id": "mn-gen-00716",
   "skill_name": "alphai-mcp",
-  "issued_at": "2026-11-29T08:21:39.537Z",
-  "expires_at": "2026-12-06T08:21:39.537Z",
+  "issued_at": "2026-12-06T08:35:19.951Z",
+  "expires_at": "2026-12-13T08:35:19.951Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8d9e5b2ed15289735ecd3709cfc59897c6fbc84db110728892ce1e4b5abb7584",
+  "signature": "6845a88797987219fa3da8510b6d80883da0ca0aa66e5cde4665e7680bcef010",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00716"
 }

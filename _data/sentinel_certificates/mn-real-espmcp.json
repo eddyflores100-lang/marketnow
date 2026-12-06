@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0866310",
+  "certificate_id": "MN-SC-2026-6390460",
   "skill_id": "mn-real-espmcp",
   "skill_name": "esp-mcp",
-  "issued_at": "2026-11-29T08:27:46.310Z",
-  "expires_at": "2026-12-06T08:27:46.310Z",
+  "issued_at": "2026-12-06T08:39:50.460Z",
+  "expires_at": "2026-12-13T08:39:50.460Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "00a0428f1c5812ef2b0abe318238f6f54b4924877a03850df042d9dcd30592e5",
+  "signature": "f45d1a4b1bd334d75e4e792e34a8e1ed19a569d4a710cf439bc61f7c566a91b1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-espmcp"
 }

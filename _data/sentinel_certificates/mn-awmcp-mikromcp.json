@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0710895",
+  "certificate_id": "MN-SC-2026-6272899",
   "skill_id": "mn-awmcp-mikromcp",
   "skill_name": "MikroMCP",
-  "issued_at": "2026-11-29T08:25:10.895Z",
-  "expires_at": "2026-12-06T08:25:10.895Z",
+  "issued_at": "2026-12-06T08:37:52.899Z",
+  "expires_at": "2026-12-13T08:37:52.899Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c25271f0c6574665f521eb1dbde3232457937148195636ddee82797d04bd2ae5",
+  "signature": "0ffa698ff557676a16621d1bfd5f907e0ee1cd83bcbd1f81ff3bcb4f8428fefc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mikromcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0924043",
+  "certificate_id": "MN-SC-2026-6430650",
   "skill_id": "mn-real-lightningenablemcp",
   "skill_name": "lightning-enable-mcp",
-  "issued_at": "2026-11-29T08:28:44.043Z",
-  "expires_at": "2026-12-06T08:28:44.043Z",
+  "issued_at": "2026-12-06T08:40:30.650Z",
+  "expires_at": "2026-12-13T08:40:30.650Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "611e920ec79c52f9375a6ddf2eba82081a5a3dbabc7d3cc4e4c42c90e090ecf0",
+  "signature": "c7fbed35324b04f8263418ff38bf18a3aa16d7f95447c981a631b655f863aa70",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-lightningenablemcp"
 }

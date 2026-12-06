@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0552275",
+  "certificate_id": "MN-SC-2026-6157358",
   "skill_id": "mn-gen-05446",
   "skill_name": "mcp-keycloak-admin",
-  "issued_at": "2026-11-29T08:22:32.275Z",
-  "expires_at": "2026-12-06T08:22:32.275Z",
+  "issued_at": "2026-12-06T08:35:57.358Z",
+  "expires_at": "2026-12-13T08:35:57.358Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d9902991f878fec715d6460c187fd0141f5b835d60876f4fcaeed9c3539698be",
+  "signature": "a7535f8a2810198dfc4ffa19aafa809719d740683073044de61ba8130ceea863",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05446"
 }

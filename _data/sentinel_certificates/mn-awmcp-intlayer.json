@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0733705",
+  "certificate_id": "MN-SC-2026-6289743",
   "skill_id": "mn-awmcp-intlayer",
   "skill_name": "intlayer",
-  "issued_at": "2026-11-29T08:25:33.705Z",
-  "expires_at": "2026-12-06T08:25:33.705Z",
+  "issued_at": "2026-12-06T08:38:09.743Z",
+  "expires_at": "2026-12-13T08:38:09.743Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8958bc5bb3db8edfadb263430ea1917c89c52c688d7d5383dcc2f084025a3893",
+  "signature": "7eb3cd1696498f0761e9c143f33581ee7e048c9a3c858252e65b06b7f9aa5200",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-intlayer"
 }

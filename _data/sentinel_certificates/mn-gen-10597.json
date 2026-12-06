@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0602870",
+  "certificate_id": "MN-SC-2026-6196514",
   "skill_id": "mn-gen-10597",
   "skill_name": "postmancer",
-  "issued_at": "2026-11-29T08:23:22.870Z",
-  "expires_at": "2026-12-06T08:23:22.870Z",
+  "issued_at": "2026-12-06T08:36:36.514Z",
+  "expires_at": "2026-12-13T08:36:36.514Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0f919df3ebd29b52796be35c3c2b3b4ba166dc3cb3853ee98038155fd3503b68",
+  "signature": "ecf2aa77e27451a5801fc02eb81aa6e971d1d2f6d260bd35cfc12e1169e54c67",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-10597"
 }

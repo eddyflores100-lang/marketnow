@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0656555",
+  "certificate_id": "MN-SC-2026-6232487",
   "skill_id": "mn-awmcp-mcpgateway",
   "skill_name": "mcp-gateway",
-  "issued_at": "2026-11-29T08:24:16.555Z",
-  "expires_at": "2026-12-06T08:24:16.555Z",
+  "issued_at": "2026-12-06T08:37:12.487Z",
+  "expires_at": "2026-12-13T08:37:12.487Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5fbbe7868d8344b3f46bba2c99e9940c7681a9016f578a2d529687cc4adbd921",
+  "signature": "07cf6863bacba97b11752ef60b5e139f776316135dba55dee8da1e014116b7c3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpgateway"
 }

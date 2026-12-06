@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0498340",
+  "certificate_id": "MN-SC-2026-6115148",
   "skill_id": "mn-ai-00531",
   "skill_name": "newsmcp",
-  "issued_at": "2026-11-29T08:21:38.340Z",
-  "expires_at": "2026-12-06T08:21:38.340Z",
+  "issued_at": "2026-12-06T08:35:15.148Z",
+  "expires_at": "2026-12-13T08:35:15.148Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6083178c8b02ce2c8d8abfb0e0ae8a91603bab6399424bb0d4c93ad5ea4a10ec",
+  "signature": "2aaa8c7bb079ec6ad0d19dff4a039e58b62e36f26bd28d2b5aec258e4a9f5099",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-00531"
 }

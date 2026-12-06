@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0908620",
+  "certificate_id": "MN-SC-2026-6419918",
   "skill_id": "mn-real-cryptopanicmcpserver",
   "skill_name": "cryptopanic-mcp-server",
-  "issued_at": "2026-11-29T08:28:28.620Z",
-  "expires_at": "2026-12-06T08:28:28.620Z",
+  "issued_at": "2026-12-06T08:40:19.918Z",
+  "expires_at": "2026-12-13T08:40:19.918Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1afa3aaf926d41501ee9528ccc53ae5f3572e11183896092a05dac0c79692341",
+  "signature": "1a0e7365d4b4dc1a42edbb80eabd68a22541600b1818635957ec1a3209543394",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cryptopanicmcpserver"
 }

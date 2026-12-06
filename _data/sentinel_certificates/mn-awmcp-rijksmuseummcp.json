@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0675468",
+  "certificate_id": "MN-SC-2026-6247097",
   "skill_id": "mn-awmcp-rijksmuseummcp",
   "skill_name": "rijksmuseum-mcp",
-  "issued_at": "2026-11-29T08:24:35.468Z",
-  "expires_at": "2026-12-06T08:24:35.468Z",
+  "issued_at": "2026-12-06T08:37:27.097Z",
+  "expires_at": "2026-12-13T08:37:27.097Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "370b53a92930d4ac6de6e7ffbe01f47cb4cbb14ee985e7b76fcf4b32077da5f2",
+  "signature": "f89834c1719ce32600d9367f0e7b121de4a6aa7801af005973a06c460ed14fb7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-rijksmuseummcp"
 }

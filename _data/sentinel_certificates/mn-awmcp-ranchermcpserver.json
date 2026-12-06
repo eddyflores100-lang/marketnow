@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0717971",
+  "certificate_id": "MN-SC-2026-6278493",
   "skill_id": "mn-awmcp-ranchermcpserver",
   "skill_name": "rancher-mcp-server",
-  "issued_at": "2026-11-29T08:25:17.971Z",
-  "expires_at": "2026-12-06T08:25:17.971Z",
+  "issued_at": "2026-12-06T08:37:58.493Z",
+  "expires_at": "2026-12-13T08:37:58.493Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d12757a3e8df01076f730a54308115afd342b40736a393dc7201271771546157",
+  "signature": "61df8998183ba34de3cd20b1da9eb9787d5238a161b9105be6c185f28139eb4d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-ranchermcpserver"
 }

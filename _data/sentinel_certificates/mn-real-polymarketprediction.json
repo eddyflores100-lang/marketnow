@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0911545",
+  "certificate_id": "MN-SC-2026-6421904",
   "skill_id": "mn-real-polymarketprediction",
   "skill_name": "polymarket-predictions-mcp",
-  "issued_at": "2026-11-29T08:28:31.546Z",
-  "expires_at": "2026-12-06T08:28:31.546Z",
+  "issued_at": "2026-12-06T08:40:21.904Z",
+  "expires_at": "2026-12-13T08:40:21.904Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "84dcdd6c94c9149bb2daeb76c016436fa02a73e18de09a7d052426e3a262b5ec",
+  "signature": "a3788d1992821747bfc6e16ba80db7b8a594baebfce06d17f49cb0ffd7e62ce8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-polymarketprediction"
 }

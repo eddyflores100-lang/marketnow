@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0647134",
+  "certificate_id": "MN-SC-2026-6227524",
   "skill_id": "mn-awmcp-blockrunmcp",
   "skill_name": "blockrun-mcp",
-  "issued_at": "2026-11-29T08:24:07.134Z",
-  "expires_at": "2026-12-06T08:24:07.134Z",
+  "issued_at": "2026-12-06T08:37:07.524Z",
+  "expires_at": "2026-12-13T08:37:07.524Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fa76e0b098cfe2b22e7efe5f3903891c9c1eca0bf82941797813bc9687d28052",
+  "signature": "19a62f27a93b66de16992fb46030a79ab0a0ef53ce70e47711ee3279de6ef02f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-blockrunmcp"
 }

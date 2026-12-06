@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0830146",
+  "certificate_id": "MN-SC-2026-6357537",
   "skill_id": "mn-real-devplanmcpserver",
   "skill_name": "devplan-mcp-server",
-  "issued_at": "2026-11-29T08:27:10.146Z",
-  "expires_at": "2026-12-06T08:27:10.146Z",
+  "issued_at": "2026-12-06T08:39:17.537Z",
+  "expires_at": "2026-12-13T08:39:17.537Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "13736ec6221a6f69717aacef328070356db403af55dcbcd735328d4b39583277",
+  "signature": "4c72637ee1ba6ef701b90cc4124b5e970b2e434eee5b269bae5afbd44014906f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-devplanmcpserver"
 }

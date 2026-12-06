@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0575780",
+  "certificate_id": "MN-SC-2026-6178317",
   "skill_id": "mn-gen-07672",
   "skill_name": "mcp-server-gsc",
-  "issued_at": "2026-11-29T08:22:55.780Z",
-  "expires_at": "2026-12-06T08:22:55.780Z",
+  "issued_at": "2026-12-06T08:36:18.317Z",
+  "expires_at": "2026-12-13T08:36:18.317Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ff7897afb4a36c26c847aa9e5049fcaf8f5274eada2fbb90c6e65d870e7fece4",
+  "signature": "c899c3def2e97dba641812aa0da1f14de604c6916e5bfcc9a74ace7e9b12d8ba",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07672"
 }

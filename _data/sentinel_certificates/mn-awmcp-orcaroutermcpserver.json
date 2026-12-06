@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0647442",
+  "certificate_id": "MN-SC-2026-6227674",
   "skill_id": "mn-awmcp-orcaroutermcpserver",
   "skill_name": "orcarouter-mcp-server",
-  "issued_at": "2026-11-29T08:24:07.442Z",
-  "expires_at": "2026-12-06T08:24:07.442Z",
+  "issued_at": "2026-12-06T08:37:07.674Z",
+  "expires_at": "2026-12-13T08:37:07.674Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4e3745aa6cb96af7ed40a306c2f10a1581c3d949fb79e7a8b74414f2d7ae2f1f",
+  "signature": "907666450c04953e9072f3d01fa3ade6abdc8305d055fb710a80427dd69ff71a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-orcaroutermcpserver"
 }

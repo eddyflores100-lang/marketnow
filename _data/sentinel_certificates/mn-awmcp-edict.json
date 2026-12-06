@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0730909",
+  "certificate_id": "MN-SC-2026-6287595",
   "skill_id": "mn-awmcp-edict",
   "skill_name": "Edict",
-  "issued_at": "2026-11-29T08:25:30.909Z",
-  "expires_at": "2026-12-06T08:25:30.909Z",
+  "issued_at": "2026-12-06T08:38:07.595Z",
+  "expires_at": "2026-12-13T08:38:07.595Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b72e85c5c6078f21954a042233519705506ee2e20c5326d46f5652575c07330c",
+  "signature": "f4cf4ebacace52d61dda4fa6f90efa8f0eb4a787b9d9d49feb81f63aae3b12f8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-edict"
 }

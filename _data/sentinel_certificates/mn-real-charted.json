@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0864513",
+  "certificate_id": "MN-SC-2026-6389077",
   "skill_id": "mn-real-charted",
   "skill_name": "charted",
-  "issued_at": "2026-11-29T08:27:44.513Z",
-  "expires_at": "2026-12-06T08:27:44.513Z",
+  "issued_at": "2026-12-06T08:39:49.077Z",
+  "expires_at": "2026-12-13T08:39:49.077Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f34474bab94e57d4b4b3be99b77107e5b9810ec8f815e836921c2c43123024c1",
+  "signature": "54c7afdf198f60a7febe78371473bd3d850ed353f57950d9b099ce6ca08fb650",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-charted"
 }

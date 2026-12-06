@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0971016",
+  "certificate_id": "MN-SC-2026-6460067",
   "skill_id": "mn-real-gnosismcp",
   "skill_name": "gnosis-mcp",
-  "issued_at": "2026-11-29T08:29:31.016Z",
-  "expires_at": "2026-12-06T08:29:31.016Z",
+  "issued_at": "2026-12-06T08:41:00.067Z",
+  "expires_at": "2026-12-13T08:41:00.067Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a66e5f302b188c8a57fd4e6dda1cfd3a2245b0e5999210376e58e99824e01fd6",
+  "signature": "fb5fdb64b79d5dc16134d5ec21283e9905b90eddce6acc8e4ba4be90aa95c91c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-gnosismcp"
 }

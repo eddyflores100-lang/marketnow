@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0658914",
+  "certificate_id": "MN-SC-2026-6234241",
   "skill_id": "mn-awmcp-agentdeals",
   "skill_name": "agentdeals",
-  "issued_at": "2026-11-29T08:24:18.914Z",
-  "expires_at": "2026-12-06T08:24:18.914Z",
+  "issued_at": "2026-12-06T08:37:14.241Z",
+  "expires_at": "2026-12-13T08:37:14.241Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 6,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3a9c5af75c0d1ea6dfd9d964281546180eb5e47e8d2ba95241dc7796ac591ec0",
+  "signature": "33fe408ec1608cccc27e3bd0486a1f60af4cdde6e542778524a264012af7c6e9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agentdeals"
 }

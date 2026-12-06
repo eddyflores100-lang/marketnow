@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0496981",
+  "certificate_id": "MN-SC-2026-6113936",
   "skill_id": "mn-gen-00391",
   "skill_name": "mcp-gsheets",
-  "issued_at": "2026-11-29T08:21:36.981Z",
-  "expires_at": "2026-12-06T08:21:36.981Z",
+  "issued_at": "2026-12-06T08:35:13.936Z",
+  "expires_at": "2026-12-13T08:35:13.936Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -29,14 +29,14 @@
   "artifact": {
     "bound": true,
     "source": "npm",
-    "version": "1.11.1",
-    "shasum": "1cd73fa58757175e8ff58a5dc388e2c46031ac1b",
-    "integrity": "sha512-dJzgIiE2TsvgiX1ykygRxR/wNt7OhbEbpXRJ8veQmcJzskeMRmKwCBglxQPy5R9ZyKk2ZX0n87wexIS39bYysg==",
-    "tarball_bytes": 245399,
-    "resolved_at": "2026-11-13T13:19:55.856Z"
+    "version": "1.11.2",
+    "shasum": "d0a28caf40d277a6b471aa5bd3b6aae8d104d81f",
+    "integrity": "sha512-qnAxQUUjTCZxWCtFZakC2u7fsOeDKwrqcDYUU/evsyrx4ySkavYDucD49qSYW2fQxDkkzWzXTSSc7yoWzjvUDQ==",
+    "tarball_bytes": 245401,
+    "resolved_at": "2026-11-29T14:27:22.823Z"
   },
   "cert_v": 2,
-  "signature": "c8e26acd53b5f63ec4a38f5bf9f131a03483e9c01a4c08f398637dbbc6c5cdca",
+  "signature": "5abd3eaebb2feea4d2d039f19a196ce6d341813104cae8857a98f55e33839baf",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00391"
 }

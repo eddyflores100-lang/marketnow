@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0619549",
+  "certificate_id": "MN-SC-2026-6208837",
   "skill_id": "mn-gen-12517",
   "skill_name": "mcp-telegram",
-  "issued_at": "2026-11-29T08:23:39.549Z",
-  "expires_at": "2026-12-06T08:23:39.549Z",
+  "issued_at": "2026-12-06T08:36:48.837Z",
+  "expires_at": "2026-12-13T08:36:48.837Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "476a948eed62c46ffba4b84c480e4f5d0018c7c1ce65ba59117da29ac0d4ffc4",
+  "signature": "20d581d65ee3e319162231b55049b851291a92e135216e7bd57965195889b38d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12517"
 }

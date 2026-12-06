@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0875419",
+  "certificate_id": "MN-SC-2026-6396830",
   "skill_id": "mn-real-transfa",
   "skill_name": "transfa",
-  "issued_at": "2026-11-29T08:27:55.419Z",
-  "expires_at": "2026-12-06T08:27:55.419Z",
+  "issued_at": "2026-12-06T08:39:56.830Z",
+  "expires_at": "2026-12-13T08:39:56.830Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d73c8add27a7f38e4ed4b28ce3322bb139a2ce1ecbf86262817e825ec0039b5b",
+  "signature": "1d83bd7c4f4bd35c1c97b947096a26a44c24467f9e6365c4f24093960dfe1aaf",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-transfa"
 }

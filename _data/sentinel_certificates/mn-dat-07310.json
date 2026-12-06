@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0571316",
+  "certificate_id": "MN-SC-2026-6175136",
   "skill_id": "mn-dat-07310",
   "skill_name": "postgres_mcp",
-  "issued_at": "2026-11-29T08:22:51.316Z",
-  "expires_at": "2026-12-06T08:22:51.316Z",
+  "issued_at": "2026-12-06T08:36:15.136Z",
+  "expires_at": "2026-12-13T08:36:15.136Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d7c84771256721e1f7d5c3c13731a004e589b3c55ab010a2397bfec7b48273f1",
+  "signature": "b60879198c508a4665ea5507ef7bada25c75608361859dcd5e909ea590fa9e6f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-dat-07310"
 }

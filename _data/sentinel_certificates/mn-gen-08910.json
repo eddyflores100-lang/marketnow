@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0585916",
+  "certificate_id": "MN-SC-2026-6185508",
   "skill_id": "mn-gen-08910",
   "skill_name": "memory-bank-mcp",
-  "issued_at": "2026-11-29T08:23:05.916Z",
-  "expires_at": "2026-12-06T08:23:05.916Z",
+  "issued_at": "2026-12-06T08:36:25.508Z",
+  "expires_at": "2026-12-13T08:36:25.508Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5fa5146f2c64da1179ee982ddc3e92f2a650a858d60f24ba8bfe4ba52460bb3c",
+  "signature": "95311b9da061e80cedfd9dea0a764974f973572a2c061f678496c507f82326d2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-08910"
 }

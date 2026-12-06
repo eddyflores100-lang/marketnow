@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0955871",
+  "certificate_id": "MN-SC-2026-6449597",
   "skill_id": "mn-real-sessionmem",
   "skill_name": "sessionmem",
-  "issued_at": "2026-11-29T08:29:15.871Z",
-  "expires_at": "2026-12-06T08:29:15.871Z",
+  "issued_at": "2026-12-06T08:40:49.597Z",
+  "expires_at": "2026-12-13T08:40:49.597Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2ce7adcb1152c63c388f5427ab7463f810c9b054e433ddcd70b732904f9005ea",
+  "signature": "9a4ac9bfaea57b4e3e82303938c3abf6f543fe5f0580ca4478fff89089bc0b2a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-sessionmem"
 }

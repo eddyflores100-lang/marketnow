@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0696888",
+  "certificate_id": "MN-SC-2026-6259187",
   "skill_id": "mn-awmcp-periscopemcp",
   "skill_name": "periscope-mcp",
-  "issued_at": "2026-11-29T08:24:56.888Z",
-  "expires_at": "2026-12-06T08:24:56.888Z",
+  "issued_at": "2026-12-06T08:37:39.187Z",
+  "expires_at": "2026-12-13T08:37:39.187Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0caa8dad7cee406c47b5e918c06183b6ec049b5ece4e6d8a4b83eb03c728539d",
+  "signature": "52de3a072ec501d421825315769ece328b61bb8c98e9b0973059869a6e994f48",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-periscopemcp"
 }

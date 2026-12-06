@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0667931",
+  "certificate_id": "MN-SC-2026-6241567",
   "skill_id": "mn-awmcp-nakkas",
   "skill_name": "nakkas",
-  "issued_at": "2026-11-29T08:24:27.931Z",
-  "expires_at": "2026-12-06T08:24:27.931Z",
+  "issued_at": "2026-12-06T08:37:21.567Z",
+  "expires_at": "2026-12-13T08:37:21.567Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "de6de43592f8078fd5bb5edf339e47bd2dea4937ca92922552170b2c0c6fe505",
+  "signature": "8c768e12758929dcf36a443253eccd381b57fd5fb30bb9f3970b55df9873a203",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-nakkas"
 }

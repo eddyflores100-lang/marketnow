@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0493122",
+  "certificate_id": "MN-SC-2026-6111226",
   "skill_id": "mn-gen-00052",
   "skill_name": "a11ymcp",
-  "issued_at": "2026-11-29T08:21:33.122Z",
-  "expires_at": "2026-12-06T08:21:33.122Z",
+  "issued_at": "2026-12-06T08:35:11.226Z",
+  "expires_at": "2026-12-13T08:35:11.226Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c65d40cec8775ac6a7cd64af28c168baa24d58df3ff77944f9fd2a1a28c846ce",
+  "signature": "65e8e47915d8faf97cc3b1900a92aeb76ff73f76a7bd2173a2358da2186df11f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00052"
 }

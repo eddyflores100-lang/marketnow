@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0559111",
+  "certificate_id": "MN-SC-2026-6162114",
   "skill_id": "mn-gen-06285",
   "skill_name": "backlog-mcp",
-  "issued_at": "2026-11-29T08:22:39.111Z",
-  "expires_at": "2026-12-06T08:22:39.111Z",
+  "issued_at": "2026-12-06T08:36:02.114Z",
+  "expires_at": "2026-12-13T08:36:02.114Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d12ecac1328ada0d932067fafcebef897373274d3ecda89177ec5297486236ff",
+  "signature": "8e71933d4d8edf4cb37906fd4489b9b8538679e27a5b7c533ea72c8150de43ac",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06285"
 }

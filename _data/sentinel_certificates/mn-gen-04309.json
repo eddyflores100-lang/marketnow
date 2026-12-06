@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0538010",
+  "certificate_id": "MN-SC-2026-6147434",
   "skill_id": "mn-gen-04309",
   "skill_name": "gcloud-mcp",
-  "issued_at": "2026-11-29T08:22:18.010Z",
-  "expires_at": "2026-12-06T08:22:18.010Z",
+  "issued_at": "2026-12-06T08:35:47.434Z",
+  "expires_at": "2026-12-13T08:35:47.434Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dd00d6f4cf5fb62e2951d5c6cb3ccadc136921c415f58e449a723e903edd8134",
+  "signature": "94db8ac54d9ee1d02ca82bfde351e54c4cd687280f2ed91f50eafee024597a54",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04309"
 }

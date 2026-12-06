@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0703640",
+  "certificate_id": "MN-SC-2026-6263883",
   "skill_id": "mn-awmcp-seleniummcpserver",
   "skill_name": "selenium-mcp-server",
-  "issued_at": "2026-11-29T08:25:03.640Z",
-  "expires_at": "2026-12-06T08:25:03.640Z",
+  "issued_at": "2026-12-06T08:37:43.883Z",
+  "expires_at": "2026-12-13T08:37:43.883Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c08c45c2e5addb588c95b45a3eac7456aa3bf9d87e768f835c2e661abe557368",
+  "signature": "590e0d9865ecfd5e794cfac4eff9faedcda447f721b610f138317019e84ecec6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-seleniummcpserver"
 }

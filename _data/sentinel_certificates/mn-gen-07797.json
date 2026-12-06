@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0578022",
+  "certificate_id": "MN-SC-2026-6180043",
   "skill_id": "mn-gen-07797",
   "skill_name": "scraperapi-mcp",
-  "issued_at": "2026-11-29T08:22:58.022Z",
-  "expires_at": "2026-12-06T08:22:58.022Z",
+  "issued_at": "2026-12-06T08:36:20.043Z",
+  "expires_at": "2026-12-13T08:36:20.043Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "99591c08d7c9fc46df1fd66d14a7b58b4dc1e38cfd71fa6fed66a62f9f6f4cf0",
+  "signature": "c73cd37db82ee9c48145caef7155a569b6bd565c266dbc4326b016e7378e7450",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07797"
 }

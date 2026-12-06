@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0587434",
+  "certificate_id": "MN-SC-2026-6186586",
   "skill_id": "mn-gen-09079",
   "skill_name": "minima",
-  "issued_at": "2026-11-29T08:23:07.434Z",
-  "expires_at": "2026-12-06T08:23:07.434Z",
+  "issued_at": "2026-12-06T08:36:26.586Z",
+  "expires_at": "2026-12-13T08:36:26.586Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3f68176186e7eeb5ae10c46314fbce5c626265200fc0706b63043b633f993bca",
+  "signature": "5638b788c5d23e330676f614cfa74711211e371708b601e11fcac76bcbe3a19f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09079"
 }

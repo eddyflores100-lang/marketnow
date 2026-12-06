@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0737813",
+  "certificate_id": "MN-SC-2026-6293313",
   "skill_id": "mn-awmcp-itermmcp",
   "skill_name": "iterm-mcp",
-  "issued_at": "2026-11-29T08:25:37.813Z",
-  "expires_at": "2026-12-06T08:25:37.813Z",
+  "issued_at": "2026-12-06T08:38:13.313Z",
+  "expires_at": "2026-12-13T08:38:13.313Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9f55b982c90bc33e893f445b4d3ed8168e73e71953362039efe0b1454349c2ea",
+  "signature": "a0a415e46848a4f93925e6bf3cb7e41a2d69745ff67737352b38fd74cb59f591",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-itermmcp"
 }

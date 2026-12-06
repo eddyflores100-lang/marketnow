@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0691264",
+  "certificate_id": "MN-SC-2026-6255484",
   "skill_id": "mn-awmcp-uitarsdesktop",
   "skill_name": "UI-TARS-desktop",
-  "issued_at": "2026-11-29T08:24:51.264Z",
-  "expires_at": "2026-12-06T08:24:51.264Z",
+  "issued_at": "2026-12-06T08:37:35.484Z",
+  "expires_at": "2026-12-13T08:37:35.484Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8144f54922cfd138c8626ddc98a2f1f4b00f4e4db04fdd730539dc92f52d2b05",
+  "signature": "a415e25f37f5cc3489ea927f01c22e606fb5ffba8b5b7597742c602b91884850",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-uitarsdesktop"
 }

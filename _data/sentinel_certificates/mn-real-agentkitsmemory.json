@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0952180",
+  "certificate_id": "MN-SC-2026-6447043",
   "skill_id": "mn-real-agentkitsmemory",
   "skill_name": "agentkits-memory",
-  "issued_at": "2026-11-29T08:29:12.180Z",
-  "expires_at": "2026-12-06T08:29:12.180Z",
+  "issued_at": "2026-12-06T08:40:47.043Z",
+  "expires_at": "2026-12-13T08:40:47.043Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7a937f04a42d770045ca606bdbd8056f5ec887dbaf4db35ff339171750674ec6",
+  "signature": "f879c3673ddcb06de2d597666f9be5ece742692cbed347bf4fd63dab7d880cd4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-agentkitsmemory"
 }

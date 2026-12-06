@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0502544",
+  "certificate_id": "MN-SC-2026-6122002",
   "skill_id": "mn-gen-00936",
   "skill_name": "mcp-architect",
-  "issued_at": "2026-11-29T08:21:42.544Z",
-  "expires_at": "2026-12-06T08:21:42.544Z",
+  "issued_at": "2026-12-06T08:35:22.002Z",
+  "expires_at": "2026-12-13T08:35:22.002Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "39fecf96f38508d99ede4d36feea9b99d30399d389c1b36cf4e9cf9260ddd3fe",
+  "signature": "e05329b6c2695051e2772ed4148061fbf3e052d222ff6342dade184b37fc337b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00936"
 }

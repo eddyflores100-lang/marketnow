@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0649708",
+  "certificate_id": "MN-SC-2026-6229301",
   "skill_id": "mn-awmcp-cortex",
   "skill_name": "cortex",
-  "issued_at": "2026-11-29T08:24:09.708Z",
-  "expires_at": "2026-12-06T08:24:09.708Z",
+  "issued_at": "2026-12-06T08:37:09.301Z",
+  "expires_at": "2026-12-13T08:37:09.301Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "42e427105a0dd5951b3b827c93285a5be78cca24490b161354b44a201f88c844",
+  "signature": "82558ce2f91beffa0f53b1b4b594d68152072f7e6704b9eaeedf3beed329621c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-cortex"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0558034",
+  "certificate_id": "MN-SC-2026-6161577",
   "skill_id": "mn-ai-06201",
   "skill_name": "aimemo",
-  "issued_at": "2026-11-29T08:22:38.034Z",
-  "expires_at": "2026-12-06T08:22:38.034Z",
+  "issued_at": "2026-12-06T08:36:01.577Z",
+  "expires_at": "2026-12-13T08:36:01.577Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "08784159945db900b39f2ae833150a30477cead2cc5e55fefe3024c7bcc7c381",
+  "signature": "159f68046cc55113015630a71ba6780953ba83fa9641cb7288cb0e46b9b5d0d7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-06201"
 }

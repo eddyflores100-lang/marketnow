@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0598044",
+  "certificate_id": "MN-SC-2026-6192860",
   "skill_id": "mn-net-09940",
   "skill_name": "mcp-openapi-server",
-  "issued_at": "2026-11-29T08:23:18.044Z",
-  "expires_at": "2026-12-06T08:23:18.044Z",
+  "issued_at": "2026-12-06T08:36:32.860Z",
+  "expires_at": "2026-12-13T08:36:32.860Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "75973e8f4f15f4edfd2877f488d16ce1ea340a82f3174e9d1f1b28c8a6297138",
+  "signature": "fe80bbc995d177e2ca4452e4d6f1e07d0290b98d718916cd3e5667c367b92666",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-net-09940"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0615539",
+  "certificate_id": "MN-SC-2026-6205807",
   "skill_id": "mn-gen-12070",
   "skill_name": "MCPSpend",
-  "issued_at": "2026-11-29T08:23:35.539Z",
-  "expires_at": "2026-12-06T08:23:35.539Z",
+  "issued_at": "2026-12-06T08:36:45.807Z",
+  "expires_at": "2026-12-13T08:36:45.807Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e070ffa6573731e9514c5c0421ae924358a4f49edf6b42ba3c701b0f54f7579f",
+  "signature": "91a15225a7c353e112508e78ad0bccdf198452765b1006b207d32e8920dffe9c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12070"
 }

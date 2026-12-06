@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0791486",
+  "certificate_id": "MN-SC-2026-6331016",
   "skill_id": "mn-real-metabasemcp",
   "skill_name": "metabase-mcp",
-  "issued_at": "2026-11-29T08:26:31.486Z",
-  "expires_at": "2026-12-06T08:26:31.486Z",
+  "issued_at": "2026-12-06T08:38:51.016Z",
+  "expires_at": "2026-12-13T08:38:51.016Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "99383d3ab848967c30ef73f489849437ee15e698633162b7d128568eac70a78b",
+  "signature": "2c4eb64c26ccef02b465235424bfdb2332fcd23e7328073d30b9e6a47abc08b7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-metabasemcp"
 }

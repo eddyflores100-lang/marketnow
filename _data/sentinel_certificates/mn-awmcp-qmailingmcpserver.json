@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0762071",
+  "certificate_id": "MN-SC-2026-6310331",
   "skill_id": "mn-awmcp-qmailingmcpserver",
   "skill_name": "qmailing-mcp-server",
-  "issued_at": "2026-11-29T08:26:02.071Z",
-  "expires_at": "2026-12-06T08:26:02.071Z",
+  "issued_at": "2026-12-06T08:38:30.331Z",
+  "expires_at": "2026-12-13T08:38:30.331Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "463870aa592549643828e1c0b6f3f9e4816bf20761a391bab9bcab0f9d458641",
+  "signature": "60d662ce4c39aea74abb769810c2b88facb3d1b210f2f271c7b58233b1484dd1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-qmailingmcpserver"
 }

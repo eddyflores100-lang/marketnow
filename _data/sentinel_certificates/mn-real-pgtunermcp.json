@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0785803",
+  "certificate_id": "MN-SC-2026-6327006",
   "skill_id": "mn-real-pgtunermcp",
   "skill_name": "pgtuner_mcp",
-  "issued_at": "2026-11-29T08:26:25.803Z",
-  "expires_at": "2026-12-06T08:26:25.803Z",
+  "issued_at": "2026-12-06T08:38:47.006Z",
+  "expires_at": "2026-12-13T08:38:47.006Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9fe39bbc81c426af54e28bae2418b1c0a9bfc5cf4a89e3f4769adcf4b1995c2b",
+  "signature": "42792eac5b0243ca36a29154af00ad9416782280510da66288a2f516a03ed26d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-pgtunermcp"
 }

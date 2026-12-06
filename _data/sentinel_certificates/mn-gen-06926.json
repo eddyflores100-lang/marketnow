@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0566053",
+  "certificate_id": "MN-SC-2026-6171278",
   "skill_id": "mn-gen-06926",
   "skill_name": "inspector",
-  "issued_at": "2026-11-29T08:22:46.053Z",
-  "expires_at": "2026-12-06T08:22:46.053Z",
+  "issued_at": "2026-12-06T08:36:11.278Z",
+  "expires_at": "2026-12-13T08:36:11.278Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3c0263a2af85ec16745c79dc9ae755155f7c077dc5331d6ba1f512507e88c4f3",
+  "signature": "57dfc6f74ce52cebc88b319e32f627949a2bb199b9097b322cb9d57e71e8f9ab",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06926"
 }

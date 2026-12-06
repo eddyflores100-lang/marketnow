@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0511055",
+  "certificate_id": "MN-SC-2026-6127453",
   "skill_id": "mn-gen-01703",
   "skill_name": "mcp-page-capture",
-  "issued_at": "2026-11-29T08:21:51.055Z",
-  "expires_at": "2026-12-06T08:21:51.055Z",
+  "issued_at": "2026-12-06T08:35:27.453Z",
+  "expires_at": "2026-12-13T08:35:27.453Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "52600ebecc855cfe043f871a2e15164067d34e4d488a686bb47ca1a2bcae53b3",
+  "signature": "b0e2373908792b9e2a4305fd7aed831fb57d939e5920bb105d10cf8030de607a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01703"
 }

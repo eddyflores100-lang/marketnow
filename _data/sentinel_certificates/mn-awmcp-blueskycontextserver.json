@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0763591",
+  "certificate_id": "MN-SC-2026-6311343",
   "skill_id": "mn-awmcp-blueskycontextserver",
   "skill_name": "bluesky-context-server",
-  "issued_at": "2026-11-29T08:26:03.591Z",
-  "expires_at": "2026-12-06T08:26:03.591Z",
+  "issued_at": "2026-12-06T08:38:31.343Z",
+  "expires_at": "2026-12-13T08:38:31.343Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e4b16c9058582df13caa0f0202243e7f4afb7f469f3a71c5245be84bb229bc90",
+  "signature": "8991c4abc05b66b78607f564f1a548f3be52a2e20411cc163de51e0e775c0b49",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-blueskycontextserver"
 }

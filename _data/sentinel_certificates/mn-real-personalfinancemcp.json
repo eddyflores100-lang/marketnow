@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0902509",
+  "certificate_id": "MN-SC-2026-6415293",
   "skill_id": "mn-real-personalfinancemcp",
   "skill_name": "personal-finance-mcp",
-  "issued_at": "2026-11-29T08:28:22.509Z",
-  "expires_at": "2026-12-06T08:28:22.509Z",
+  "issued_at": "2026-12-06T08:40:15.293Z",
+  "expires_at": "2026-12-13T08:40:15.293Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f6cc7754c981d350c55d084c55a4d15d50ba0e1b9e18345b15fe39590aeebc12",
+  "signature": "0f616bde456ca6ff2f262b90eea50373ac09c529c20fea130cc8622e27853ea9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-personalfinancemcp"
 }

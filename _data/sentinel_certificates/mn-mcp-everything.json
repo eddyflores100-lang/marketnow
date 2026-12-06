@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0638869",
+  "certificate_id": "MN-SC-2026-6222076",
   "skill_id": "mn-mcp-everything",
   "skill_name": "MCP Everything Server (Official Test Reference)",
-  "issued_at": "2026-11-29T08:23:58.869Z",
-  "expires_at": "2026-12-06T08:23:58.869Z",
+  "issued_at": "2026-12-06T08:37:02.076Z",
+  "expires_at": "2026-12-13T08:37:02.076Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f4c19d08b069c32f5ada07066411ddd2a30417769da9055d8eea8182f003fbb7",
+  "signature": "3d1555f211195caa96d8277e8e64f6ef361b385f120af2efbba0780c4055e031",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-mcp-everything"
 }

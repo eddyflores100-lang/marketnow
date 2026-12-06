@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0973437",
+  "certificate_id": "MN-SC-2026-6461845",
   "skill_id": "mn-real-memorymcp1file",
   "skill_name": "memory-mcp-1file",
-  "issued_at": "2026-11-29T08:29:33.437Z",
-  "expires_at": "2026-12-06T08:29:33.437Z",
+  "issued_at": "2026-12-06T08:41:01.845Z",
+  "expires_at": "2026-12-13T08:41:01.845Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f006daf48288cec55cbcf5251aba75c372637552b7c5dfd7211ef6a23492f530",
+  "signature": "5fe4cb15de80d12d15cd84d1bc346b6051df5efc4cd9f5b3f92aa80b937016c9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-memorymcp1file"
 }

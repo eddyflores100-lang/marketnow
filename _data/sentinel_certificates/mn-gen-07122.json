@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0569714",
+  "certificate_id": "MN-SC-2026-6173983",
   "skill_id": "mn-gen-07122",
   "skill_name": "n8n-mcp-server",
-  "issued_at": "2026-11-29T08:22:49.714Z",
-  "expires_at": "2026-12-06T08:22:49.714Z",
+  "issued_at": "2026-12-06T08:36:13.983Z",
+  "expires_at": "2026-12-13T08:36:13.983Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "29ecf9d1823a8a28de2823203a7e38a021a5b6d8f3af2360b43b9304c149dc0e",
+  "signature": "f1b57fc507a9c91309f518cc205dbb68c753cc2c4e71a0fca7b9aae941cac587",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07122"
 }

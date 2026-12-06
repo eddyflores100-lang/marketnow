@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0844294",
+  "certificate_id": "MN-SC-2026-6375763",
   "skill_id": "mn-real-jiragithubmcp",
   "skill_name": "jira-github-mcp",
-  "issued_at": "2026-11-29T08:27:24.294Z",
-  "expires_at": "2026-12-06T08:27:24.294Z",
+  "issued_at": "2026-12-06T08:39:35.763Z",
+  "expires_at": "2026-12-13T08:39:35.763Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6d42742cdf57ade059b44dc37dc15012da775805925223987e40134dd032cfc3",
+  "signature": "eccc67c55660890d25409a45e130b6cada22f4c6aa1b84045808bc9a9dc2af9f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-jiragithubmcp"
 }

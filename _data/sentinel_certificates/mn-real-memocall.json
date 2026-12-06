@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0954250",
+  "certificate_id": "MN-SC-2026-6448430",
   "skill_id": "mn-real-memocall",
   "skill_name": "memocall",
-  "issued_at": "2026-11-29T08:29:14.250Z",
-  "expires_at": "2026-12-06T08:29:14.250Z",
+  "issued_at": "2026-12-06T08:40:48.430Z",
+  "expires_at": "2026-12-13T08:40:48.430Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2b8cd03d459f0a576d4db492bc3f77c997b64aaf533ee529898b03f6f065bf54",
+  "signature": "d5a587724986fbcd55e15aa69308e487ba2a7fe87decf07adaa56c34d4a73045",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-memocall"
 }

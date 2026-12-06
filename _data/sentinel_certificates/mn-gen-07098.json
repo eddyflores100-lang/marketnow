@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0569016",
+  "certificate_id": "MN-SC-2026-6173562",
   "skill_id": "mn-gen-07098",
   "skill_name": "mongo-mcp",
-  "issued_at": "2026-11-29T08:22:49.016Z",
-  "expires_at": "2026-12-06T08:22:49.016Z",
+  "issued_at": "2026-12-06T08:36:13.562Z",
+  "expires_at": "2026-12-13T08:36:13.562Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bc68be01945aa5db163d48b3e60defce8d75b01175bd56c89e4237a6f43035cf",
+  "signature": "fc0a65db5b77cccaa158036c36f412e6685e2c18950a232a9a7b09fab7134afc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07098"
 }

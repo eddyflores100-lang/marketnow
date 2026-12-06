@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0537746",
+  "certificate_id": "MN-SC-2026-6147180",
   "skill_id": "mn-ai-04258",
   "skill_name": "mcpfusion",
-  "issued_at": "2026-11-29T08:22:17.746Z",
-  "expires_at": "2026-12-06T08:22:17.746Z",
+  "issued_at": "2026-12-06T08:35:47.180Z",
+  "expires_at": "2026-12-13T08:35:47.180Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bf1a8a658ea481621acf8462d719c087d467c5fa19ef179243d0602c01678cca",
+  "signature": "10f101c991b2965fd35fa5b2a79b04e9296329564047c416a12cfd31a6e14b53",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-04258"
 }

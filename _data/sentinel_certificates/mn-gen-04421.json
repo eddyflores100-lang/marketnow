@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0540685",
+  "certificate_id": "MN-SC-2026-6148945",
   "skill_id": "mn-gen-04421",
   "skill_name": "gia-mcp-server",
-  "issued_at": "2026-11-29T08:22:20.685Z",
-  "expires_at": "2026-12-06T08:22:20.685Z",
+  "issued_at": "2026-12-06T08:35:48.945Z",
+  "expires_at": "2026-12-13T08:35:48.945Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dc82f235e233dd5b3363bd10ddd002be2f7110b0e1b2c08cbf6cdd90ffb4b70e",
+  "signature": "e3892590ff094912fc4deb070deb56bd1d8cf15058be27b646fed1f7bcc050b0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04421"
 }

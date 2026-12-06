@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0682931",
+  "certificate_id": "MN-SC-2026-6252524",
   "skill_id": "mn-awmcp-dicomhl7mcpserver",
   "skill_name": "dicom-hl7-mcp-server",
-  "issued_at": "2026-11-29T08:24:42.931Z",
-  "expires_at": "2026-12-06T08:24:42.931Z",
+  "issued_at": "2026-12-06T08:37:32.524Z",
+  "expires_at": "2026-12-13T08:37:32.524Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "88b48c726eb9d506a15662687486afcddb0026cc1547d7f7069a1f7fce68d99e",
+  "signature": "52002d416dcfd4ca7f6f93ad8469a3cb169999b5992fb3b95b0b902895e04573",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-dicomhl7mcpserver"
 }

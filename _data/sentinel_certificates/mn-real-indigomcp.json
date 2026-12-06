@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0900760",
+  "certificate_id": "MN-SC-2026-6414181",
   "skill_id": "mn-real-indigomcp",
   "skill_name": "indigo-mcp",
-  "issued_at": "2026-11-29T08:28:20.760Z",
-  "expires_at": "2026-12-06T08:28:20.760Z",
+  "issued_at": "2026-12-06T08:40:14.181Z",
+  "expires_at": "2026-12-13T08:40:14.181Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "08a1f58be6c65786425795bb0fca2cbf1f8b17de603c9cfdb17b5c105df91eac",
+  "signature": "03dc0bd91aa4581e5e5c8b33f7544b3a3fef4578c39a4e221a230a8d4690f472",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-indigomcp"
 }

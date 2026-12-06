@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0568612",
+  "certificate_id": "MN-SC-2026-6173271",
   "skill_id": "mn-gen-07090",
   "skill_name": "mcp-microsoft-todo",
-  "issued_at": "2026-11-29T08:22:48.612Z",
-  "expires_at": "2026-12-06T08:22:48.612Z",
+  "issued_at": "2026-12-06T08:36:13.271Z",
+  "expires_at": "2026-12-13T08:36:13.271Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b6dfc030c22531a988d7a956e488af95b39f5ce6d296e4c01a26c14806baba08",
+  "signature": "a8fcd7c7e5dcff92579dcafe78e949fc7562bdb699bc66a7bb71cb3a6458d348",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07090"
 }

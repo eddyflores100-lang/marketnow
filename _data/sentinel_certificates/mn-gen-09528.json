@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0591689",
+  "certificate_id": "MN-SC-2026-6189519",
   "skill_id": "mn-gen-09528",
   "skill_name": "nexus",
-  "issued_at": "2026-11-29T08:23:11.689Z",
-  "expires_at": "2026-12-06T08:23:11.689Z",
+  "issued_at": "2026-12-06T08:36:29.519Z",
+  "expires_at": "2026-12-13T08:36:29.519Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c1b84d7d19c690d8569b81e03eec96d8e9b40bb7b204bbff3849ec988fc78b4d",
+  "signature": "4b40dd7e1c566ff8cf163bf566d34147769465ac84844386ff20d286f2887ba1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09528"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-0564927",
+  "certificate_id": "MN-SC-2026-6170372",
   "skill_id": "mn-gen-06735",
   "skill_name": "mlflow-mcp-server",
-  "issued_at": "2026-11-29T08:22:44.927Z",
-  "expires_at": "2026-12-06T08:22:44.927Z",
+  "issued_at": "2026-12-06T08:36:10.372Z",
+  "expires_at": "2026-12-13T08:36:10.372Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d50ccc491cc663a4e962955a89091dae2f2d9199e63da963965b224ecf8ebb32",
+  "signature": "ac4ee607114df6453cd155cf1455d4b5cfeb9e8e59f3c5270f5f3828485166a6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06735"
 }
