@@ -72,9 +72,9 @@ curl https://marketnow.site/api/trust-score?skillId=mn-gen-00003
 
 | Metric | Value |
 |--------|-------|
-| Security checks performed | **793,470** (711,980 L1 + 81,490 L2) |
+| Security checks performed | **793,499** (711,980 L1 + 81,519 L2) |
 | MCP skills indexed (L1) | 71,198 |
-| L2 deep-scanned tarballs (29 rules) | 2,810 / 2,882 (97.5%) |
+| L2 deep-scanned tarballs (29 rules) | 2,811 / 2,882 (97.5%) |
 | Batch certificates (weekly) | 77,183 · 0 failed |
 | Sentinel risk buckets | low 7 · medium 76,751 · high 394 · critical 31 |
 | Quarantined decisions (public ledger) | 3 |
