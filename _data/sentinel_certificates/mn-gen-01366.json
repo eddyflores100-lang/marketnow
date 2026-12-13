@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6124649",
+  "certificate_id": "MN-SC-2026-1086289",
   "skill_id": "mn-gen-01366",
   "skill_name": "mcp-server-bigquery",
-  "issued_at": "2026-12-06T08:35:24.649Z",
-  "expires_at": "2026-12-13T08:35:24.649Z",
+  "issued_at": "2026-12-13T14:11:26.289Z",
+  "expires_at": "2026-12-20T14:11:26.289Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "de35d8b716f7645874329caf5b5ec052e286c94e0b9466c7b95adc8de28ed7cb",
+  "signature": "0f7c40911db59d2876ec0e9cf86b339d437ed034edfb5b3f632457ed10cabadb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01366"
 }

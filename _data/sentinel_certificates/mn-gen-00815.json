@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6120678",
+  "certificate_id": "MN-SC-2026-1082425",
   "skill_id": "mn-gen-00815",
   "skill_name": "anybrowse",
-  "issued_at": "2026-12-06T08:35:20.678Z",
-  "expires_at": "2026-12-13T08:35:20.678Z",
+  "issued_at": "2026-12-13T14:11:22.425Z",
+  "expires_at": "2026-12-20T14:11:22.425Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bac9f91908761a38dc911fc1aab8baedefda623dce1c8b0e1d5aa2e7ac3fd808",
+  "signature": "64e0e57a35a4698a56636592bc60a56763b2cc228aac4fa75f0102f1c9fd3233",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00815"
 }

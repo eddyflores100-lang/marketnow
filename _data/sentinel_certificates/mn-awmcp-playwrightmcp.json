@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6262308",
+  "certificate_id": "MN-SC-2026-1208179",
   "skill_id": "mn-awmcp-playwrightmcp",
   "skill_name": "playwright-mcp",
-  "issued_at": "2026-12-06T08:37:42.308Z",
-  "expires_at": "2026-12-13T08:37:42.308Z",
+  "issued_at": "2026-12-13T14:13:28.179Z",
+  "expires_at": "2026-12-20T14:13:28.179Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f7cf3c6e8ce1bbbfceb169445592d79a44bc1a19e71a9206876ebd0b2c85b757",
+  "signature": "72f26b6a2e7511c8c1e606b29519004e0ec5538b85b16b0a9bc099613940b5d3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-playwrightmcp"
 }

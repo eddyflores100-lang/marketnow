@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6328118",
+  "certificate_id": "MN-SC-2026-1262771",
   "skill_id": "mn-real-schemacrawleraimcpse",
   "skill_name": "SchemaCrawler-AI-MCP-Server-Usage",
-  "issued_at": "2026-12-06T08:38:48.118Z",
-  "expires_at": "2026-12-13T08:38:48.118Z",
+  "issued_at": "2026-12-13T14:14:22.771Z",
+  "expires_at": "2026-12-20T14:14:22.771Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7b463bb6feb3c572990d4c26fc3bd78b65e674126dcc40dd2bb51748576e2ff1",
+  "signature": "d2b2f69cb5c3fb222bd70bf72e8aabef784839644291c0cd46df9e94dd7d9757",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-schemacrawleraimcpse"
 }

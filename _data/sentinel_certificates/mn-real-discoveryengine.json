@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6387216",
+  "certificate_id": "MN-SC-2026-1318200",
   "skill_id": "mn-real-discoveryengine",
   "skill_name": "discovery-engine",
-  "issued_at": "2026-12-06T08:39:47.216Z",
-  "expires_at": "2026-12-13T08:39:47.216Z",
+  "issued_at": "2026-12-13T14:15:18.200Z",
+  "expires_at": "2026-12-20T14:15:18.200Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d793e2f3ce5ae70e2c11e660f3892a829e30f50ba446f2a9d02fde3e7a88a12e",
+  "signature": "5a79e8126435b90f5f74f331ed32e47198d9d76457d78e726133d12504cd0753",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-discoveryengine"
 }

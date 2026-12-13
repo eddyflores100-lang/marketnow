@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6384176",
+  "certificate_id": "MN-SC-2026-1310741",
   "skill_id": "mn-real-shipimcpserver",
   "skill_name": "shipi-mcp-server",
-  "issued_at": "2026-12-06T08:39:44.176Z",
-  "expires_at": "2026-12-13T08:39:44.176Z",
+  "issued_at": "2026-12-13T14:15:10.741Z",
+  "expires_at": "2026-12-20T14:15:10.741Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9c13abca400917fabb772d72842e7f7ca358db1c0a8d4c2d9ac64eb6590106ea",
+  "signature": "8292c5a6e746a111dd606d00a9d3c767f4a7101836909e38bb3000f9a1ba5315",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-shipimcpserver"
 }

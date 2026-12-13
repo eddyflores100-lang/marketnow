@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6445345",
+  "certificate_id": "MN-SC-2026-1371083",
   "skill_id": "mn-real-smartesttv",
   "skill_name": "smartest-tv",
-  "issued_at": "2026-12-06T08:40:45.345Z",
-  "expires_at": "2026-12-13T08:40:45.345Z",
+  "issued_at": "2026-12-13T14:16:11.083Z",
+  "expires_at": "2026-12-20T14:16:11.083Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e00d8fd359129cdd58f905b9cd50fca71e6c563ae89ca34eb92f480a439640e1",
+  "signature": "fd8b847c0f53ad86d1aa2c96d3027c8379bcccf659ea6aa6a48702bb1f218733",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-smartesttv"
 }

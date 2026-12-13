@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6309984",
+  "certificate_id": "MN-SC-2026-1247300",
   "skill_id": "mn-awmcp-protonmailmcp",
   "skill_name": "proton-mail-mcp",
-  "issued_at": "2026-12-06T08:38:29.984Z",
-  "expires_at": "2026-12-13T08:38:29.984Z",
+  "issued_at": "2026-12-13T14:14:07.300Z",
+  "expires_at": "2026-12-20T14:14:07.300Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "944b133ca3f2257608154174085f0883da5ea0b8624a317a0d5deab1178d1810",
+  "signature": "494ce7b74d8fe4cfcd0ad7434b243e2fd69c417c7e9326fbb4a40b096e6becf9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-protonmailmcp"
 }

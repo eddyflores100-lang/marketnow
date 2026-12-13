@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6293043",
+  "certificate_id": "MN-SC-2026-1232047",
   "skill_id": "mn-awmcp-openclaw",
   "skill_name": "openclaw",
-  "issued_at": "2026-12-06T08:38:13.043Z",
-  "expires_at": "2026-12-13T08:38:13.043Z",
+  "issued_at": "2026-12-13T14:13:52.047Z",
+  "expires_at": "2026-12-20T14:13:52.047Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 0,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cb098479b9a802b145d877a93d1ebf8db8b9c47807ee51fdd8c444a7a92cd0f8",
+  "signature": "61f4ddb21eba30f1144ddf08c50ab522994f8fb4af127877d6a85f4c86f2f3ed",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-openclaw"
 }

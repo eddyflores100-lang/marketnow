@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6375838",
+  "certificate_id": "MN-SC-2026-1302809",
   "skill_id": "mn-real-testcollabmcpserver",
   "skill_name": "testcollab-mcp-server",
-  "issued_at": "2026-12-06T08:39:35.838Z",
-  "expires_at": "2026-12-13T08:39:35.838Z",
+  "issued_at": "2026-12-13T14:15:02.809Z",
+  "expires_at": "2026-12-20T14:15:02.809Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "44311c0eb49c7c5971cbdc59f58be1522c94a18e26abcbf9735538c6246d9b79",
+  "signature": "ddf4e4859fe26058a99edce1c8492c7387e7adf9ba5e31b03b494b729c89f6fa",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-testcollabmcpserver"
 }

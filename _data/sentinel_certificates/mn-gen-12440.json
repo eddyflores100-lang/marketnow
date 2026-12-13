@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6207987",
+  "certificate_id": "MN-SC-2026-1158509",
   "skill_id": "mn-gen-12440",
   "skill_name": "talonic-mcp",
-  "issued_at": "2026-12-06T08:36:47.987Z",
-  "expires_at": "2026-12-13T08:36:47.987Z",
+  "issued_at": "2026-12-13T14:12:38.509Z",
+  "expires_at": "2026-12-20T14:12:38.509Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0045e4bcd0aa460518653b6de43d003ce023725cb07c7c1eb754af0b677e5dd9",
+  "signature": "1bbc94abb045d5176225f9a9a30ff3227eabdd0a874f69ca8d7a88cd5d62962c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12440"
 }

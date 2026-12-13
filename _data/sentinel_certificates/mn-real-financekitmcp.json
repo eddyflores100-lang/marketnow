@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6435924",
+  "certificate_id": "MN-SC-2026-1362135",
   "skill_id": "mn-real-financekitmcp",
   "skill_name": "financekit-mcp",
-  "issued_at": "2026-12-06T08:40:35.924Z",
-  "expires_at": "2026-12-13T08:40:35.924Z",
+  "issued_at": "2026-12-13T14:16:02.135Z",
+  "expires_at": "2026-12-20T14:16:02.135Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ed0c15a7db77d25343f268216091b24404779f74e28afc9981af09efa89155b3",
+  "signature": "c2c8801ddff46c15733140274e5eff46852c4bb7c8163d93f102fd2f31feedbd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-financekitmcp"
 }

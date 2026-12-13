@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6266860",
+  "certificate_id": "MN-SC-2026-1212720",
   "skill_id": "mn-awmcp-freshcontextmcp",
   "skill_name": "freshcontext-mcp",
-  "issued_at": "2026-12-06T08:37:46.860Z",
-  "expires_at": "2026-12-13T08:37:46.860Z",
+  "issued_at": "2026-12-13T14:13:32.720Z",
+  "expires_at": "2026-12-20T14:13:32.720Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1c8c29175bf292ac2c7055e9c42cdf64238ba21808adb587b8fab335670ffcbe",
+  "signature": "f630662f98f4282c0dc31079e8bca02fe284cb81056fe827f010650e356f7b81",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-freshcontextmcp"
 }

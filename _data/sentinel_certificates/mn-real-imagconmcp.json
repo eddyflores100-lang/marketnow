@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6341131",
+  "certificate_id": "MN-SC-2026-1275194",
   "skill_id": "mn-real-imagconmcp",
   "skill_name": "imagcon-mcp",
-  "issued_at": "2026-12-06T08:39:01.131Z",
-  "expires_at": "2026-12-13T08:39:01.131Z",
+  "issued_at": "2026-12-13T14:14:35.195Z",
+  "expires_at": "2026-12-20T14:14:35.195Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "18b73b9a8960f2d519b55c94bc201e7a1ac0ad942ce6e4f193a5cc7d5037f5b7",
+  "signature": "2b91dc853171e92a4be66b7e609c672de816933c884116b5fba8effb453e186d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-imagconmcp"
 }

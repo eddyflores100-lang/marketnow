@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6346828",
+  "certificate_id": "MN-SC-2026-1280578",
   "skill_id": "mn-real-chatpipemcp",
   "skill_name": "chatpipe-mcp",
-  "issued_at": "2026-12-06T08:39:06.828Z",
-  "expires_at": "2026-12-13T08:39:06.828Z",
+  "issued_at": "2026-12-13T14:14:40.578Z",
+  "expires_at": "2026-12-20T14:14:40.578Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6d70b2fecc59a640ac5fb94e2d2de54266c0cb682e4708981e28160b7f8f7343",
+  "signature": "f2500b3db62e60a9f7dc17f07853bbd8e1f8c909ad3382b9c6ee13dd083a8ec2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-chatpipemcp"
 }

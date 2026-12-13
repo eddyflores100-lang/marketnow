@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6369390",
+  "certificate_id": "MN-SC-2026-1300719",
   "skill_id": "mn-real-selvage",
   "skill_name": "selvage",
-  "issued_at": "2026-12-06T08:39:29.390Z",
-  "expires_at": "2026-12-13T08:39:29.390Z",
+  "issued_at": "2026-12-13T14:15:00.719Z",
+  "expires_at": "2026-12-20T14:15:00.719Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e6491c048498000c11505c677b5b52047f4423b0b275c16713932a90c0c93539",
+  "signature": "0226fedffe005769fb63d49389cd53a7baddf205ef0aa928bfd6d413d8f13c8b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-selvage"
 }

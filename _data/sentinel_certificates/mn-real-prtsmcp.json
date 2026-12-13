@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6438973",
+  "certificate_id": "MN-SC-2026-1364796",
   "skill_id": "mn-real-prtsmcp",
   "skill_name": "prts-mcp",
-  "issued_at": "2026-12-06T08:40:38.973Z",
-  "expires_at": "2026-12-13T08:40:38.973Z",
+  "issued_at": "2026-12-13T14:16:04.796Z",
+  "expires_at": "2026-12-20T14:16:04.796Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e545195e0ba79f10c17c6044cf4fdec74272c5c407af9fc87f8b4666e89e3320",
+  "signature": "79353d93c7826d7b5554740c759f339add6025933934701f0a4bb26e596f119b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-prtsmcp"
 }

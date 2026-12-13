@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6143768",
+  "certificate_id": "MN-SC-2026-1103776",
   "skill_id": "mn-net-03965",
   "skill_name": "fetch-mcp",
-  "issued_at": "2026-12-06T08:35:43.768Z",
-  "expires_at": "2026-12-13T08:35:43.768Z",
+  "issued_at": "2026-12-13T14:11:43.776Z",
+  "expires_at": "2026-12-20T14:11:43.776Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "de5f465744b3777735289d8cf6ccda2d2cd5ead06fad2097f207c1f63ca1bb0d",
+  "signature": "ac7a082b708d1f97670147bd2744b819b4ef20818342bc9395fb2a71c02c739e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-net-03965"
 }

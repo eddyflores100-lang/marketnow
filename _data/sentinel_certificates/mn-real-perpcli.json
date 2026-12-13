@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6412856",
+  "certificate_id": "MN-SC-2026-1341465",
   "skill_id": "mn-real-perpcli",
   "skill_name": "perp-cli",
-  "issued_at": "2026-12-06T08:40:12.856Z",
-  "expires_at": "2026-12-13T08:40:12.856Z",
+  "issued_at": "2026-12-13T14:15:41.465Z",
+  "expires_at": "2026-12-20T14:15:41.465Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "eddc6375ea0eebec4f2787a4501e0b9bdb4e6f74c4cccf45a4bd668260a27e38",
+  "signature": "e0d96ba716a0bcf1be7d8e7ec7fed33e91cdc71db8a5b4b75538353a2573bb1c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-perpcli"
 }

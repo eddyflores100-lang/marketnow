@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6126739",
+  "certificate_id": "MN-SC-2026-1088335",
   "skill_id": "mn-gen-01604",
   "skill_name": "bugherd-mcp",
-  "issued_at": "2026-12-06T08:35:26.739Z",
-  "expires_at": "2026-12-13T08:35:26.739Z",
+  "issued_at": "2026-12-13T14:11:28.335Z",
+  "expires_at": "2026-12-20T14:11:28.335Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "91931bb5039d61bfe94315f623ed6b5c44898160986478e2c9515bd1f4c2192e",
+  "signature": "f326cf677871851c11cca854643fa9a39d6cd2c21c3e16cc929b7c7a269c681a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01604"
 }

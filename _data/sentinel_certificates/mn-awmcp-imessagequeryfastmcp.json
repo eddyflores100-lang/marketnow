@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6308404",
+  "certificate_id": "MN-SC-2026-1245777",
   "skill_id": "mn-awmcp-imessagequeryfastmcp",
   "skill_name": "imessage-query-fastmcp-mcp-server",
-  "issued_at": "2026-12-06T08:38:28.404Z",
-  "expires_at": "2026-12-13T08:38:28.404Z",
+  "issued_at": "2026-12-13T14:14:05.777Z",
+  "expires_at": "2026-12-20T14:14:05.777Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b0509c6dab5052d20fe45ba9e8bbce2194baea177050e607e19321856a5f15db",
+  "signature": "78498d1cadfcc0d7c0d86fd62fb9bbbe8dd4cd927b4cc14f29987671c99b0af1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-imessagequeryfastmcp"
 }

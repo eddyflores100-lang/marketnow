@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6303588",
+  "certificate_id": "MN-SC-2026-1241173",
   "skill_id": "mn-awmcp-agenticmail",
   "skill_name": "agenticmail",
-  "issued_at": "2026-12-06T08:38:23.588Z",
-  "expires_at": "2026-12-13T08:38:23.588Z",
+  "issued_at": "2026-12-13T14:14:01.173Z",
+  "expires_at": "2026-12-20T14:14:01.173Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5e96943903032a77271d35f9487b7c95c12a619ccd35a18b3751b1eb2c6fdbd7",
+  "signature": "9cb9dfb953fe1b78ad56eb4a3aa9b05b35c380fd49b696a5e0f220669ba816b5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agenticmail"
 }

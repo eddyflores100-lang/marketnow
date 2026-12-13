@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6132007",
+  "certificate_id": "MN-SC-2026-1093177",
   "skill_id": "mn-sec-00009",
   "skill_name": "MCP-Defender",
-  "issued_at": "2026-12-06T08:35:32.007Z",
-  "expires_at": "2026-12-13T08:35:32.007Z",
+  "issued_at": "2026-12-13T14:11:33.177Z",
+  "expires_at": "2026-12-20T14:11:33.177Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f2f4d898d4c5f5b30658de92553ce18dec85d73f368bdc250835669b01f14dfe",
+  "signature": "20d42cdb4e50cae355090d0eb433158fd4ea0656adc6b4c45a9a32cc41a8c43c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-sec-00009"
 }

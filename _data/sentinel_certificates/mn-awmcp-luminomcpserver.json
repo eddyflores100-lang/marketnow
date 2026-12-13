@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6282329",
+  "certificate_id": "MN-SC-2026-1222390",
   "skill_id": "mn-awmcp-luminomcpserver",
   "skill_name": "lumino-mcp-server",
-  "issued_at": "2026-12-06T08:38:02.329Z",
-  "expires_at": "2026-12-13T08:38:02.329Z",
+  "issued_at": "2026-12-13T14:13:42.390Z",
+  "expires_at": "2026-12-20T14:13:42.390Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "922260883aa706ecdc122bbf775e5e97e0a8c2fc082abcac0d471e8f3d069cb4",
+  "signature": "2bc9ef6c74bc43a1f977a3563a81ada1466421ea1321eac0b973dd92ee997eab",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-luminomcpserver"
 }

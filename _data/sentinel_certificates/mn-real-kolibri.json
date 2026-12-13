@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6366891",
+  "certificate_id": "MN-SC-2026-1298590",
   "skill_id": "mn-real-kolibri",
   "skill_name": "kolibri",
-  "issued_at": "2026-12-06T08:39:26.891Z",
-  "expires_at": "2026-12-13T08:39:26.891Z",
+  "issued_at": "2026-12-13T14:14:58.590Z",
+  "expires_at": "2026-12-20T14:14:58.590Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ee43d65ea37cbd61d13b39165c2b62396f1969b1a10599f344abcbfc9fd9ecb4",
+  "signature": "8de5bed44b3dc4f47cb11b2d17ebcc5b220230e348b663468594785967a657e2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-kolibri"
 }

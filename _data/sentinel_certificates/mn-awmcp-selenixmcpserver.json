@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6260471",
+  "certificate_id": "MN-SC-2026-1206415",
   "skill_id": "mn-awmcp-selenixmcpserver",
   "skill_name": "Selenix-MCP-Server",
-  "issued_at": "2026-12-06T08:37:40.471Z",
-  "expires_at": "2026-12-13T08:37:40.471Z",
+  "issued_at": "2026-12-13T14:13:26.415Z",
+  "expires_at": "2026-12-20T14:13:26.415Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9057d7e8c6e2094096bb1409760e2f167d4c404d4a1c87acc92575ca0b389d85",
+  "signature": "51aadf41809f772c25ad7cddace125d2e05c937f55377917118bacd3ebef1392",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-selenixmcpserver"
 }

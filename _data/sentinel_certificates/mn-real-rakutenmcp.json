@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6392032",
+  "certificate_id": "MN-SC-2026-1322254",
   "skill_id": "mn-real-rakutenmcp",
   "skill_name": "rakuten-mcp",
-  "issued_at": "2026-12-06T08:39:52.032Z",
-  "expires_at": "2026-12-13T08:39:52.032Z",
+  "issued_at": "2026-12-13T14:15:22.254Z",
+  "expires_at": "2026-12-20T14:15:22.254Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ed607b071f49e6e346fa43cb10e2e3a9e1abff0fde616d573e57f39cdc211d56",
+  "signature": "cb43eb7343afa25b47bf950c7099633b4ddc7991e61e72b9f825431ec6e48497",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-rakutenmcp"
 }

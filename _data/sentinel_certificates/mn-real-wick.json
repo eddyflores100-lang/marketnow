@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6439412",
+  "certificate_id": "MN-SC-2026-1365147",
   "skill_id": "mn-real-wick",
   "skill_name": "Wick",
-  "issued_at": "2026-12-06T08:40:39.412Z",
-  "expires_at": "2026-12-13T08:40:39.412Z",
+  "issued_at": "2026-12-13T14:16:05.147Z",
+  "expires_at": "2026-12-20T14:16:05.147Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "132281c03af90d214798f58ade384a2ab7d2722e2c39ff1119ac501d8d803751",
+  "signature": "349370bee27c9ba2dd8132e0e8686b8e7191221ac5a48a2451494d461bcc4c57",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-wick"
 }

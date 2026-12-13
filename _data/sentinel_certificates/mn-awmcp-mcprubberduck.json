@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6296164",
+  "certificate_id": "MN-SC-2026-1234728",
   "skill_id": "mn-awmcp-mcprubberduck",
   "skill_name": "mcp-rubber-duck",
-  "issued_at": "2026-12-06T08:38:16.164Z",
-  "expires_at": "2026-12-13T08:38:16.164Z",
+  "issued_at": "2026-12-13T14:13:54.728Z",
+  "expires_at": "2026-12-20T14:13:54.728Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9817e82697c4d2491e2ae8c0a4dfe2279b7cf69c08114883e9b6300bf93af462",
+  "signature": "ef8d3d5e12444fc8b4eebe2319abf5801f7447e48c6eb6adefb42d63b13137ef",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcprubberduck"
 }

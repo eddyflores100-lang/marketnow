@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6314002",
+  "certificate_id": "MN-SC-2026-1250451",
   "skill_id": "mn-real-k8smcpserver",
   "skill_name": "k8s-mcp-server",
-  "issued_at": "2026-12-06T08:38:34.002Z",
-  "expires_at": "2026-12-13T08:38:34.002Z",
+  "issued_at": "2026-12-13T14:14:10.451Z",
+  "expires_at": "2026-12-20T14:14:10.451Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a8fb4acf790b483af58582a196b83dbff698ede45a4bdfa19b8a6b64c05dd97a",
+  "signature": "fd6fa57e7c3b7aca2d9abdf9d180cdcb9f8b95918ed12d3e2a01f834706d58c7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-k8smcpserver"
 }

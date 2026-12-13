@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6403517",
+  "certificate_id": "MN-SC-2026-1332961",
   "skill_id": "mn-real-blocksizeagenticpaym",
   "skill_name": "blocksize-agentic-payments-mcp",
-  "issued_at": "2026-12-06T08:40:03.517Z",
-  "expires_at": "2026-12-13T08:40:03.517Z",
+  "issued_at": "2026-12-13T14:15:32.961Z",
+  "expires_at": "2026-12-20T14:15:32.961Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "389c707e96aed418efee699537edb8aa8c6f52f0a5221d5dae44da7f830c8c23",
+  "signature": "57cea379ea62702ffcc52b5da1c280e3ee29e782f990665025f59946da6ee289",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-blocksizeagenticpaym"
 }

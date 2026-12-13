@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6381274",
+  "certificate_id": "MN-SC-2026-1308203",
   "skill_id": "mn-real-mcpzenml",
   "skill_name": "mcp-zenml",
-  "issued_at": "2026-12-06T08:39:41.274Z",
-  "expires_at": "2026-12-13T08:39:41.274Z",
+  "issued_at": "2026-12-13T14:15:08.203Z",
+  "expires_at": "2026-12-20T14:15:08.203Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5a985f11f28aea9157ce64957071ca3f8d8910fbccefac2acc68c898076c2678",
+  "signature": "a54eab284cd2361ce3d39bc945d4e623d53f5a128cd7721bc1cae67ea3d2e6eb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpzenml"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6262394",
+  "certificate_id": "MN-SC-2026-1208270",
   "skill_id": "mn-awmcp-agenticcrawler",
   "skill_name": "AgenticCrawler",
-  "issued_at": "2026-12-06T08:37:42.394Z",
-  "expires_at": "2026-12-13T08:37:42.394Z",
+  "issued_at": "2026-12-13T14:13:28.270Z",
+  "expires_at": "2026-12-20T14:13:28.270Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a2e6cbae0fc258fd0cb9acd97629170d924cae92fd1ca8a7f5f213a624975286",
+  "signature": "302fbe06c855d93afde6fb7b6516cf65089318c4f2f75fca82edb87e268897c2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agenticcrawler"
 }

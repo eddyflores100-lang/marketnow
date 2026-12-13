@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6239770",
+  "certificate_id": "MN-SC-2026-1187395",
   "skill_id": "mn-awmcp-fluxmcp",
   "skill_name": "FluxMCP",
-  "issued_at": "2026-12-06T08:37:19.770Z",
-  "expires_at": "2026-12-13T08:37:19.770Z",
+  "issued_at": "2026-12-13T14:13:07.395Z",
+  "expires_at": "2026-12-20T14:13:07.395Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 2,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8dd4386a971d790d4084cbb46f865412cd0dda50400232f5a2573a40ee5f906d",
+  "signature": "f7edb2e14e6aeb91660ec202003dc4c7ec211c63e7e77e3ef8ce58f40be0aa23",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-fluxmcp"
 }

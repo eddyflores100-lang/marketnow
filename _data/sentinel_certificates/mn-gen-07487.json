@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6176083",
+  "certificate_id": "MN-SC-2026-1129547",
   "skill_id": "mn-gen-07487",
   "skill_name": "mcp-screenshot-website-fast",
-  "issued_at": "2026-12-06T08:36:16.083Z",
-  "expires_at": "2026-12-13T08:36:16.083Z",
+  "issued_at": "2026-12-13T14:12:09.547Z",
+  "expires_at": "2026-12-20T14:12:09.547Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6dd8f60fe8ef5ddd8389b9d737a59ddd8b1dbfae112d92854c69c682cf7c67f6",
+  "signature": "21424ff0d3f1e59ab4fd74ea40167e9c32f94ff2c82bd85c25d1480fe217292c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07487"
 }

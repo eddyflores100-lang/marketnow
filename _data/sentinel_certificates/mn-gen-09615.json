@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6190235",
+  "certificate_id": "MN-SC-2026-1142636",
   "skill_id": "mn-gen-09615",
   "skill_name": "notebooklm-mcp",
-  "issued_at": "2026-12-06T08:36:30.235Z",
-  "expires_at": "2026-12-13T08:36:30.235Z",
+  "issued_at": "2026-12-13T14:12:22.636Z",
+  "expires_at": "2026-12-20T14:12:22.636Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5d07b8ed0764832d73e054fb0285b741c9bf2ea07e63316fb8055ed06ef8ed64",
+  "signature": "13f6e733488f9e14a2919016e57f92a50eeed4586e3d8d958ca849c3c5bf82cb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09615"
 }

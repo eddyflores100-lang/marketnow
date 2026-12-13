@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6225517",
+  "certificate_id": "MN-SC-2026-1175202",
   "skill_id": "mn-awmcp-agenium",
   "skill_name": "agenium",
-  "issued_at": "2026-12-06T08:37:05.517Z",
-  "expires_at": "2026-12-13T08:37:05.517Z",
+  "issued_at": "2026-12-13T14:12:55.202Z",
+  "expires_at": "2026-12-20T14:12:55.202Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "177867a4eca7961b4c746fde9290715f47af631622c5ca334cd9e27c1a036dab",
+  "signature": "0d64788d544cad4b68664e57b740da1a34135ee34f313b642a908433160bc99d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agenium"
 }

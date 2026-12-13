@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6124205",
+  "certificate_id": "MN-SC-2026-1085799",
   "skill_id": "mn-gen-01306",
   "skill_name": "bb-browser",
-  "issued_at": "2026-12-06T08:35:24.205Z",
-  "expires_at": "2026-12-13T08:35:24.205Z",
+  "issued_at": "2026-12-13T14:11:25.799Z",
+  "expires_at": "2026-12-20T14:11:25.799Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4a449e32e3544fca06fa8456ee23fce69cf992f9e8436e0c69d99cc16d307558",
+  "signature": "d0f640a51daf24e07e29116d94a3973e31e981772438fb2dc3fc36d680cf6870",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01306"
 }

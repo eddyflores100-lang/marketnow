@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6420194",
+  "certificate_id": "MN-SC-2026-1348810",
   "skill_id": "mn-real-mcpeastmoney",
   "skill_name": "mcp-eastmoney",
-  "issued_at": "2026-12-06T08:40:20.194Z",
-  "expires_at": "2026-12-13T08:40:20.194Z",
+  "issued_at": "2026-12-13T14:15:48.810Z",
+  "expires_at": "2026-12-20T14:15:48.810Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1c11b832370d7e02f510af9a7d4481013953bd51927e934f22df450d2177ae79",
+  "signature": "7660ab1cbb0ecf12fb32fab4ab9a99f3262cbd6a016f34c936c9df34275839b5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpeastmoney"
 }

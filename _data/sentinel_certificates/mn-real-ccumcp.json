@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6445850",
+  "certificate_id": "MN-SC-2026-1371573",
   "skill_id": "mn-real-ccumcp",
   "skill_name": "ccu-mcp",
-  "issued_at": "2026-12-06T08:40:45.850Z",
-  "expires_at": "2026-12-13T08:40:45.850Z",
+  "issued_at": "2026-12-13T14:16:11.573Z",
+  "expires_at": "2026-12-20T14:16:11.573Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8778039cb12bbcf76f472c62d4e4dadb9b366936dffc2c2dd5f96e4a0945000e",
+  "signature": "8f27abdf5e13aee661d7b267361f851d905e8a6527a04ddb18fe47df3269ebd9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-ccumcp"
 }

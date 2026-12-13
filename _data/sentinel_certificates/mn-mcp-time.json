@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6221709",
+  "certificate_id": "MN-SC-2026-1171128",
   "skill_id": "mn-mcp-time",
   "skill_name": "MCP Time Server (Official)",
-  "issued_at": "2026-12-06T08:37:01.709Z",
-  "expires_at": "2026-12-13T08:37:01.709Z",
+  "issued_at": "2026-12-13T14:12:51.128Z",
+  "expires_at": "2026-12-20T14:12:51.128Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "31b226654d0d8093ab1a696f961a3d88bc98d80aae3a5c87d33a15e8b2e9bf0a",
+  "signature": "65b5721a815e9bde8be82b58d1ef99d3698a05feb7bc397b8a01a0f632786822",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-mcp-time"
 }

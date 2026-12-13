@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6186658",
+  "certificate_id": "MN-SC-2026-1139095",
   "skill_id": "mn-gen-09088",
   "skill_name": "mcp-miro",
-  "issued_at": "2026-12-06T08:36:26.658Z",
-  "expires_at": "2026-12-13T08:36:26.658Z",
+  "issued_at": "2026-12-13T14:12:19.095Z",
+  "expires_at": "2026-12-20T14:12:19.095Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "61d03a1fe3a42445a25f10a23669da4ba81e12b5dab523bb1fe069885c881931",
+  "signature": "f0b76ca3ea457762f7b263bd5680c871f89f9be2e03e8f4d16880e79996723b5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09088"
 }

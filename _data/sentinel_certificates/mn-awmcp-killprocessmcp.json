@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6295782",
+  "certificate_id": "MN-SC-2026-1234400",
   "skill_id": "mn-awmcp-killprocessmcp",
   "skill_name": "kill-process-mcp",
-  "issued_at": "2026-12-06T08:38:15.782Z",
-  "expires_at": "2026-12-13T08:38:15.782Z",
+  "issued_at": "2026-12-13T14:13:54.400Z",
+  "expires_at": "2026-12-20T14:13:54.400Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "de953ccdefe94a6a5fc47b53087c7c12f7f5f19a3aa9218457a7cb488a7a179a",
+  "signature": "b4d80fef8360c746e9fd8bf70563b9b0a7345049a5f8494d349c2eda9083f9aa",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-killprocessmcp"
 }

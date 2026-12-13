@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6263162",
+  "certificate_id": "MN-SC-2026-1208928",
   "skill_id": "mn-awmcp-olostepmcpserver",
   "skill_name": "olostep-mcp-server",
-  "issued_at": "2026-12-06T08:37:43.162Z",
-  "expires_at": "2026-12-13T08:37:43.162Z",
+  "issued_at": "2026-12-13T14:13:28.928Z",
+  "expires_at": "2026-12-20T14:13:28.928Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9d15969fc2de53c1b8e9de11270c3c2c7c688788883379f99a7636a0ab8eab38",
+  "signature": "52282cae70a8f0954cf8d690e4179292c91e2d7d14c0c78e17040241bfcbe5dc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-olostepmcpserver"
 }

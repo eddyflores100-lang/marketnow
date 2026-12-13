@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6155611",
+  "certificate_id": "MN-SC-2026-1114566",
   "skill_id": "mn-gen-05317",
   "skill_name": "jmeter-mcp-server",
-  "issued_at": "2026-12-06T08:35:55.611Z",
-  "expires_at": "2026-12-13T08:35:55.611Z",
+  "issued_at": "2026-12-13T14:11:54.566Z",
+  "expires_at": "2026-12-20T14:11:54.566Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c5ea28f1841064ff96e116fa790f7464f1744305b3e94ed48e3ccfc29ae0dc6e",
+  "signature": "095d6860cbe394b879e7ab0e83d6d605b163b79230bbf199827cf28401ebea10",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05317"
 }

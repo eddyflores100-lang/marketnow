@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6122310",
+  "certificate_id": "MN-SC-2026-1083979",
   "skill_id": "mn-gen-01055",
   "skill_name": "atlas-mcp-server",
-  "issued_at": "2026-12-06T08:35:22.310Z",
-  "expires_at": "2026-12-13T08:35:22.310Z",
+  "issued_at": "2026-12-13T14:11:23.979Z",
+  "expires_at": "2026-12-20T14:11:23.979Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cce85eed8b82c3e804b64d370ffc3c63179316f16fe42e22b8b78906c2ec1dda",
+  "signature": "aff02332180bbd87772f2d4f0e4d049af3d94acdfbab4fa5810a834ce43d077d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01055"
 }

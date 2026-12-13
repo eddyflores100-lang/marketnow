@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6181385",
+  "certificate_id": "MN-SC-2026-1134000",
   "skill_id": "mn-gen-07883",
   "skill_name": "kagimcp",
-  "issued_at": "2026-12-06T08:36:21.385Z",
-  "expires_at": "2026-12-13T08:36:21.385Z",
+  "issued_at": "2026-12-13T14:12:14.000Z",
+  "expires_at": "2026-12-20T14:12:14.000Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6e95c06a377e3f79b2ae7c7a9dba74b86d5b4c4d47ce6cb1d50ad41f34b75485",
+  "signature": "a2b148accc10d322d85bcb07305d63a7525b858ab19976ee53c08e6391d9b94c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07883"
 }

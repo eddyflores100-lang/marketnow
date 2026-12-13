@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6203735",
+  "certificate_id": "MN-SC-2026-1154736",
   "skill_id": "mn-gen-11621",
   "skill_name": "DocSentinel",
-  "issued_at": "2026-12-06T08:36:43.735Z",
-  "expires_at": "2026-12-13T08:36:43.735Z",
+  "issued_at": "2026-12-13T14:12:34.736Z",
+  "expires_at": "2026-12-20T14:12:34.736Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8a4541e1a4fd807c395ab444051b68a9c2a410b91c7b471315b4af7703901994",
+  "signature": "f9134126cd6d952ef3796aa5fb2690bbd1f8a8e223faeab5ce833ee8eecc4d4f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11621"
 }

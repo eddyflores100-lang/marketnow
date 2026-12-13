@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6262715",
+  "certificate_id": "MN-SC-2026-1208593",
   "skill_id": "mn-awmcp-iwdpmcp",
   "skill_name": "iwdp-mcp",
-  "issued_at": "2026-12-06T08:37:42.715Z",
-  "expires_at": "2026-12-13T08:37:42.715Z",
+  "issued_at": "2026-12-13T14:13:28.593Z",
+  "expires_at": "2026-12-20T14:13:28.593Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4c7cb2cb039ffad150c5611af20e70d56102d2041d669bf59a0bfc1330c1fd6f",
+  "signature": "5320e63c39c66bd2abcaed83c0ca6ea36e3b74878cfa5aed5559a174f481c372",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-iwdpmcp"
 }

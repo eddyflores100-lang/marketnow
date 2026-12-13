@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6336071",
+  "certificate_id": "MN-SC-2026-1270522",
   "skill_id": "mn-real-nowsecuremcpserver",
   "skill_name": "nowsecure-mcp-server",
-  "issued_at": "2026-12-06T08:38:56.071Z",
-  "expires_at": "2026-12-13T08:38:56.071Z",
+  "issued_at": "2026-12-13T14:14:30.522Z",
+  "expires_at": "2026-12-20T14:14:30.522Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ceff407cb6754797f1528a6bb4838bdd93d7f917eae4e5dba6e92b59bf60db71",
+  "signature": "19f2dcb81eb8d7d7a5bcfcda159f9a4ff0db02a096b0a604369afa10b247ae35",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-nowsecuremcpserver"
 }

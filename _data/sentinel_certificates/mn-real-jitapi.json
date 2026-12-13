@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6359831",
+  "certificate_id": "MN-SC-2026-1291954",
   "skill_id": "mn-real-jitapi",
   "skill_name": "jitapi",
-  "issued_at": "2026-12-06T08:39:19.831Z",
-  "expires_at": "2026-12-13T08:39:19.831Z",
+  "issued_at": "2026-12-13T14:14:51.954Z",
+  "expires_at": "2026-12-20T14:14:51.954Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7e99292521f94e774ce1e165f5c00a0b7462dcc4b4e4b8b7417d69207a6cd1f4",
+  "signature": "cfe68244e247c48dcb279dc25feb2a46852bbbc1cabf6ef7c787eaec891a3b24",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-jitapi"
 }

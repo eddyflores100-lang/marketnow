@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6142434",
+  "certificate_id": "MN-SC-2026-1102579",
   "skill_id": "mn-gen-03777",
   "skill_name": "evmscope",
-  "issued_at": "2026-12-06T08:35:42.434Z",
-  "expires_at": "2026-12-13T08:35:42.434Z",
+  "issued_at": "2026-12-13T14:11:42.579Z",
+  "expires_at": "2026-12-20T14:11:42.579Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c2e67fec13a9025358658b1a01cbd4ac53db1da2e0d4cccd6b937c983ee7e05f",
+  "signature": "b35f486f8d5de8c4d8db63d502e16cb3f824ea77623bf39042ae576a7c704bd6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03777"
 }

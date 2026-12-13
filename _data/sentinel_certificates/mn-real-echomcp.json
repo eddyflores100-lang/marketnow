@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6344077",
+  "certificate_id": "MN-SC-2026-1278005",
   "skill_id": "mn-real-echomcp",
   "skill_name": "echo-mcp",
-  "issued_at": "2026-12-06T08:39:04.077Z",
-  "expires_at": "2026-12-13T08:39:04.077Z",
+  "issued_at": "2026-12-13T14:14:38.005Z",
+  "expires_at": "2026-12-20T14:14:38.005Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "16aba840ff2e994e2013415faff7db4c57de4e8a1893d92960d5d20dd4e87ade",
+  "signature": "58cccc0d0fd430583afc16093790015cd1b44907fb8ad17e384716b3a356bfe8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-echomcp"
 }

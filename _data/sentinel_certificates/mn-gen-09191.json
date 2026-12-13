@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6187544",
+  "certificate_id": "MN-SC-2026-1139939",
   "skill_id": "mn-gen-09191",
   "skill_name": "lemonade",
-  "issued_at": "2026-12-06T08:36:27.544Z",
-  "expires_at": "2026-12-13T08:36:27.544Z",
+  "issued_at": "2026-12-13T14:12:19.939Z",
+  "expires_at": "2026-12-20T14:12:19.939Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fb6bdde84c0f0cb455fc9d05ac21809146d1dfa6663004b884bdc2d23c748e4d",
+  "signature": "44e412cb85b73f9600494b572ef3df40acc4730c93b8268e11c0fea5655f9540",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09191"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6157158",
+  "certificate_id": "MN-SC-2026-1116130",
   "skill_id": "mn-gen-05436",
   "skill_name": "keep-mcp",
-  "issued_at": "2026-12-06T08:35:57.158Z",
-  "expires_at": "2026-12-13T08:35:57.158Z",
+  "issued_at": "2026-12-13T14:11:56.130Z",
+  "expires_at": "2026-12-20T14:11:56.130Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7c9baf0a80de0eb98143b61442c733fef904c87960ba04e93a5bfcab197336dc",
+  "signature": "f8f314d81e02de1b1dc5643fb7ad7087efd9282c7be8359b08239ae47ca8ca86",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05436"
 }

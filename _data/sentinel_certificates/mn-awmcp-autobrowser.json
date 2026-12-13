@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6261659",
+  "certificate_id": "MN-SC-2026-1207566",
   "skill_id": "mn-awmcp-autobrowser",
   "skill_name": "auto-browser",
-  "issued_at": "2026-12-06T08:37:41.659Z",
-  "expires_at": "2026-12-13T08:37:41.659Z",
+  "issued_at": "2026-12-13T14:13:27.566Z",
+  "expires_at": "2026-12-20T14:13:27.566Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9542c9d610e107c1e450ddb559905617a6cde2ca0f0958002104201279363f23",
+  "signature": "970c1369ac40e8fb4f8940a8c599b7344ac8fedfeb899c8ebaa39c21842f2bdd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-autobrowser"
 }

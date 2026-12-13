@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6452724",
+  "certificate_id": "MN-SC-2026-1377533",
   "skill_id": "mn-real-giskardoasis",
   "skill_name": "giskard-oasis",
-  "issued_at": "2026-12-06T08:40:52.724Z",
-  "expires_at": "2026-12-13T08:40:52.724Z",
+  "issued_at": "2026-12-13T14:16:17.533Z",
+  "expires_at": "2026-12-20T14:16:17.533Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ab8c8edcb51ac1b2670e6489a7e99d44cec758f08b366c2d529663cf870b0633",
+  "signature": "ecc2fb045bb4c68117ab1be4ba7abd8eb9c44f42515e0cdf33e17b92977f90f4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-giskardoasis"
 }

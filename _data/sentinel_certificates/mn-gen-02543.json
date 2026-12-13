@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6132515",
+  "certificate_id": "MN-SC-2026-1093677",
   "skill_id": "mn-gen-02543",
   "skill_name": "debridge-mcp",
-  "issued_at": "2026-12-06T08:35:32.515Z",
-  "expires_at": "2026-12-13T08:35:32.515Z",
+  "issued_at": "2026-12-13T14:11:33.677Z",
+  "expires_at": "2026-12-20T14:11:33.677Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "81b6ef2ca97345c2bdfebc64b7763cf2a746e3af2c363276d611fae80f7e2bf2",
+  "signature": "3a95d037c4f1be6129329de8319b82230e6836ff70fe58be62ba06e6918f154b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02543"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6244359",
+  "certificate_id": "MN-SC-2026-1191367",
   "skill_id": "mn-awmcp-spotifymcp",
   "skill_name": "spotify-mcp",
-  "issued_at": "2026-12-06T08:37:24.359Z",
-  "expires_at": "2026-12-13T08:37:24.359Z",
+  "issued_at": "2026-12-13T14:13:11.367Z",
+  "expires_at": "2026-12-20T14:13:11.367Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "82c422f762103b6e1aabff131bb8ccec9812abfdf23677d99cca878a02f5e960",
+  "signature": "a04f18da3e75561361ac62041cc120d8c566e0aa1219a79ad1146f2790252ff2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-spotifymcp"
 }

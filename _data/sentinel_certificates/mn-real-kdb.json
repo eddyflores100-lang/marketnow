@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6354022",
+  "certificate_id": "MN-SC-2026-1287149",
   "skill_id": "mn-real-kdb",
   "skill_name": "kdb",
-  "issued_at": "2026-12-06T08:39:14.022Z",
-  "expires_at": "2026-12-13T08:39:14.022Z",
+  "issued_at": "2026-12-13T14:14:47.149Z",
+  "expires_at": "2026-12-20T14:14:47.149Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d83afd841fd6b535f92a984a4f8739955c09839960818925d5766b438694f069",
+  "signature": "e5d16b4364a9e80820dbc7450c5c2ba607837aea3ef5e003eb4957effca9497c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-kdb"
 }

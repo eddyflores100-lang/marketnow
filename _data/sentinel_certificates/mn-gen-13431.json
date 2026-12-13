@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6216594",
+  "certificate_id": "MN-SC-2026-1166188",
   "skill_id": "mn-gen-13431",
   "skill_name": "whoop-mcp-server",
-  "issued_at": "2026-12-06T08:36:56.594Z",
-  "expires_at": "2026-12-13T08:36:56.594Z",
+  "issued_at": "2026-12-13T14:12:46.188Z",
+  "expires_at": "2026-12-20T14:12:46.188Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a54fafceac05b556b8f0efd451b6cf234dfb23b9e7d999ce786546fa56865664",
+  "signature": "989f7bf89d9688f4d6d787a27888b21574d1b34db557070f0e76c0d678a03732",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13431"
 }

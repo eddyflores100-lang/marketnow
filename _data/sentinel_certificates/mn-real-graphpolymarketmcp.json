@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6429032",
+  "certificate_id": "MN-SC-2026-1356543",
   "skill_id": "mn-real-graphpolymarketmcp",
   "skill_name": "graph-polymarket-mcp",
-  "issued_at": "2026-12-06T08:40:29.032Z",
-  "expires_at": "2026-12-13T08:40:29.032Z",
+  "issued_at": "2026-12-13T14:15:56.543Z",
+  "expires_at": "2026-12-20T14:15:56.543Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b7f6832bac433bdbcad19c1ca4fe3971fb1a0b22f600b42e8aeb7d761721bd6e",
+  "signature": "b058f9f8ea7309d68e14cdd484c11fb3c81008edcd5f81c359ed2111489aa442",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-graphpolymarketmcp"
 }

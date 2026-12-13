@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6388953",
+  "certificate_id": "MN-SC-2026-1319607",
   "skill_id": "mn-real-bundlermcp",
   "skill_name": "bundler_mcp",
-  "issued_at": "2026-12-06T08:39:48.953Z",
-  "expires_at": "2026-12-13T08:39:48.953Z",
+  "issued_at": "2026-12-13T14:15:19.607Z",
+  "expires_at": "2026-12-20T14:15:19.607Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9ee2915a64bc6664ae91bfb98be24d5219860f27c20dc1c2b699d8c5eada65ba",
+  "signature": "dfcb2c5d543a3b668549639cf3c79de183a42a8f23f0d66ee170594d30b2a91f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-bundlermcp"
 }

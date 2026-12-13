@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6230663",
+  "certificate_id": "MN-SC-2026-1179858",
   "skill_id": "mn-awmcp-anyquery",
   "skill_name": "anyquery",
-  "issued_at": "2026-12-06T08:37:10.663Z",
-  "expires_at": "2026-12-13T08:37:10.663Z",
+  "issued_at": "2026-12-13T14:12:59.858Z",
+  "expires_at": "2026-12-20T14:12:59.858Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fcd111264d0848e4d40c74d2ddb9023228b3cf77450fd8f34fd5b7c706b85544",
+  "signature": "3a4c9fc0f0e05d6bcfc880b4be1eb7b7e41e64d984873e592a58dfd634edfc56",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-anyquery"
 }

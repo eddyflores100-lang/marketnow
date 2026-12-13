@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6113712",
+  "certificate_id": "MN-SC-2026-1079494",
   "skill_id": "mn-gen-00324",
   "skill_name": "AgentChat",
-  "issued_at": "2026-12-06T08:35:13.712Z",
-  "expires_at": "2026-12-13T08:35:13.712Z",
+  "issued_at": "2026-12-13T14:11:19.494Z",
+  "expires_at": "2026-12-20T14:11:19.494Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3b8db78791494bae9079d94850af58685652c9bdc3ba9f42eb6763f33f6fa91f",
+  "signature": "901b89dd14d75422a9ce807e01a3077f1410c2c692553927d54ebc3f53e27dc8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00324"
 }

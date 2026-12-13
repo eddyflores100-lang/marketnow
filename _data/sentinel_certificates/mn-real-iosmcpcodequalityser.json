@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6338580",
+  "certificate_id": "MN-SC-2026-1272871",
   "skill_id": "mn-real-iosmcpcodequalityser",
   "skill_name": "ios-mcp-code-quality-server",
-  "issued_at": "2026-12-06T08:38:58.580Z",
-  "expires_at": "2026-12-13T08:38:58.580Z",
+  "issued_at": "2026-12-13T14:14:32.871Z",
+  "expires_at": "2026-12-20T14:14:32.871Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f0aa4660e60f1126ff8bc48412273354689dd765f3e1c2a25c7ba0330ef01fb6",
+  "signature": "726915cd03b812d73433733b1fcb6c8a85ed4f6d2ef23cc45221307292b5faca",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-iosmcpcodequalityser"
 }

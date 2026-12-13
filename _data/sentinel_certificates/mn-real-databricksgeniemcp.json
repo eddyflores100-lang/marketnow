@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6334797",
+  "certificate_id": "MN-SC-2026-1269211",
   "skill_id": "mn-real-databricksgeniemcp",
   "skill_name": "databricks-genie-MCP",
-  "issued_at": "2026-12-06T08:38:54.797Z",
-  "expires_at": "2026-12-13T08:38:54.797Z",
+  "issued_at": "2026-12-13T14:14:29.211Z",
+  "expires_at": "2026-12-20T14:14:29.211Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "25be9f6600755e748fe29916efb0eb9df6c28e7c3e6c3e22047b3a3b26989a64",
+  "signature": "eec03308340b1e1d376d8cee25912fafb6de60bc649b34592bfacbd5c9ea8917",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-databricksgeniemcp"
 }

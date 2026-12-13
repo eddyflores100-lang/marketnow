@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6392945",
+  "certificate_id": "MN-SC-2026-1323245",
   "skill_id": "mn-real-intelligenceapi",
   "skill_name": "intelligence-api",
-  "issued_at": "2026-12-06T08:39:52.945Z",
-  "expires_at": "2026-12-13T08:39:52.945Z",
+  "issued_at": "2026-12-13T14:15:23.245Z",
+  "expires_at": "2026-12-20T14:15:23.245Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "92361af1bea578a2f320ba2be190bad70a0c6ac2f92743dbbea95e3cc0c4125c",
+  "signature": "68409112706126a3c86d48d58856531508a8cf23bd8161c471068bd936271a04",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-intelligenceapi"
 }

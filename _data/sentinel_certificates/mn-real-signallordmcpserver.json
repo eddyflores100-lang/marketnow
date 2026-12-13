@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6399967",
+  "certificate_id": "MN-SC-2026-1329730",
   "skill_id": "mn-real-signallordmcpserver",
   "skill_name": "signallord-mcp-server",
-  "issued_at": "2026-12-06T08:39:59.967Z",
-  "expires_at": "2026-12-13T08:39:59.967Z",
+  "issued_at": "2026-12-13T14:15:29.730Z",
+  "expires_at": "2026-12-20T14:15:29.730Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cb4f205d1ea63297f64eeaa8b10710ba731083e0e4e33a3654c421e1cf0da5d5",
+  "signature": "61c9e3e1df5c579e7b928376cbd3ba11e48cd9b7d106829bfd5a60aa47df01f3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-signallordmcpserver"
 }

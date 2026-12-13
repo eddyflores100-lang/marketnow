@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6449212",
+  "certificate_id": "MN-SC-2026-1374564",
   "skill_id": "mn-real-openzimmcp",
   "skill_name": "openzim-mcp",
-  "issued_at": "2026-12-06T08:40:49.212Z",
-  "expires_at": "2026-12-13T08:40:49.212Z",
+  "issued_at": "2026-12-13T14:16:14.564Z",
+  "expires_at": "2026-12-20T14:16:14.564Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c67c493586b7cb0768507df966dcc779bdddabe600ab14f7946a37d3d5b83f14",
+  "signature": "53383bf6c32c23e53715aaefc1857af55b9ddec65ee209e3cb47f0929dd6bed4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-openzimmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6390084",
+  "certificate_id": "MN-SC-2026-1320546",
   "skill_id": "mn-real-mattercontrollermcp",
   "skill_name": "matter-controller-mcp",
-  "issued_at": "2026-12-06T08:39:50.084Z",
-  "expires_at": "2026-12-13T08:39:50.084Z",
+  "issued_at": "2026-12-13T14:15:20.546Z",
+  "expires_at": "2026-12-20T14:15:20.546Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "688d5c4e1f003bd0cbd1a5193f51c12cd040b2ad9b07aa3b4f96aea29d52e21d",
+  "signature": "ac1e2506049f3e0de21ddf4389eb225414566b67aac3f111d16ef9e6977ccbc2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mattercontrollermcp"
 }

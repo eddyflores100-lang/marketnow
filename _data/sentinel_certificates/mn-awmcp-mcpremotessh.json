@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6301095",
+  "certificate_id": "MN-SC-2026-1239025",
   "skill_id": "mn-awmcp-mcpremotessh",
   "skill_name": "mcp-remote-ssh",
-  "issued_at": "2026-12-06T08:38:21.095Z",
-  "expires_at": "2026-12-13T08:38:21.095Z",
+  "issued_at": "2026-12-13T14:13:59.025Z",
+  "expires_at": "2026-12-20T14:13:59.025Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a79dd765bc873074e1ded0f6c77aed3c3d7a3b667660360bbe95e3749d105b56",
+  "signature": "7589f2d6194132a5e25d846a59a4d8e692f856a7c5f45c9fd13ec551dd0519b9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpremotessh"
 }

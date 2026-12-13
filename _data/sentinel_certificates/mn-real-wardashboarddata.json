@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6405069",
+  "certificate_id": "MN-SC-2026-1334230",
   "skill_id": "mn-real-wardashboarddata",
   "skill_name": "war-dashboard-data",
-  "issued_at": "2026-12-06T08:40:05.069Z",
-  "expires_at": "2026-12-13T08:40:05.069Z",
+  "issued_at": "2026-12-13T14:15:34.230Z",
+  "expires_at": "2026-12-20T14:15:34.230Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fbd2577c444770e93614e1839c3dd869d85ed9006c84f08565a5d660c9563633",
+  "signature": "8ea2578f9dafd59f7442dd2fa856ad4d3ec0d759208b1a60a62812302e988d24",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-wardashboarddata"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6297040",
+  "certificate_id": "MN-SC-2026-1235493",
   "skill_id": "mn-awmcp-preflight",
   "skill_name": "preflight",
-  "issued_at": "2026-12-06T08:38:17.040Z",
-  "expires_at": "2026-12-13T08:38:17.040Z",
+  "issued_at": "2026-12-13T14:13:55.493Z",
+  "expires_at": "2026-12-20T14:13:55.493Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b4ab3baac6ad033e1c6624f79711a3717c7ec46c10e693f09a9b45c3fae629a5",
+  "signature": "e87ca43b4e2a5d508e65fdcddcf8f009e106426f0b2c03798fd100a2dab3a032",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-preflight"
 }

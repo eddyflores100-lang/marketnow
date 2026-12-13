@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6461170",
+  "certificate_id": "MN-SC-2026-1385642",
   "skill_id": "mn-real-inmemoria",
   "skill_name": "In-Memoria",
-  "issued_at": "2026-12-06T08:41:01.170Z",
-  "expires_at": "2026-12-13T08:41:01.170Z",
+  "issued_at": "2026-12-13T14:16:25.642Z",
+  "expires_at": "2026-12-20T14:16:25.642Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cef1ef13b86a6e928817d55d685fbcbcf01ccdfeaf757bd0948911b6f0c45dd4",
+  "signature": "8d5d56755b5a9fe5fae578cac59816ee234d8ed78737c8e81af6f8376e987cf3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-inmemoria"
 }

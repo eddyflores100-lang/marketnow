@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6309714",
+  "certificate_id": "MN-SC-2026-1246990",
   "skill_id": "mn-awmcp-shipmailmcp",
   "skill_name": "shipmail-mcp",
-  "issued_at": "2026-12-06T08:38:29.714Z",
-  "expires_at": "2026-12-13T08:38:29.714Z",
+  "issued_at": "2026-12-13T14:14:06.990Z",
+  "expires_at": "2026-12-20T14:14:06.990Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2ef0f97298afb93245afe40123d5b5d3928097821ee5d016879f359418f1bfea",
+  "signature": "7aa0ff44a06b8d8fd773e54b1c627919c37330698ce70b17ebb1f8683e4b4d36",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-shipmailmcp"
 }

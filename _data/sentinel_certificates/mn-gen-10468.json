@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6195867",
+  "certificate_id": "MN-SC-2026-1147794",
   "skill_id": "mn-gen-10468",
   "skill_name": "mcp_plantuml",
-  "issued_at": "2026-12-06T08:36:35.867Z",
-  "expires_at": "2026-12-13T08:36:35.867Z",
+  "issued_at": "2026-12-13T14:12:27.794Z",
+  "expires_at": "2026-12-20T14:12:27.794Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "27f675b77d4bef6a0f38035cd96c9da62d8f9d8fcf9b56199a0b6f35e48f4efb",
+  "signature": "b64b5750ae29491eb8281a2975a3b8ea5695d0c17bf074b700302ee02ca422d9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-10468"
 }

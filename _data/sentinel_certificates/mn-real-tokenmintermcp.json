@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6422812",
+  "certificate_id": "MN-SC-2026-1351144",
   "skill_id": "mn-real-tokenmintermcp",
   "skill_name": "token-minter-mcp",
-  "issued_at": "2026-12-06T08:40:22.812Z",
-  "expires_at": "2026-12-13T08:40:22.812Z",
+  "issued_at": "2026-12-13T14:15:51.144Z",
+  "expires_at": "2026-12-20T14:15:51.144Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a9f39fe0ce23eb6ed371f84fed76712365fa00c8d8d950732753f1c5376e7df9",
+  "signature": "ab9441aca8298310d0f4f05e424a293a38f923e801f0eb8cf5a50469e79f1b7f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-tokenmintermcp"
 }

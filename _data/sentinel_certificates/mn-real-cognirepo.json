@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6446689",
+  "certificate_id": "MN-SC-2026-1372390",
   "skill_id": "mn-real-cognirepo",
   "skill_name": "cognirepo",
-  "issued_at": "2026-12-06T08:40:46.689Z",
-  "expires_at": "2026-12-13T08:40:46.689Z",
+  "issued_at": "2026-12-13T14:16:12.390Z",
+  "expires_at": "2026-12-20T14:16:12.390Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "db77658d3a97ad7c0a39a0cd9498124b5e670d2a16dd169cd169971221341b60",
+  "signature": "37c641bfccc1f9a38e396e082fbc277da28ed1bb78a77d4965348abcd1a1500d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cognirepo"
 }

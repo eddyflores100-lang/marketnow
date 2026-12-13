@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6229058",
+  "certificate_id": "MN-SC-2026-1178459",
   "skill_id": "mn-awmcp-govridermcpserver",
   "skill_name": "govrider-mcp-server",
-  "issued_at": "2026-12-06T08:37:09.058Z",
-  "expires_at": "2026-12-13T08:37:09.058Z",
+  "issued_at": "2026-12-13T14:12:58.459Z",
+  "expires_at": "2026-12-20T14:12:58.459Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0babe735ca9cc8babbb498e5eb4f2a0ff653979f59088a905affff242f7c5f32",
+  "signature": "a5930bbb0bb0a1b77ed27c30d130aacf47042f4af54e617c6b5294ac40c4fbe9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-govridermcpserver"
 }

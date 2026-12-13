@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6323027",
+  "certificate_id": "MN-SC-2026-1258375",
   "skill_id": "mn-real-sqlquerymcp",
   "skill_name": "sql-query-mcp",
-  "issued_at": "2026-12-06T08:38:43.027Z",
-  "expires_at": "2026-12-13T08:38:43.027Z",
+  "issued_at": "2026-12-13T14:14:18.375Z",
+  "expires_at": "2026-12-20T14:14:18.375Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e29b74792b8fd36cd1823fe4f5777b9d57c2d4126a9093b0d5e4f14f12bbc5d7",
+  "signature": "a608c3cec6c2407e96b5c6ca846d7201a6a4908b93adc002ecbb3d8ca2029950",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-sqlquerymcp"
 }

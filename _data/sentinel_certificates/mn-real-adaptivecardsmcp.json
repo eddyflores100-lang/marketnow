@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6378345",
+  "certificate_id": "MN-SC-2026-1305496",
   "skill_id": "mn-real-adaptivecardsmcp",
   "skill_name": "adaptive-cards-mcp",
-  "issued_at": "2026-12-06T08:39:38.345Z",
-  "expires_at": "2026-12-13T08:39:38.345Z",
+  "issued_at": "2026-12-13T14:15:05.496Z",
+  "expires_at": "2026-12-20T14:15:05.496Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "eb0006638a0d5e79bf38e95a0fb5abfebecb477ff3f1eede645a8da22b196ce8",
+  "signature": "9cf7ea09ec48c9879e15359a0ca2aac64be65cabcae56792818567ed3f5594e0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-adaptivecardsmcp"
 }

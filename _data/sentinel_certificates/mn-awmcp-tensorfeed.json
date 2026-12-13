@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6234033",
+  "certificate_id": "MN-SC-2026-1182743",
   "skill_id": "mn-awmcp-tensorfeed",
   "skill_name": "tensorfeed",
-  "issued_at": "2026-12-06T08:37:14.033Z",
-  "expires_at": "2026-12-13T08:37:14.033Z",
+  "issued_at": "2026-12-13T14:13:02.743Z",
+  "expires_at": "2026-12-20T14:13:02.743Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ec1f86cdf8152480052ffe0f85e9c01b5e8108b5ba696dcd0d9dd35081d565b1",
+  "signature": "ebd159332153be7b88b765cc48b3fcea69f0d5741272cbfca7f732a68e9e01ca",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-tensorfeed"
 }

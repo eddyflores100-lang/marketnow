@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6125605",
+  "certificate_id": "MN-SC-2026-1087234",
   "skill_id": "mn-ai-01521",
   "skill_name": "finbrain-mcp",
-  "issued_at": "2026-12-06T08:35:25.605Z",
-  "expires_at": "2026-12-13T08:35:25.605Z",
+  "issued_at": "2026-12-13T14:11:27.234Z",
+  "expires_at": "2026-12-20T14:11:27.234Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5a1acd1818be5ba2181754809fa4bcfb102765a2e30b598f0cb6236205951fe4",
+  "signature": "bc9053f02f4e1c28dc33836113c05e6c0f4f36c6e0614625573f95dedd56d062",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-01521"
 }

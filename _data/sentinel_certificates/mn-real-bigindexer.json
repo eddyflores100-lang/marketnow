@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6340151",
+  "certificate_id": "MN-SC-2026-1274379",
   "skill_id": "mn-real-bigindexer",
   "skill_name": "bigindexer",
-  "issued_at": "2026-12-06T08:39:00.151Z",
-  "expires_at": "2026-12-13T08:39:00.151Z",
+  "issued_at": "2026-12-13T14:14:34.379Z",
+  "expires_at": "2026-12-20T14:14:34.379Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b24bb11af5f70caac563cd528e9daef90377bfa61eab6c65ebbea9b1217d9c3c",
+  "signature": "0af37803f85a511f8ae6a44ce8f592044f4d3fd964ddd0fc6b1658071b02f6f6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-bigindexer"
 }

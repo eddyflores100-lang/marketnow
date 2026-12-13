@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6454815",
+  "certificate_id": "MN-SC-2026-1379481",
   "skill_id": "mn-real-ragstacklambda",
   "skill_name": "RAGStack-Lambda",
-  "issued_at": "2026-12-06T08:40:54.815Z",
-  "expires_at": "2026-12-13T08:40:54.815Z",
+  "issued_at": "2026-12-13T14:16:19.481Z",
+  "expires_at": "2026-12-20T14:16:19.481Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6c14a8791158a8e6db2346eaa9cedddaf2f2ab75ab9716338affb920016aee37",
+  "signature": "e3df51d4f7f62a721b8fb3bdc9ea881bc0ee8a47cadc96228bb78175e295fc86",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-ragstacklambda"
 }

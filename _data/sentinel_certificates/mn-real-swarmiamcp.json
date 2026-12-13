@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6356779",
+  "certificate_id": "MN-SC-2026-1289529",
   "skill_id": "mn-real-swarmiamcp",
   "skill_name": "swarmia-mcp",
-  "issued_at": "2026-12-06T08:39:16.779Z",
-  "expires_at": "2026-12-13T08:39:16.779Z",
+  "issued_at": "2026-12-13T14:14:49.529Z",
+  "expires_at": "2026-12-20T14:14:49.529Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "49623935d4dcb9771657598e1ab656f0ad9f72c958a1e6d5cab1c9d1e50f3dc6",
+  "signature": "324abcd225ebc3bf63c61166c0bbb76e8f3669a6e3c15ba6315d61780bdb3f3f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-swarmiamcp"
 }

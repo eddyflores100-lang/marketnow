@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6442929",
+  "certificate_id": "MN-SC-2026-1368745",
   "skill_id": "mn-real-pyxelmcp",
   "skill_name": "pyxel-mcp",
-  "issued_at": "2026-12-06T08:40:42.929Z",
-  "expires_at": "2026-12-13T08:40:42.929Z",
+  "issued_at": "2026-12-13T14:16:08.745Z",
+  "expires_at": "2026-12-20T14:16:08.745Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "326c3351a9df159c4dff898c5b12afe2562eeabf81a99e8e8edfd8f49b4c8469",
+  "signature": "05b1ef73dd52a605733b6719e731f8c1e56675e977a75003cc966f3cdeaa9464",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-pyxelmcp"
 }

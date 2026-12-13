@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6319640",
+  "certificate_id": "MN-SC-2026-1255386",
   "skill_id": "mn-real-ms365mcpserver",
   "skill_name": "ms-365-mcp-server",
-  "issued_at": "2026-12-06T08:38:39.640Z",
-  "expires_at": "2026-12-13T08:38:39.640Z",
+  "issued_at": "2026-12-13T14:14:15.386Z",
+  "expires_at": "2026-12-20T14:14:15.386Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "eac09ca9fe5225ef55dc8515e09508dfacbf452a51b207efa7adc45bcb9d92e1",
+  "signature": "f8b8efa62774695bb5940f5eac32be40eccb091bf8f5c2f72c053a2c10127eff",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-ms365mcpserver"
 }

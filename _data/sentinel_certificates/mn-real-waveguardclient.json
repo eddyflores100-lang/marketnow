@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6386816",
+  "certificate_id": "MN-SC-2026-1317856",
   "skill_id": "mn-real-waveguardclient",
   "skill_name": "WaveGuardClient",
-  "issued_at": "2026-12-06T08:39:46.816Z",
-  "expires_at": "2026-12-13T08:39:46.816Z",
+  "issued_at": "2026-12-13T14:15:17.856Z",
+  "expires_at": "2026-12-20T14:15:17.856Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3f389feacd5f39c8139f2edb1c81359002914d22610451877d1a990f31bb2651",
+  "signature": "3e40e5d86379e7f3f32969d7d5ad05bba68cbd377eb813ad8a30f52812959af8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-waveguardclient"
 }

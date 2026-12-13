@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6235992",
+  "certificate_id": "MN-SC-2026-1184333",
   "skill_id": "mn-awmcp-mcpaccesspoint",
   "skill_name": "mcp-access-point",
-  "issued_at": "2026-12-06T08:37:15.992Z",
-  "expires_at": "2026-12-13T08:37:15.992Z",
+  "issued_at": "2026-12-13T14:13:04.333Z",
+  "expires_at": "2026-12-20T14:13:04.333Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "eb77b81e89f74fcec052cf8d6c0dad4268d89bc4ac8a8368d2879121c7c00802",
+  "signature": "e46f02e679e98f369f6399b9221f2de1790f53404859a54962e2f5403d7a56e1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpaccesspoint"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6299909",
+  "certificate_id": "MN-SC-2026-1237959",
   "skill_id": "mn-awmcp-copilotmcpserver",
   "skill_name": "copilot-mcp-server",
-  "issued_at": "2026-12-06T08:38:19.909Z",
-  "expires_at": "2026-12-13T08:38:19.909Z",
+  "issued_at": "2026-12-13T14:13:57.959Z",
+  "expires_at": "2026-12-20T14:13:57.959Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bc8e50f68b024ae066b2c996bdcbae4ef890fc17afd4a208c4871c0052b8f61c",
+  "signature": "17bb2a890ae0f88e80acdf0613d4650eec9a4292b5badff3f133c17f44865e8d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-copilotmcpserver"
 }

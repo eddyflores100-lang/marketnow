@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6313794",
+  "certificate_id": "MN-SC-2026-1250298",
   "skill_id": "mn-real-mcpservercloudflare",
   "skill_name": "mcp-server-cloudflare",
-  "issued_at": "2026-12-06T08:38:33.794Z",
-  "expires_at": "2026-12-13T08:38:33.794Z",
+  "issued_at": "2026-12-13T14:14:10.298Z",
+  "expires_at": "2026-12-20T14:14:10.298Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6c5611db6b863d1d9437d16d697a3b47137b340f16c6cee165aed01e7647e2d6",
+  "signature": "b146f78be34d93e2a85d960f29e64eb9de4f505a50d3e4ce92de9e31e4161b54",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpservercloudflare"
 }

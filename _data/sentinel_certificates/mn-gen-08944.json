@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6186132",
+  "certificate_id": "MN-SC-2026-1138494",
   "skill_id": "mn-gen-08944",
   "skill_name": "mercadolibre-mcp",
-  "issued_at": "2026-12-06T08:36:26.132Z",
-  "expires_at": "2026-12-13T08:36:26.132Z",
+  "issued_at": "2026-12-13T14:12:18.494Z",
+  "expires_at": "2026-12-20T14:12:18.494Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ad2ba430387fb92d10e58c07170eef22cb82fcc787dcfee1900015e1ac7678b0",
+  "signature": "d61990cf960d214558bda71293f23d55dbb863462673814b205652dfa13fa782",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-08944"
 }

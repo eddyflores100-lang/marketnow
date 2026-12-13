@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6249968",
+  "certificate_id": "MN-SC-2026-1196382",
   "skill_id": "mn-awmcp-mockitmcp",
   "skill_name": "mockit-mcp",
-  "issued_at": "2026-12-06T08:37:29.968Z",
-  "expires_at": "2026-12-13T08:37:29.968Z",
+  "issued_at": "2026-12-13T14:13:16.382Z",
+  "expires_at": "2026-12-20T14:13:16.382Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5544a57414b64a4e62861e8f9e2dcdd1fc38d80b7c34bd7d38aad44fc1bb986e",
+  "signature": "4ea430db8501a03599656f87c6d032487a86d29ad28b39d2e2daac36bd87b1ae",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mockitmcp"
 }

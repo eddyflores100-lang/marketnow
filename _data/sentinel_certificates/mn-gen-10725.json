@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6197173",
+  "certificate_id": "MN-SC-2026-1149079",
   "skill_id": "mn-gen-10725",
   "skill_name": "promptspeak-mcp-server",
-  "issued_at": "2026-12-06T08:36:37.173Z",
-  "expires_at": "2026-12-13T08:36:37.173Z",
+  "issued_at": "2026-12-13T14:12:29.079Z",
+  "expires_at": "2026-12-20T14:12:29.079Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "61d2000e7a1d96ecf0fb6cbe182c4c3877d890c1dd68e3e7861794d5fc9dea18",
+  "signature": "aeac3d62b213b1291f4045262f5103516c704716e879850dfd48c832ca4abb8f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-10725"
 }

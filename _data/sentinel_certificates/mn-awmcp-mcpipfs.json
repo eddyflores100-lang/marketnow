@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6267451",
+  "certificate_id": "MN-SC-2026-1213232",
   "skill_id": "mn-awmcp-mcpipfs",
   "skill_name": "mcp-ipfs",
-  "issued_at": "2026-12-06T08:37:47.451Z",
-  "expires_at": "2026-12-13T08:37:47.451Z",
+  "issued_at": "2026-12-13T14:13:33.232Z",
+  "expires_at": "2026-12-20T14:13:33.232Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0adf1f1861b596312cd3920264cdd777f316809b770b1ecf470ccedc485440e7",
+  "signature": "9061fe658d7c63a6ac760566d899aac39fd7037ab9792b7dd83f2cfc7e9c792f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpipfs"
 }

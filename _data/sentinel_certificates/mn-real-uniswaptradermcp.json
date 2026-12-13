@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6423771",
+  "certificate_id": "MN-SC-2026-1351815",
   "skill_id": "mn-real-uniswaptradermcp",
   "skill_name": "uniswap-trader-mcp",
-  "issued_at": "2026-12-06T08:40:23.771Z",
-  "expires_at": "2026-12-13T08:40:23.771Z",
+  "issued_at": "2026-12-13T14:15:51.815Z",
+  "expires_at": "2026-12-20T14:15:51.815Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "04372d8fdf8b0b6e6efe0e29b1ab79fdc67211262925baa19b39b71a40e4c521",
+  "signature": "77cac0224a07b1d367285d35372be852063b481f87c4661e4cbd7d69287d41fd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-uniswaptradermcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6280178",
+  "certificate_id": "MN-SC-2026-1220627",
   "skill_id": "mn-awmcp-qiniumcpserver",
   "skill_name": "qiniu-mcp-server",
-  "issued_at": "2026-12-06T08:38:00.178Z",
-  "expires_at": "2026-12-13T08:38:00.178Z",
+  "issued_at": "2026-12-13T14:13:40.627Z",
+  "expires_at": "2026-12-20T14:13:40.627Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ca377aeaf0749aec6b2b4cddb1cde02a67e2c9616da5a6c8e6f7bd59b08e41c9",
+  "signature": "70b3caa3687220d25b0738a4170323b8f0aecf50ac04c72941d5d6497f85933b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-qiniumcpserver"
 }

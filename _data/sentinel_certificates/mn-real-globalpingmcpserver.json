@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6353056",
+  "certificate_id": "MN-SC-2026-1286262",
   "skill_id": "mn-real-globalpingmcpserver",
   "skill_name": "globalping-mcp-server",
-  "issued_at": "2026-12-06T08:39:13.056Z",
-  "expires_at": "2026-12-13T08:39:13.056Z",
+  "issued_at": "2026-12-13T14:14:46.262Z",
+  "expires_at": "2026-12-20T14:14:46.262Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dc52dd447aadf3994d2764067973934c12de10f0dc6fa4562b14a2055d2cf5d8",
+  "signature": "0c43d2cb5ee438e6346a15014ee1a0b03c9aaabc4a79062a9a7cd8c123aa85e4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-globalpingmcpserver"
 }

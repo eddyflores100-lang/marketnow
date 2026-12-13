@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6168201",
+  "certificate_id": "MN-SC-2026-1121962",
   "skill_id": "mn-gen-06497",
   "skill_name": "decompose",
-  "issued_at": "2026-12-06T08:36:08.201Z",
-  "expires_at": "2026-12-13T08:36:08.201Z",
+  "issued_at": "2026-12-13T14:12:01.962Z",
+  "expires_at": "2026-12-20T14:12:01.962Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5201b087b7be2e773f0ebc32663a99192286205bdb7b9e923ca3ca0fe87eca74",
+  "signature": "93000ff2790c1ec373e944ed499621b11ca3feabca1a9b952b5fb1510faa5f9f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06497"
 }

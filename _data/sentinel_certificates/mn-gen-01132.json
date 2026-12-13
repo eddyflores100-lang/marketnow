@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6123153",
+  "certificate_id": "MN-SC-2026-1084832",
   "skill_id": "mn-gen-01132",
   "skill_name": "Agent-skills",
-  "issued_at": "2026-12-06T08:35:23.153Z",
-  "expires_at": "2026-12-13T08:35:23.153Z",
+  "issued_at": "2026-12-13T14:11:24.832Z",
+  "expires_at": "2026-12-20T14:11:24.832Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f92018943f021e35005ec4ac30145ae91550b40633da0eba410a923ccdbafe6f",
+  "signature": "1d3a9fbd0e8d99d9f7f7417d5d68e9a3f8feee071e4b81df46e99e6b9c218641",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01132"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6156981",
+  "certificate_id": "MN-SC-2026-1115966",
   "skill_id": "mn-gen-05400",
   "skill_name": "MCP-Kali-Server",
-  "issued_at": "2026-12-06T08:35:56.981Z",
-  "expires_at": "2026-12-13T08:35:56.981Z",
+  "issued_at": "2026-12-13T14:11:55.966Z",
+  "expires_at": "2026-12-20T14:11:55.966Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1e77c50545c88a7b22a491683086cb5540dec3c7728d17a09a6c9d0af3df74ae",
+  "signature": "5d651ac8033b95dce80b2dbcbf4c48d5b2df7be89e0f10db52d23794ae857a72",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05400"
 }

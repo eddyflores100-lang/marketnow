@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6171592",
+  "certificate_id": "MN-SC-2026-1125109",
   "skill_id": "mn-gen-06980",
   "skill_name": "mcp-klever-vm",
-  "issued_at": "2026-12-06T08:36:11.592Z",
-  "expires_at": "2026-12-13T08:36:11.592Z",
+  "issued_at": "2026-12-13T14:12:05.109Z",
+  "expires_at": "2026-12-20T14:12:05.109Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3059da9e36ac5880ece7d97894f72b1485fdd78e14b66782fca2b768ec347e43",
+  "signature": "c3ad4a5e1e7cd6fe4bfdf5362a0d01eba536195629fe49b8c5fca2c97e70d75f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06980"
 }

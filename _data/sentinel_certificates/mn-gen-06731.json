@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6170201",
+  "certificate_id": "MN-SC-2026-1123890",
   "skill_id": "mn-gen-06731",
   "skill_name": "fitbit-mcp",
-  "issued_at": "2026-12-06T08:36:10.201Z",
-  "expires_at": "2026-12-13T08:36:10.201Z",
+  "issued_at": "2026-12-13T14:12:03.890Z",
+  "expires_at": "2026-12-20T14:12:03.890Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "169724ba475a865fb83ad997b2dea950e8b32f46e5383bf78bb46733fd9527b8",
+  "signature": "481000ffeef47a8e6ae36d495ba57060dd4e0de7b65aac48030ccab6fa47db0f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06731"
 }

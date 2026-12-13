@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6337064",
+  "certificate_id": "MN-SC-2026-1271502",
   "skill_id": "mn-real-briefkitmcpserver",
   "skill_name": "briefkit-mcp-server",
-  "issued_at": "2026-12-06T08:38:57.064Z",
-  "expires_at": "2026-12-13T08:38:57.064Z",
+  "issued_at": "2026-12-13T14:14:31.502Z",
+  "expires_at": "2026-12-20T14:14:31.502Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e080369279d19797c1f121ef9bbef304873e08cf0567ddfc7911f6b1beb77aee",
+  "signature": "bdb9007ca1a1d5d7aa348be5887a6e363dd275fa04b954c5ddc82e5f768d105b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-briefkitmcpserver"
 }

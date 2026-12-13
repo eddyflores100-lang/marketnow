@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6111869",
+  "certificate_id": "MN-SC-2026-1077666",
   "skill_id": "mn-gen-00202",
   "skill_name": "aegis",
-  "issued_at": "2026-12-06T08:35:11.869Z",
-  "expires_at": "2026-12-13T08:35:11.869Z",
+  "issued_at": "2026-12-13T14:11:17.666Z",
+  "expires_at": "2026-12-20T14:11:17.666Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9b7a5ddeb992d56f2b601592fc93d4346d71a9971485b9c04ffa9b0e4d7e83be",
+  "signature": "5ed45ff4cd4cd848f06bfcd86bf142712c38e7722aa268c8b76e4807bc6321b3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00202"
 }

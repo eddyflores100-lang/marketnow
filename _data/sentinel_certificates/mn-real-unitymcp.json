@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6442868",
+  "certificate_id": "MN-SC-2026-1368692",
   "skill_id": "mn-real-unitymcp",
   "skill_name": "Unity-MCP",
-  "issued_at": "2026-12-06T08:40:42.868Z",
-  "expires_at": "2026-12-13T08:40:42.868Z",
+  "issued_at": "2026-12-13T14:16:08.692Z",
+  "expires_at": "2026-12-20T14:16:08.692Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "959bb327c38472814fe3ef98aabb7a2d979b74203356ca112513b5529ad5a1eb",
+  "signature": "00e0bfeadc28d871bdc138343e9c284424478442183925a81769be74744e0af3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-unitymcp"
 }

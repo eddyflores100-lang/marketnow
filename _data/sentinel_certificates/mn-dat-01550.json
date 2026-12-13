@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6126049",
+  "certificate_id": "MN-SC-2026-1087633",
   "skill_id": "mn-dat-01550",
   "skill_name": "brightdata-mcp",
-  "issued_at": "2026-12-06T08:35:26.049Z",
-  "expires_at": "2026-12-13T08:35:26.049Z",
+  "issued_at": "2026-12-13T14:11:27.633Z",
+  "expires_at": "2026-12-20T14:11:27.633Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d8d2229378e963c4d2513f5f764a572f7dfbc45a9ae3bbc8c11b7eb62ce2c38b",
+  "signature": "71767ac15e2d4c0b791213c627f7ee890b11e5a9c9cc5f799df17bd80c630601",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-dat-01550"
 }

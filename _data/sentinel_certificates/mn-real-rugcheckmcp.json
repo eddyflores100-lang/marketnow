@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6422297",
+  "certificate_id": "MN-SC-2026-1350704",
   "skill_id": "mn-real-rugcheckmcp",
   "skill_name": "rug-check-mcp",
-  "issued_at": "2026-12-06T08:40:22.297Z",
-  "expires_at": "2026-12-13T08:40:22.297Z",
+  "issued_at": "2026-12-13T14:15:50.704Z",
+  "expires_at": "2026-12-20T14:15:50.704Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "682ff1dcdbb29f3da43d4d9011cf9619c019fdca66011f542197f5ed04696f5c",
+  "signature": "02ae7a6beab2578893dfc1d3516574d9320ade35838bf0962be206610de2adce",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-rugcheckmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6119666",
+  "certificate_id": "MN-SC-2026-1081520",
   "skill_id": "mn-gen-00669",
   "skill_name": "algora-mcp-server",
-  "issued_at": "2026-12-06T08:35:19.666Z",
-  "expires_at": "2026-12-13T08:35:19.666Z",
+  "issued_at": "2026-12-13T14:11:21.520Z",
+  "expires_at": "2026-12-20T14:11:21.520Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cb9fe23620b9ca665252d30b3663986b25b3d0316ee778324f9c2c5becac567c",
+  "signature": "3b0fdd6a7e9a1a5fe44735c9d3ef8a105902af0dd74bee309ed32a2132a8ce56",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00669"
 }

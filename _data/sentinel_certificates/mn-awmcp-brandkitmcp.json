@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6249017",
+  "certificate_id": "MN-SC-2026-1195318",
   "skill_id": "mn-awmcp-brandkitmcp",
   "skill_name": "brandkit-mcp",
-  "issued_at": "2026-12-06T08:37:29.017Z",
-  "expires_at": "2026-12-13T08:37:29.017Z",
+  "issued_at": "2026-12-13T14:13:15.318Z",
+  "expires_at": "2026-12-20T14:13:15.318Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b28886103f86c20b49dba3f6f8a9ea8c70baa73e922f0842c04cad30e4e43b05",
+  "signature": "aa1b133265cfd8a1458a9b677ae1b129419b91aeeaea771902fd0f4d08f5110a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-brandkitmcp"
 }

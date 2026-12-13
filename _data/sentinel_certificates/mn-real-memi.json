@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6369243",
+  "certificate_id": "MN-SC-2026-1300557",
   "skill_id": "mn-real-memi",
   "skill_name": "memi",
-  "issued_at": "2026-12-06T08:39:29.243Z",
-  "expires_at": "2026-12-13T08:39:29.243Z",
+  "issued_at": "2026-12-13T14:15:00.557Z",
+  "expires_at": "2026-12-20T14:15:00.557Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "00f2f620b2c37015bc41f89857d13af1b0a2ca5d308641ef279e1af2067a44dd",
+  "signature": "084d11575366022c94d840aa12e891e1ba25c254a82b5c305cbdb4300fb6a433",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-memi"
 }

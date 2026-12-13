@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6255808",
+  "certificate_id": "MN-SC-2026-1201844",
   "skill_id": "mn-awmcp-domshell",
   "skill_name": "DOMShell",
-  "issued_at": "2026-12-06T08:37:35.808Z",
-  "expires_at": "2026-12-13T08:37:35.808Z",
+  "issued_at": "2026-12-13T14:13:21.844Z",
+  "expires_at": "2026-12-20T14:13:21.844Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "14bb11366c7c63f6a64d1a1e29dbb441155a04da87c755a6b700e3edfec4577f",
+  "signature": "9f362057463dbce4f74b904d2d2b9df4a7816e0c3a08310ac73defc107aa4d37",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-domshell"
 }

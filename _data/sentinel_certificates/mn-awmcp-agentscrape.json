@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6259966",
+  "certificate_id": "MN-SC-2026-1205893",
   "skill_id": "mn-awmcp-agentscrape",
   "skill_name": "agent-scrape",
-  "issued_at": "2026-12-06T08:37:39.966Z",
-  "expires_at": "2026-12-13T08:37:39.966Z",
+  "issued_at": "2026-12-13T14:13:25.893Z",
+  "expires_at": "2026-12-20T14:13:25.893Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "df8bfd2898f1e81939a0cfa360dd101b766c50d81b9a2fdb09e277f63a0beeb9",
+  "signature": "00297e237e1c236f4d3fc0efeef785e09fa3596709b5269eeb424376b96d32ee",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agentscrape"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6144514",
+  "certificate_id": "MN-SC-2026-1104453",
   "skill_id": "mn-gen-04021",
   "skill_name": "FileScopeMCP",
-  "issued_at": "2026-12-06T08:35:44.514Z",
-  "expires_at": "2026-12-13T08:35:44.514Z",
+  "issued_at": "2026-12-13T14:11:44.453Z",
+  "expires_at": "2026-12-20T14:11:44.453Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "81e1ed54d2c7279692fb68bbdccf040e6cd4346be19f1caaeaab117f60092cb3",
+  "signature": "d664cd36f47f0661da32a4730097f4552af4a9b7fa4000a57c6aa17fbeb383d2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04021"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6155539",
+  "certificate_id": "MN-SC-2026-1114489",
   "skill_id": "mn-gen-05315",
   "skill_name": "jmap-mcp",
-  "issued_at": "2026-12-06T08:35:55.539Z",
-  "expires_at": "2026-12-13T08:35:55.539Z",
+  "issued_at": "2026-12-13T14:11:54.489Z",
+  "expires_at": "2026-12-20T14:11:54.489Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b8b6a6c9db196591c2db424568a856e660ead042dd519606138e7218ac1ddef7",
+  "signature": "47d2f48f35cd1036a37d8c558f19ef810d626ea83d1662cc9be06fc12490c7f7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05315"
 }

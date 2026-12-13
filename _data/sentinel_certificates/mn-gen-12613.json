@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6209339",
+  "certificate_id": "MN-SC-2026-1159506",
   "skill_id": "mn-gen-12613",
   "skill_name": "thingsboard-mcp",
-  "issued_at": "2026-12-06T08:36:49.339Z",
-  "expires_at": "2026-12-13T08:36:49.339Z",
+  "issued_at": "2026-12-13T14:12:39.506Z",
+  "expires_at": "2026-12-20T14:12:39.506Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2c242dc07ba5633adbec58382556cef839a796f8c726c0f605ab10b7528a4ada",
+  "signature": "81cad93af45829f850f5b5e5f5639d49297c3b2feef14677f91db862d99fff0d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12613"
 }

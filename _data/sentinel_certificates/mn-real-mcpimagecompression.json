@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6351204",
+  "certificate_id": "MN-SC-2026-1284404",
   "skill_id": "mn-real-mcpimagecompression",
   "skill_name": "mcp-image-compression",
-  "issued_at": "2026-12-06T08:39:11.204Z",
-  "expires_at": "2026-12-13T08:39:11.204Z",
+  "issued_at": "2026-12-13T14:14:44.404Z",
+  "expires_at": "2026-12-20T14:14:44.404Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e6cd0ceb720e6f17fb00f72ea6b6a991d513702bf561c8b9d9e5fe3aefcda198",
+  "signature": "450c1c5b332ee0dd6d4086243e72ab9fb7e84dd50f0034379890e632a5dd6deb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpimagecompression"
 }

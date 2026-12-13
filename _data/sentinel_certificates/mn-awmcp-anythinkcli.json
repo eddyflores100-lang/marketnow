@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6267222",
+  "certificate_id": "MN-SC-2026-1213040",
   "skill_id": "mn-awmcp-anythinkcli",
   "skill_name": "anythink-cli",
-  "issued_at": "2026-12-06T08:37:47.222Z",
-  "expires_at": "2026-12-13T08:37:47.222Z",
+  "issued_at": "2026-12-13T14:13:33.040Z",
+  "expires_at": "2026-12-20T14:13:33.040Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ee06cacaae78cca378637bec9f38dc7ab9fb680d46c7863f9a835464e5f60301",
+  "signature": "493b11f312fdff4372407ebf00fd48f7df766e09dc0a544ec85ada81db85d7be",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-anythinkcli"
 }

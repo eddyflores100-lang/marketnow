@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6235719",
+  "certificate_id": "MN-SC-2026-1184090",
   "skill_id": "mn-awmcp-voxieaidirectorymcp",
   "skill_name": "voxie-ai-directory-mcp",
-  "issued_at": "2026-12-06T08:37:15.719Z",
-  "expires_at": "2026-12-13T08:37:15.719Z",
+  "issued_at": "2026-12-13T14:13:04.090Z",
+  "expires_at": "2026-12-20T14:13:04.090Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ec06a00968cda95aa9bcdb2d1fd32e1fb403bde3519830c0a0a93a770253d28c",
+  "signature": "208673d506e1fb3c8685033b984ba7d3ff6eb19213ab9f25da571be3302700ce",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-voxieaidirectorymcp"
 }

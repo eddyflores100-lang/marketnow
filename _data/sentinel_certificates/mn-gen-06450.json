@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6167877",
+  "certificate_id": "MN-SC-2026-1121625",
   "skill_id": "mn-gen-06450",
   "skill_name": "Remote-MCP",
-  "issued_at": "2026-12-06T08:36:07.877Z",
-  "expires_at": "2026-12-13T08:36:07.877Z",
+  "issued_at": "2026-12-13T14:12:01.625Z",
+  "expires_at": "2026-12-20T14:12:01.625Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a077ef9c214c7ecd7a259953bf95ae01b125ca8caec5bf51a097777c672e616e",
+  "signature": "02c52754b390e68228e53e77d88b0b26726728afc020228148e3a8f727985c55",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06450"
 }

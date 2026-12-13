@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6353676",
+  "certificate_id": "MN-SC-2026-1286842",
   "skill_id": "mn-real-metatron",
   "skill_name": "metatron",
-  "issued_at": "2026-12-06T08:39:13.676Z",
-  "expires_at": "2026-12-13T08:39:13.676Z",
+  "issued_at": "2026-12-13T14:14:46.842Z",
+  "expires_at": "2026-12-20T14:14:46.842Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "59744fa4e159f7d679d913c31a2f7504dd6cf77291e8772fc6e9109753b72bb8",
+  "signature": "a2b8f088b6cddee661b47d1782f4968cd5a81dfd1772476a56dc2606598c0434",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-metatron"
 }

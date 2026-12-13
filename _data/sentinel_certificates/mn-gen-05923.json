@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6160433",
+  "certificate_id": "MN-SC-2026-1118850",
   "skill_id": "mn-gen-05923",
   "skill_name": "weather-mcp-server",
-  "issued_at": "2026-12-06T08:36:00.433Z",
-  "expires_at": "2026-12-13T08:36:00.433Z",
+  "issued_at": "2026-12-13T14:11:58.850Z",
+  "expires_at": "2026-12-20T14:11:58.850Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "012cf1e65fdb65071f265fe1a3b020d5b1f0e767593cd0549e8960f582fb196c",
+  "signature": "68c0e8f985ef4ffa9c8794ee8aefec57e1e567b4a85338acaec39c1bc8efafae",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05923"
 }

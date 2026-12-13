@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6241919",
+  "certificate_id": "MN-SC-2026-1189247",
   "skill_id": "mn-awmcp-photopeamcpserver",
   "skill_name": "photopea-mcp-server",
-  "issued_at": "2026-12-06T08:37:21.919Z",
-  "expires_at": "2026-12-13T08:37:21.919Z",
+  "issued_at": "2026-12-13T14:13:09.247Z",
+  "expires_at": "2026-12-20T14:13:09.247Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3cc6db5889c97dc4e87fd9d7c60aad547d5255d61a17dbf388674e0d0ed7736b",
+  "signature": "ebf348358dad265009d5250aa557a25ceb531ac7c5adafdde551fb52012426cf",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-photopeamcpserver"
 }

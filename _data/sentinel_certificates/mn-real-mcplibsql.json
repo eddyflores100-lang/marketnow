@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6330188",
+  "certificate_id": "MN-SC-2026-1264816",
   "skill_id": "mn-real-mcplibsql",
   "skill_name": "mcp-libsql",
-  "issued_at": "2026-12-06T08:38:50.188Z",
-  "expires_at": "2026-12-13T08:38:50.188Z",
+  "issued_at": "2026-12-13T14:14:24.816Z",
+  "expires_at": "2026-12-20T14:14:24.816Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7107187867d4f68c4d9601be24455e4b73e313def0047d2a31f9fa30959e66d8",
+  "signature": "8aeda1b0cc657117d7f91fb0709ea74e5fa00309c2736f59cb21803faec60711",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcplibsql"
 }

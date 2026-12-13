@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6396218",
+  "certificate_id": "MN-SC-2026-1326299",
   "skill_id": "mn-real-mdtopdfmcp",
   "skill_name": "md-to-pdf-mcp",
-  "issued_at": "2026-12-06T08:39:56.218Z",
-  "expires_at": "2026-12-13T08:39:56.218Z",
+  "issued_at": "2026-12-13T14:15:26.299Z",
+  "expires_at": "2026-12-20T14:15:26.299Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "35c4c439eb1628e2f491c16b3a3b5568f00f3b5edcf1d1a6a94be83d517229af",
+  "signature": "ca0c2e89e3f2ed0d6125f7dd1e3a23bc640c6635cbb41771a4d4512781bc1d8d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mdtopdfmcp"
 }

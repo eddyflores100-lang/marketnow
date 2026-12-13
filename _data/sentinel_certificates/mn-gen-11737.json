@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6203997",
+  "certificate_id": "MN-SC-2026-1154948",
   "skill_id": "mn-gen-11737",
   "skill_name": "mcp-shodan",
-  "issued_at": "2026-12-06T08:36:43.997Z",
-  "expires_at": "2026-12-13T08:36:43.997Z",
+  "issued_at": "2026-12-13T14:12:34.948Z",
+  "expires_at": "2026-12-20T14:12:34.948Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bc6dd096e66b756f72d5db606f93e2422edebcd6b7d7358cf4e9bdbe954f22dc",
+  "signature": "4a4e3ae1166bed36400e6be143ffddb7504cc28d2c69aa25eaa4023c6f47bf4f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11737"
 }

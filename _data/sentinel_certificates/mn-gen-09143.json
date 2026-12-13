@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6187160",
+  "certificate_id": "MN-SC-2026-1139579",
   "skill_id": "mn-gen-09143",
   "skill_name": "mobile-mcp",
-  "issued_at": "2026-12-06T08:36:27.160Z",
-  "expires_at": "2026-12-13T08:36:27.160Z",
+  "issued_at": "2026-12-13T14:12:19.579Z",
+  "expires_at": "2026-12-20T14:12:19.579Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "43d4bf58eaea28c13988256401574314e7e394e071a7225c302578cf453a46ae",
+  "signature": "ffadfa388ea9705da7a4b2504795bc7578dd36799813a906c5a395667186eb34",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09143"
 }

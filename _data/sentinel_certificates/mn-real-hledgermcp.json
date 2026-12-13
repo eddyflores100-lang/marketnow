@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6399016",
+  "certificate_id": "MN-SC-2026-1328813",
   "skill_id": "mn-real-hledgermcp",
   "skill_name": "hledger-mcp",
-  "issued_at": "2026-12-06T08:39:59.016Z",
-  "expires_at": "2026-12-13T08:39:59.016Z",
+  "issued_at": "2026-12-13T14:15:28.813Z",
+  "expires_at": "2026-12-20T14:15:28.813Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "90a88ec59bd1c2d48db6a723ddbd156107783c6c7941b97f9a576234ca0090fe",
+  "signature": "18d6fd7632dbfa76ef6fc0203a898bb906750742e66755ade5863d7f0b9ba600",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-hledgermcp"
 }

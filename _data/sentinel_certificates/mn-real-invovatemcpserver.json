@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6420116",
+  "certificate_id": "MN-SC-2026-1348744",
   "skill_id": "mn-real-invovatemcpserver",
   "skill_name": "invovate-mcp-server",
-  "issued_at": "2026-12-06T08:40:20.116Z",
-  "expires_at": "2026-12-13T08:40:20.116Z",
+  "issued_at": "2026-12-13T14:15:48.744Z",
+  "expires_at": "2026-12-20T14:15:48.744Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fabf128bc77a645979ae83efb4e5fabe6f9224aa414ba57ed59aaf1ab47072ae",
+  "signature": "f7d34b7a20aacad60010843f685a12fb856e017f2e7a280078847327a608bc05",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-invovatemcpserver"
 }

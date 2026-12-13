@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6251478",
+  "certificate_id": "MN-SC-2026-1198027",
   "skill_id": "mn-awmcp-biomcp",
   "skill_name": "biomcp",
-  "issued_at": "2026-12-06T08:37:31.478Z",
-  "expires_at": "2026-12-13T08:37:31.478Z",
+  "issued_at": "2026-12-13T14:13:18.027Z",
+  "expires_at": "2026-12-20T14:13:18.027Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 6,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "52fc0e184cb22552f01d24b199ee806f3e51a7b2929c3ac276095591f47fb148",
+  "signature": "dbc734ba4fa6e0f6e92a0f27ea62d4d1532f9e79393d0d4f9bbbc0970ebda86c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-biomcp"
 }

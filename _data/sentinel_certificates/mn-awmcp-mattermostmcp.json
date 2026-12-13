@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6305776",
+  "certificate_id": "MN-SC-2026-1243208",
   "skill_id": "mn-awmcp-mattermostmcp",
   "skill_name": "mattermost-mcp",
-  "issued_at": "2026-12-06T08:38:25.776Z",
-  "expires_at": "2026-12-13T08:38:25.776Z",
+  "issued_at": "2026-12-13T14:14:03.208Z",
+  "expires_at": "2026-12-20T14:14:03.208Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bc3296c851b3ce9870ceec99c8240260d1f9cc4ac3e404db20da356d32fc3b6a",
+  "signature": "c4f4d4d6dc95dd6b44381bd0c2b8ec1141018e4ddf558ec40a25411d9e05dc19",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mattermostmcp"
 }

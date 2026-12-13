@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6304604",
+  "certificate_id": "MN-SC-2026-1242117",
   "skill_id": "mn-awmcp-wecomdocsmcpserver",
   "skill_name": "wecom-docs-mcp-server",
-  "issued_at": "2026-12-06T08:38:24.604Z",
-  "expires_at": "2026-12-13T08:38:24.604Z",
+  "issued_at": "2026-12-13T14:14:02.117Z",
+  "expires_at": "2026-12-20T14:14:02.117Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "99a8191f5490cf1a2db9c90aa7314c66f6688ca8488620976178e13ce9b2aa66",
+  "signature": "7649033d87fe47aabad634765039f13ba968c0e8d1eddbf34ee23a9086b9ff1a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-wecomdocsmcpserver"
 }

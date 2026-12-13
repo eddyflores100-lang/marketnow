@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6264388",
+  "certificate_id": "MN-SC-2026-1210202",
   "skill_id": "mn-awmcp-purroxy2",
   "skill_name": "purroxy2",
-  "issued_at": "2026-12-06T08:37:44.388Z",
-  "expires_at": "2026-12-13T08:37:44.388Z",
+  "issued_at": "2026-12-13T14:13:30.202Z",
+  "expires_at": "2026-12-20T14:13:30.202Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7c32e68943ce57fc00d09c848b8d52ad081cc8885e1abcb2437a1044c9b0dbb5",
+  "signature": "9f48bf0588729668c1de5e8fa086c98d3e9a015a1501710f7c550c0d4e28df84",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-purroxy2"
 }

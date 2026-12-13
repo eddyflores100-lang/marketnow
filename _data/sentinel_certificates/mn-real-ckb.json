@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6370432",
+  "certificate_id": "MN-SC-2026-1301615",
   "skill_id": "mn-real-ckb",
   "skill_name": "ckb",
-  "issued_at": "2026-12-06T08:39:30.432Z",
-  "expires_at": "2026-12-13T08:39:30.432Z",
+  "issued_at": "2026-12-13T14:15:01.615Z",
+  "expires_at": "2026-12-20T14:15:01.615Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "925d494dd573a4e1359ba6584a769595613c155e41372a404e91c9577076e7d2",
+  "signature": "ef2b9673400e5a5854d3fc0ce8338d29786a02cb016e55fa558720f68fcbd09d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-ckb"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6246128",
+  "certificate_id": "MN-SC-2026-1192869",
   "skill_id": "mn-awmcp-mayamcp",
   "skill_name": "MayaMCP",
-  "issued_at": "2026-12-06T08:37:26.128Z",
-  "expires_at": "2026-12-13T08:37:26.128Z",
+  "issued_at": "2026-12-13T14:13:12.869Z",
+  "expires_at": "2026-12-20T14:13:12.869Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8c163e519f83faa16cbd6a3888cf75c5ff860ef1e7ad2b4f0aaeca33103a8725",
+  "signature": "e13dd6e6214a82fffa921a8d7dcdfc028c7e8973ac88af80bb6d45fd4547e43f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mayamcp"
 }

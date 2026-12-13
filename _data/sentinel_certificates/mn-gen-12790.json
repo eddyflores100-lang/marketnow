@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6211366",
+  "certificate_id": "MN-SC-2026-1161303",
   "skill_id": "mn-gen-12790",
   "skill_name": "tradingview-mcp",
-  "issued_at": "2026-12-06T08:36:51.366Z",
-  "expires_at": "2026-12-13T08:36:51.366Z",
+  "issued_at": "2026-12-13T14:12:41.303Z",
+  "expires_at": "2026-12-20T14:12:41.303Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "21811b8b980199c25cc64cd24da93bd9757060255bf053c9acd28acc2ae2d9cb",
+  "signature": "8de2b9b970aa7b76d546390d502a94918f6dc78ba6d610d7da9e2de69c8855c2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12790"
 }

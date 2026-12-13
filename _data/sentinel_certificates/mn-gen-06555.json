@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6168400",
+  "certificate_id": "MN-SC-2026-1122216",
   "skill_id": "mn-gen-06555",
   "skill_name": "perplexity-mcp",
-  "issued_at": "2026-12-06T08:36:08.400Z",
-  "expires_at": "2026-12-13T08:36:08.400Z",
+  "issued_at": "2026-12-13T14:12:02.216Z",
+  "expires_at": "2026-12-20T14:12:02.216Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cbb0fb3a184fea632e8fe6595adefa590288471516e2b89b720f7f19dc010e1a",
+  "signature": "09938a8d382d4afcec90c0b65b9f061e76a8cc59534761b33010b02673e674e4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06555"
 }

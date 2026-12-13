@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6371138",
+  "certificate_id": "MN-SC-2026-1302268",
   "skill_id": "mn-real-moth",
   "skill_name": "moth",
-  "issued_at": "2026-12-06T08:39:31.138Z",
-  "expires_at": "2026-12-13T08:39:31.138Z",
+  "issued_at": "2026-12-13T14:15:02.268Z",
+  "expires_at": "2026-12-20T14:15:02.268Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6bfd375f1bc282c51fc6f81a04d37d14d1e7941c20afce0a281b5d0b4a51041c",
+  "signature": "1aad53c88dd9b7e4edb6cbf12522fde9dc952ffa8974a930bdc0fa7cb3d17837",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-moth"
 }

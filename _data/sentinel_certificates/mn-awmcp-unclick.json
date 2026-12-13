@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6231428",
+  "certificate_id": "MN-SC-2026-1180553",
   "skill_id": "mn-awmcp-unclick",
   "skill_name": "unclick",
-  "issued_at": "2026-12-06T08:37:11.428Z",
-  "expires_at": "2026-12-13T08:37:11.428Z",
+  "issued_at": "2026-12-13T14:13:00.553Z",
+  "expires_at": "2026-12-20T14:13:00.553Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "206de31e1d96aaafb9183c28c09138e18b4ca67fef8910c3e20fc05081ff1fd9",
+  "signature": "12901485101bc9a5b3f84d3c99d6e637ceb5f5b57a766407adc69f26ba12057f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-unclick"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6137866",
+  "certificate_id": "MN-SC-2026-1098733",
   "skill_id": "mn-gen-03183",
   "skill_name": "deeplook",
-  "issued_at": "2026-12-06T08:35:37.866Z",
-  "expires_at": "2026-12-13T08:35:37.866Z",
+  "issued_at": "2026-12-13T14:11:38.733Z",
+  "expires_at": "2026-12-20T14:11:38.733Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f50c0fe356a3fa05bf0fefa926266ae0efd809793a882ba63e71f9febe84f31a",
+  "signature": "7a63800e0dc935c009adf34135d0dfc33fd701486ff7d156e72463a3b1641a82",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03183"
 }

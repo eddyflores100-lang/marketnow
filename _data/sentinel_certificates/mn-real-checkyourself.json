@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6335506",
+  "certificate_id": "MN-SC-2026-1269742",
   "skill_id": "mn-real-checkyourself",
   "skill_name": "checkyourself",
-  "issued_at": "2026-12-06T08:38:55.506Z",
-  "expires_at": "2026-12-13T08:38:55.506Z",
+  "issued_at": "2026-12-13T14:14:29.742Z",
+  "expires_at": "2026-12-20T14:14:29.742Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3770a15d5013b0a6007df695c445707adfa3f350fa279dbb53f03b157d2d4401",
+  "signature": "38b354ce4b3cb07a30b1bd0fa6ba4b0fa3ea7bfac3835a17635f8b3fc13ba1c2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-checkyourself"
 }

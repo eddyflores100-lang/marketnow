@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6370807",
+  "certificate_id": "MN-SC-2026-1301952",
   "skill_id": "mn-real-lldbmcp",
   "skill_name": "lldb-mcp",
-  "issued_at": "2026-12-06T08:39:30.807Z",
-  "expires_at": "2026-12-13T08:39:30.807Z",
+  "issued_at": "2026-12-13T14:15:01.952Z",
+  "expires_at": "2026-12-20T14:15:01.952Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "42587f84bdc9ca49af6a1f71dacd9659ad45d2f43e5c4f3b8b3637b44a46d034",
+  "signature": "a3a2f67a90b99f204eb9d501b21c3a82b1d8fe477d479fa73bc9848d05fbd1b6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-lldbmcp"
 }

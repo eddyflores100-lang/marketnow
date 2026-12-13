@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6395442",
+  "certificate_id": "MN-SC-2026-1325645",
   "skill_id": "mn-real-llmcontextpy",
   "skill_name": "llm-context.py",
-  "issued_at": "2026-12-06T08:39:55.442Z",
-  "expires_at": "2026-12-13T08:39:55.442Z",
+  "issued_at": "2026-12-13T14:15:25.645Z",
+  "expires_at": "2026-12-20T14:15:25.645Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "092a5265bb6ae15cb69f40d5b45168ef952e4e4d31e0a4028ac69c148b243354",
+  "signature": "1d3a57944f3b1534c7d009eef1a56fb7bc1f63edd360ec5e400b55c9ede2bf9e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-llmcontextpy"
 }

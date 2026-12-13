@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6441531",
+  "certificate_id": "MN-SC-2026-1367347",
   "skill_id": "mn-real-hearthstoneoracle",
   "skill_name": "hearthstone-oracle",
-  "issued_at": "2026-12-06T08:40:41.531Z",
-  "expires_at": "2026-12-13T08:40:41.531Z",
+  "issued_at": "2026-12-13T14:16:07.347Z",
+  "expires_at": "2026-12-20T14:16:07.347Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d635bab8945308ee764351826d5e9bd60db15f721b129271b862970650ace49a",
+  "signature": "56b59ecbb42fb3c20d57e97c94ce71c8b4f6c6fd20439f898985101da74e7e9f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-hearthstoneoracle"
 }

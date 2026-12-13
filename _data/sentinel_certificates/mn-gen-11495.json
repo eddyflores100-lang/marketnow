@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6202435",
+  "certificate_id": "MN-SC-2026-1153572",
   "skill_id": "mn-gen-11495",
   "skill_name": "scrapeless-mcp-server",
-  "issued_at": "2026-12-06T08:36:42.435Z",
-  "expires_at": "2026-12-13T08:36:42.435Z",
+  "issued_at": "2026-12-13T14:12:33.572Z",
+  "expires_at": "2026-12-20T14:12:33.572Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bcb2663fcb21ae60cab52b2333dd176312254a1d3330eef6ac3f57075b36ff4f",
+  "signature": "c8ea53d5e5deea71a25119f82607a32a538a398e88ae053531d6763d94714cdb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11495"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6198629",
+  "certificate_id": "MN-SC-2026-1150242",
   "skill_id": "mn-gen-11081",
   "skill_name": "devrecall",
-  "issued_at": "2026-12-06T08:36:38.629Z",
-  "expires_at": "2026-12-13T08:36:38.629Z",
+  "issued_at": "2026-12-13T14:12:30.242Z",
+  "expires_at": "2026-12-20T14:12:30.242Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bd8d4e2f10542fdc05259ff5e5620fa672330fe10669369aa435509b1413b73b",
+  "signature": "7338d4e76bd73e6a01e91b62b244507243adb86d85ccb5c037e5324b86bf9de6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11081"
 }

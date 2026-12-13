@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6168826",
+  "certificate_id": "MN-SC-2026-1122652",
   "skill_id": "mn-gen-06583",
   "skill_name": "DebugMCP",
-  "issued_at": "2026-12-06T08:36:08.826Z",
-  "expires_at": "2026-12-13T08:36:08.826Z",
+  "issued_at": "2026-12-13T14:12:02.652Z",
+  "expires_at": "2026-12-20T14:12:02.652Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6c1f493b70685b8c7f11bac0bf540734e4d1da7c0acae28fe6c5dc4f2d7e4d6f",
+  "signature": "888b596ba91c7e073425d8722b7a34d07b0fd0cbee555db998b661b73bf006ff",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06583"
 }

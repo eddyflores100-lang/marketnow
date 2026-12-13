@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6310953",
+  "certificate_id": "MN-SC-2026-1248044",
   "skill_id": "mn-awmcp-joinly",
   "skill_name": "joinly",
-  "issued_at": "2026-12-06T08:38:30.953Z",
-  "expires_at": "2026-12-13T08:38:30.953Z",
+  "issued_at": "2026-12-13T14:14:08.044Z",
+  "expires_at": "2026-12-20T14:14:08.044Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e31a43ddf3d363e711e73b267f0f220b81aa60b3c93d70aec749d038bbd58357",
+  "signature": "014023c06715d14dd4775db0c3cfbe0164c78daa2f649213babf7ff914bd260e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-joinly"
 }

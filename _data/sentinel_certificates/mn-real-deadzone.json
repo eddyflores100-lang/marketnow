@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6463625",
+  "certificate_id": "MN-SC-2026-1387692",
   "skill_id": "mn-real-deadzone",
   "skill_name": "deadzone",
-  "issued_at": "2026-12-06T08:41:03.625Z",
-  "expires_at": "2026-12-13T08:41:03.625Z",
+  "issued_at": "2026-12-13T14:16:27.692Z",
+  "expires_at": "2026-12-20T14:16:27.692Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "55f18c75ac09147c8b08314aa6777c07e75bc7a3baad9d77fa97ad2397b66d70",
+  "signature": "95478d33034ad29f6a7853421c0903cacf9a71fc4f722ed4d76b40b64a58029e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-deadzone"
 }

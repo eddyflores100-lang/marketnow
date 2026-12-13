@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6161197",
+  "certificate_id": "MN-SC-2026-1119559",
   "skill_id": "mn-net-06087",
   "skill_name": "markdownify-mcp",
-  "issued_at": "2026-12-06T08:36:01.197Z",
-  "expires_at": "2026-12-13T08:36:01.197Z",
+  "issued_at": "2026-12-13T14:11:59.559Z",
+  "expires_at": "2026-12-20T14:11:59.559Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "822898e86af1985c7097b02da2e754fb3381c5f6a5b890c68aa513f965e59197",
+  "signature": "0c50b4ed439008321f155f681bcb97d2f5c52369229785bc444709a8cf64e3b4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-net-06087"
 }

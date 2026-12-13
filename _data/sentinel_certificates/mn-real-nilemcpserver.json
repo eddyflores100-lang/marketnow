@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6326651",
+  "certificate_id": "MN-SC-2026-1261522",
   "skill_id": "mn-real-nilemcpserver",
   "skill_name": "nile-mcp-server",
-  "issued_at": "2026-12-06T08:38:46.651Z",
-  "expires_at": "2026-12-13T08:38:46.651Z",
+  "issued_at": "2026-12-13T14:14:21.522Z",
+  "expires_at": "2026-12-20T14:14:21.522Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "211c7263dc490b3e36c72c7c4b12ce52a5cc17cb29f423223178be2e539a20c8",
+  "signature": "896e48627da500ff32073020d055763c06f67b40c86feef17c774e729affdbd2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-nilemcpserver"
 }

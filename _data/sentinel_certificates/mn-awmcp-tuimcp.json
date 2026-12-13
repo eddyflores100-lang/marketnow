@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6301323",
+  "certificate_id": "MN-SC-2026-1239230",
   "skill_id": "mn-awmcp-tuimcp",
   "skill_name": "tui-mcp",
-  "issued_at": "2026-12-06T08:38:21.323Z",
-  "expires_at": "2026-12-13T08:38:21.323Z",
+  "issued_at": "2026-12-13T14:13:59.230Z",
+  "expires_at": "2026-12-20T14:13:59.230Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a3b6c0017ead0ac2d84ea9dedfda344a252f0ebe0a8442bd1751d206db1761d6",
+  "signature": "94d228861bd5028b2a129d3fde8ac84b73c1133053f3d37acdbfcfa1fa3d9553",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-tuimcp"
 }

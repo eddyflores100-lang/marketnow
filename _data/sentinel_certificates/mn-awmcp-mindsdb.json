@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6232667",
+  "certificate_id": "MN-SC-2026-1181675",
   "skill_id": "mn-awmcp-mindsdb",
   "skill_name": "mindsdb",
-  "issued_at": "2026-12-06T08:37:12.667Z",
-  "expires_at": "2026-12-13T08:37:12.667Z",
+  "issued_at": "2026-12-13T14:13:01.675Z",
+  "expires_at": "2026-12-20T14:13:01.675Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2b9535f80351899a0cbaf00f80326ea8ae25f9a886e4466514f9f749323f4a17",
+  "signature": "a75cbd69c2b520b34deef0686448a73a658eb6e6eae4b367fb0b08906445b221",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mindsdb"
 }

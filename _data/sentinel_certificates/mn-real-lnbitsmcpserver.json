@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6425423",
+  "certificate_id": "MN-SC-2026-1353195",
   "skill_id": "mn-real-lnbitsmcpserver",
   "skill_name": "LNbits-MCP-Server",
-  "issued_at": "2026-12-06T08:40:25.423Z",
-  "expires_at": "2026-12-13T08:40:25.423Z",
+  "issued_at": "2026-12-13T14:15:53.195Z",
+  "expires_at": "2026-12-20T14:15:53.195Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9be630ab3a4d7a883de509819ef4623680ee487355d9dd0e52299c638bc7f5e3",
+  "signature": "de4cd0d33a20fee6a5031d17621cc1a6a694dd56bc06f62d5e365e4e11af5285",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-lnbitsmcpserver"
 }

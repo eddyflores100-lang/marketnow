@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6244141",
+  "certificate_id": "MN-SC-2026-1191169",
   "skill_id": "mn-awmcp-svgmakermcp",
   "skill_name": "svgmaker-mcp",
-  "issued_at": "2026-12-06T08:37:24.141Z",
-  "expires_at": "2026-12-13T08:37:24.141Z",
+  "issued_at": "2026-12-13T14:13:11.169Z",
+  "expires_at": "2026-12-20T14:13:11.169Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9698a7ccbcaeaf35135f5ec0fb4c836f33d1e785e916fe10088638bc5d22ee58",
+  "signature": "2a70e9ed8c65a703b760ddafb9ba137c98a10406733af041c93f399023a027d0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-svgmakermcp"
 }

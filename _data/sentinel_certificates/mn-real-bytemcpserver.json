@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6398116",
+  "certificate_id": "MN-SC-2026-1328033",
   "skill_id": "mn-real-bytemcpserver",
   "skill_name": "byte-mcp-server",
-  "issued_at": "2026-12-06T08:39:58.116Z",
-  "expires_at": "2026-12-13T08:39:58.116Z",
+  "issued_at": "2026-12-13T14:15:28.033Z",
+  "expires_at": "2026-12-20T14:15:28.033Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c05dd53a8a3565b6008f1d4d4b329e8fc569fbe12c905c3c44af1350cd77a151",
+  "signature": "830248ed9c4c558562ec4505c21151cc8255a0afe5069b6a8f92af68d63b75e2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-bytemcpserver"
 }

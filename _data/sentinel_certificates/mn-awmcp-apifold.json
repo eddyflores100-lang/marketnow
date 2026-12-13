@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6226470",
+  "certificate_id": "MN-SC-2026-1176146",
   "skill_id": "mn-awmcp-apifold",
   "skill_name": "APIFold",
-  "issued_at": "2026-12-06T08:37:06.470Z",
-  "expires_at": "2026-12-13T08:37:06.470Z",
+  "issued_at": "2026-12-13T14:12:56.146Z",
+  "expires_at": "2026-12-20T14:12:56.146Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2febf1410b481d009105dae70b5643f83e82915c29702484cd5d9900fabf7474",
+  "signature": "45c285fe5a9ec2d8418e00959a365de71be381a0e3793f711be906b06401f3d9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-apifold"
 }

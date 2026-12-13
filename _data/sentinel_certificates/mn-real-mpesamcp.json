@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6410439",
+  "certificate_id": "MN-SC-2026-1339140",
   "skill_id": "mn-real-mpesamcp",
   "skill_name": "mpesa-mcp",
-  "issued_at": "2026-12-06T08:40:10.439Z",
-  "expires_at": "2026-12-13T08:40:10.439Z",
+  "issued_at": "2026-12-13T14:15:39.140Z",
+  "expires_at": "2026-12-20T14:15:39.140Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1dff588c71f2f7c237042ad750b2b96fe0c9226fe42e00ba37509f59129e5085",
+  "signature": "6726bdcb7ea46f0133e4ae57e61cfb959a648bb8dbffe0e723e5f2f0d512d35e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mpesamcp"
 }

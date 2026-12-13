@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6325500",
+  "certificate_id": "MN-SC-2026-1260534",
   "skill_id": "mn-real-pgmnemosynemcp",
   "skill_name": "pg-mnemosyne-mcp",
-  "issued_at": "2026-12-06T08:38:45.500Z",
-  "expires_at": "2026-12-13T08:38:45.500Z",
+  "issued_at": "2026-12-13T14:14:20.534Z",
+  "expires_at": "2026-12-20T14:14:20.534Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "57772a070f2d15a092267485b934ec49795f2dd720be264d8fba9b806a4cb7b6",
+  "signature": "8c0e8ac1f5f3ab45dbd56e5dd0414e6204182358e6ef0eb179b726fb6005c6cc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-pgmnemosynemcp"
 }

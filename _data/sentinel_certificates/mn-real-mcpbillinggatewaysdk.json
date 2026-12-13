@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6336467",
+  "certificate_id": "MN-SC-2026-1270900",
   "skill_id": "mn-real-mcpbillinggatewaysdk",
   "skill_name": "mcp-billing-gateway-sdk",
-  "issued_at": "2026-12-06T08:38:56.467Z",
-  "expires_at": "2026-12-13T08:38:56.467Z",
+  "issued_at": "2026-12-13T14:14:30.900Z",
+  "expires_at": "2026-12-20T14:14:30.900Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f8a9bcc63273755f4c5cfe1490563d907b1e390ddd2fc121866b7fa64d6fc01d",
+  "signature": "63199bf20210ad6a2acea4d2a896c9ed8669a2c42e3ddf4d7b991186e5230cc9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpbillinggatewaysdk"
 }

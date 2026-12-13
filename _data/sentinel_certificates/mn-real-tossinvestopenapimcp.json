@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6438243",
+  "certificate_id": "MN-SC-2026-1364204",
   "skill_id": "mn-real-tossinvestopenapimcp",
   "skill_name": "tossinvest-openapi-mcp",
-  "issued_at": "2026-12-06T08:40:38.243Z",
-  "expires_at": "2026-12-13T08:40:38.243Z",
+  "issued_at": "2026-12-13T14:16:04.204Z",
+  "expires_at": "2026-12-20T14:16:04.204Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "85a8760ecc8a4203d0363ad9ce506939521398a1212f6baed3c4c1e2ba4809c6",
+  "signature": "0b2949f2fc2282e5cb30ee525f9688aec72e17dba8613abfca60009c69734b56",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-tossinvestopenapimcp"
 }

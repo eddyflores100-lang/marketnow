@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6401605",
+  "certificate_id": "MN-SC-2026-1331156",
   "skill_id": "mn-real-solmcp",
   "skill_name": "sol-mcp",
-  "issued_at": "2026-12-06T08:40:01.605Z",
-  "expires_at": "2026-12-13T08:40:01.605Z",
+  "issued_at": "2026-12-13T14:15:31.156Z",
+  "expires_at": "2026-12-20T14:15:31.156Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "33b964fe8c0693eb94e1ecc8d0763ef060784106669e3f27f739863b262a34c5",
+  "signature": "b580124a651e00d40520e1bff1fd420827dfcd67f9c44d58183ed646e804f4e6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-solmcp"
 }

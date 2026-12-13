@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6284747",
+  "certificate_id": "MN-SC-2026-1224506",
   "skill_id": "mn-awmcp-vmwarestorage",
   "skill_name": "VMware-Storage",
-  "issued_at": "2026-12-06T08:38:04.747Z",
-  "expires_at": "2026-12-13T08:38:04.747Z",
+  "issued_at": "2026-12-13T14:13:44.506Z",
+  "expires_at": "2026-12-20T14:13:44.506Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0ad4c6972bd836f87e19009eb63337dcdb26ed3434c6d6351ba34ed1536f331a",
+  "signature": "4ece59bb48dc83213cc8efeb8a14f1a8fbc5afc78d5441dcd8a3e701b4fcc953",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-vmwarestorage"
 }

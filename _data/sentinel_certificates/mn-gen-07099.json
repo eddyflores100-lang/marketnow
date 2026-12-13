@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6173631",
+  "certificate_id": "MN-SC-2026-1127259",
   "skill_id": "mn-gen-07099",
   "skill_name": "mcp-monitor",
-  "issued_at": "2026-12-06T08:36:13.631Z",
-  "expires_at": "2026-12-13T08:36:13.631Z",
+  "issued_at": "2026-12-13T14:12:07.259Z",
+  "expires_at": "2026-12-20T14:12:07.259Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "185b86b4b1b220e89f3aa59c86228e9d426c2e98be7ed6ddbd802011ec389ab0",
+  "signature": "2cc0d5db3489c8019ab97e4cb171e0b4616168daad78d8c9a913eb20ffd33f5f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07099"
 }

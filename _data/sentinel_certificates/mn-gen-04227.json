@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6147060",
+  "certificate_id": "MN-SC-2026-1106712",
   "skill_id": "mn-gen-04227",
   "skill_name": "frihet-mcp",
-  "issued_at": "2026-12-06T08:35:47.060Z",
-  "expires_at": "2026-12-13T08:35:47.060Z",
+  "issued_at": "2026-12-13T14:11:46.712Z",
+  "expires_at": "2026-12-20T14:11:46.712Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "203b83c3922d50c1e8209626248b14b747146ab82eb1102dfbd902b2ab784625",
+  "signature": "cc7f3f837f6836b13257ffc0de3c2bd60be878e81fbc975a2085281f99705b45",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04227"
 }

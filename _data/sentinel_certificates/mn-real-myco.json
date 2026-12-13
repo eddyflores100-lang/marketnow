@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6448726",
+  "certificate_id": "MN-SC-2026-1374168",
   "skill_id": "mn-real-myco",
   "skill_name": "Myco",
-  "issued_at": "2026-12-06T08:40:48.726Z",
-  "expires_at": "2026-12-13T08:40:48.726Z",
+  "issued_at": "2026-12-13T14:16:14.169Z",
+  "expires_at": "2026-12-20T14:16:14.169Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7a5dc82e8f34d9c63838111d9ccb9107b59ed4bac762d785d92dbd6d829f38c3",
+  "signature": "23eff362e79e8f82e5107237a8dc1bbb467b3ee7c94825bac4ca37e4fbf654bc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-myco"
 }

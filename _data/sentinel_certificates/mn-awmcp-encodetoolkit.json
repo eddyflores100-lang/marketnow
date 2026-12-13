@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6250888",
+  "certificate_id": "MN-SC-2026-1197454",
   "skill_id": "mn-awmcp-encodetoolkit",
   "skill_name": "encode-toolkit",
-  "issued_at": "2026-12-06T08:37:30.888Z",
-  "expires_at": "2026-12-13T08:37:30.888Z",
+  "issued_at": "2026-12-13T14:13:17.454Z",
+  "expires_at": "2026-12-20T14:13:17.454Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "620b001b209bc3d4a559ea071390861ac3961bd9cbd928e9521cc30be5eb46da",
+  "signature": "0d6059d2902d5f4fd69df32b90e33c0bef101ff2a1f43ba8ab91e806e298ec7b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-encodetoolkit"
 }
