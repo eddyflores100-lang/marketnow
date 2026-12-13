@@ -1,2263 +1,19 @@
 {
   "schema": "marketnow-discovery-queue/1.0",
-  "generated_at": "2026-12-12T17:09:26.208Z",
+  "generated_at": "2026-12-13T13:45:29.152Z",
   "mode": "queue — review before import",
-  "note": "Candidatos descubiertos (awesome-mcp + GitHub Search + mcpservers.org sitemaps + Smithery registry + npm search, L1.7 pre-filtrado). Glama: bloqueado (render client-side, sin API pública). La importación al catálogo es deliberada (flujo dev): exige actualizar la constelación de conteos (skills-lite, free-skills, stats-base.discovery, catalog-meta, mcp.json, ai-plugin.json, landing) y regenerar certification.json para no recrear el drift F-02. Consumir con scripts/auto-discover-mcp.mjs --import + sync de conteos.",
+  "note": "Candidatos descubiertos (awesome-mcp + GitHub Search, L1.7 pre-filtrado). La importación al catálogo es deliberada (flujo dev): exige actualizar la constelación de conteos (skills-lite, free-skills, stats-base.discovery, catalog-meta, mcp.json, ai-plugin.json, landing) y regenerar certification.json para no recrear el drift F-02. Consumir con scripts/auto-discover-mcp.mjs --import + sync de conteos.",
   "stats": {
-    "discovered_mcpservers_org": 15144,
-    "discovered_smithery": 500,
-    "discovered_npm": 1520,
-    "cross_validated": 8,
-    "already_in_catalog": 4131,
-    "already_in_queue": 572,
-    "enriched_github": 2016,
-    "enrichment_backlog": 8042,
-    "npm_enriched": 304,
-    "smithery_only": 0,
-    "l17_blocked": 0,
-    "queued_new": 0,
-    "queued_total": 2000,
-    "glama": "blocked — client-side rendering, no public API (documented)"
+    "discovered_awesome": 5074,
+    "discovered_github": 777,
+    "already_in_catalog": 4117,
+    "imported": 1542,
+    "replaced": 0,
+    "marked_synthetic": 0,
+    "total_before": 71198,
+    "total_after": 72740
   },
   "entries": [
-    {
-      "repo": "https://github.com/contentforge-press/hiring-change-intelligence",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-hiringchangeintellig",
-        "name": "hiring-change-intelligence",
-        "slug": "real-hiring-change-intelligence",
-        "description": "Track public job boards (Greenhouse/Lever/Ashby): hiring growth signals over MCP, paid in USDC via x402",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "javascript",
-          "contentforge-press",
-          "ai-agents",
-          "base",
-          "change-detection",
-          "mcp",
-          "mcp-server"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "NOASSERTION",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y hiring-change-intelligence || git clone https://github.com/contentforge-press/hiring-change-intelligence",
-        "author": "contentforge-press",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y hiring-change-intelligence || git clone https://github.com/contentforge-press/hiring-change-intelligence",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-hiring-change-intelligence', { ... })",
-          "system_prompt": "# hiring-change-intelligence\n\n## Source\nhttps://github.com/contentforge-press/hiring-change-intelligence\n\n## Description\nTrack public job boards (Greenhouse/Lever/Ashby): hiring growth signals over MCP, paid in USDC via x402\n\n## Stars\n0\n\n## Language\nJavaScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:03.511Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/contentforge-press/hiring-change-intelligence",
-          "note": "Real MCP server. 0 stars. Language: JavaScript. Last push: 2026-10-01T18:14:22Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "JavaScript",
-          "last_push": "2026-10-01T18:14:22Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:03.511Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-hiringchangeintellig"
-    },
-    {
-      "repo": "https://github.com/contentforge-press/shopify-change-intelligence",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-shopifychangeintelli",
-        "name": "shopify-change-intelligence",
-        "slug": "real-shopify-change-intelligence",
-        "description": "Zero-dependency Cloudflare Worker + native x402 USDC payments. Free store snapshot, paid change intelligence.",
-        "category": "Finance",
-        "tags": [
-          "mcp",
-          "real",
-          "javascript",
-          "contentforge-press",
-          "ai-agents",
-          "base",
-          "change-detection",
-          "mcp",
-          "mcp-server"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y shopify-change-intelligence || git clone https://github.com/contentforge-press/shopify-change-intelligence",
-        "author": "contentforge-press",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y shopify-change-intelligence || git clone https://github.com/contentforge-press/shopify-change-intelligence",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-shopify-change-intelligence', { ... })",
-          "system_prompt": "# shopify-change-intelligence\n\n## Source\nhttps://github.com/contentforge-press/shopify-change-intelligence\n\n## Description\nZero-dependency Cloudflare Worker + native x402 USDC payments. Free store snapshot, paid change intelligence.\n\n## Stars\n0\n\n## Language\nJavaScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:03.511Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/contentforge-press/shopify-change-intelligence",
-          "note": "Real MCP server. 0 stars. Language: JavaScript. Last push: 2026-10-01T18:13:12Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "JavaScript",
-          "last_push": "2026-10-01T18:13:12Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:03.511Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-shopifychangeintelli"
-    },
-    {
-      "repo": "https://github.com/ContentWriterco/Compabase-MCP",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-compabasemcp",
-        "name": "Compabase-MCP",
-        "slug": "real-compabase-mcp",
-        "description": "Polish Companies MCP Server — 3M+ entities from KRS and CEIDG, financials, people, and public registries for Claude, Cursor, and AI agents.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "unknown",
-          "contentwriterco"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y Compabase-MCP || git clone https://github.com/ContentWriterco/Compabase-MCP",
-        "author": "ContentWriterco",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y Compabase-MCP || git clone https://github.com/ContentWriterco/Compabase-MCP",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-compabase-mcp', { ... })",
-          "system_prompt": "# Compabase-MCP\n\n## Source\nhttps://github.com/ContentWriterco/Compabase-MCP\n\n## Description\nPolish Companies MCP Server — 3M+ entities from KRS and CEIDG, financials, people, and public registries for Claude, Cursor, and AI agents.\n\n## Stars\n0\n\n## Language\nUnknown\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:03.511Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/ContentWriterco/Compabase-MCP",
-          "note": "Real MCP server. 0 stars. Language: Unknown. Last push: 2026-09-09T10:29:36Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "Unknown",
-          "last_push": "2026-09-09T10:29:36Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:03.511Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-compabasemcp"
-    },
-    {
-      "repo": "https://github.com/contextkits/clinical-trial-eligibility",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-clinicaltrialeligibi",
-        "name": "clinical-trial-eligibility",
-        "slug": "real-clinical-trial-eligibility",
-        "description": "MCP server for matching patients to clinical trials based on eligibility criteria",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "python",
-          "contextkits"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "uvx clinical-trial-eligibility || pip install clinical-trial-eligibility",
-        "author": "contextkits",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "uvx clinical-trial-eligibility || pip install clinical-trial-eligibility",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-clinical-trial-eligibility', { ... })",
-          "system_prompt": "# clinical-trial-eligibility\n\n## Source\nhttps://github.com/contextkits/clinical-trial-eligibility\n\n## Description\nMCP server for matching patients to clinical trials based on eligibility criteria\n\n## Stars\n0\n\n## Language\nPython\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:03.511Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/contextkits/clinical-trial-eligibility",
-          "note": "Real MCP server. 0 stars. Language: Python. Last push: 2026-02-10T23:03:29Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "Python",
-          "last_push": "2026-02-10T23:03:29Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:03.511Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-clinicaltrialeligibi"
-    },
-    {
-      "repo": "https://github.com/contextkits/ferc-compliance-codes",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-ferccompliancecodes",
-        "name": "ferc-compliance-codes",
-        "slug": "real-ferc-compliance-codes",
-        "description": "The Industry Standard MCP Server for Federal Energy Regulatory Commission (FERC) compliance. Provides AI agents with structured access to 18 CFR regulations, EQR filing codes, and reliability standards.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "python",
-          "contextkits"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "NOASSERTION",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "uvx ferc-compliance-codes || pip install ferc-compliance-codes",
-        "author": "contextkits",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "uvx ferc-compliance-codes || pip install ferc-compliance-codes",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-ferc-compliance-codes', { ... })",
-          "system_prompt": "# ferc-compliance-codes\n\n## Source\nhttps://github.com/contextkits/ferc-compliance-codes\n\n## Description\nThe Industry Standard MCP Server for Federal Energy Regulatory Commission (FERC) compliance. Provides AI agents with structured access to 18 CFR regulations, EQR filing codes, and reliability standards.\n\n## Stars\n0\n\n## Language\nPython\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:03.511Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/contextkits/ferc-compliance-codes",
-          "note": "Real MCP server. 0 stars. Language: Python. Last push: 2026-02-10T21:56:47Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "Python",
-          "last_push": "2026-02-10T21:56:47Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:03.511Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-ferccompliancecodes"
-    },
-    {
-      "repo": "https://github.com/contextkits/icd10-cpt-crosswalk",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-icd10cptcrosswalk",
-        "name": "icd10-cpt-crosswalk",
-        "slug": "real-icd10-cpt-crosswalk",
-        "description": "icd10-cpt-crosswalk",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "python",
-          "contextkits"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "uvx icd10-cpt-crosswalk || pip install icd10-cpt-crosswalk",
-        "author": "contextkits",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "uvx icd10-cpt-crosswalk || pip install icd10-cpt-crosswalk",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-icd10-cpt-crosswalk', { ... })",
-          "system_prompt": "# icd10-cpt-crosswalk\n\n## Source\nhttps://github.com/contextkits/icd10-cpt-crosswalk\n\n## Description\nicd10-cpt-crosswalk\n\n## Stars\n0\n\n## Language\nPython\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:03.511Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/contextkits/icd10-cpt-crosswalk",
-          "note": "Real MCP server. 0 stars. Language: Python. Last push: 2026-02-10T21:56:15Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "Python",
-          "last_push": "2026-02-10T21:56:15Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:03.511Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-icd10cptcrosswalk"
-    },
-    {
-      "repo": "https://github.com/corewebvitals/coredash-mcp",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-coredashmcp",
-        "name": "coredash-mcp",
-        "slug": "real-coredash-mcp",
-        "description": "Real User Monitoring for Core Web Vitals. MCP server connector for CoreDash.",
-        "category": "Monitoring",
-        "tags": [
-          "mcp",
-          "real",
-          "unknown",
-          "corewebvitals",
-          "core-web-vitals",
-          "mcp",
-          "mcp-server",
-          "model-context-protocol",
-          "performance-monitoring"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y coredash-mcp || git clone https://github.com/corewebvitals/coredash-mcp",
-        "author": "corewebvitals",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y coredash-mcp || git clone https://github.com/corewebvitals/coredash-mcp",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-coredash-mcp', { ... })",
-          "system_prompt": "# coredash-mcp\n\n## Source\nhttps://github.com/corewebvitals/coredash-mcp\n\n## Description\nReal User Monitoring for Core Web Vitals. MCP server connector for CoreDash.\n\n## Stars\n0\n\n## Language\nUnknown\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:04.472Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/corewebvitals/coredash-mcp",
-          "note": "Real MCP server. 0 stars. Language: Unknown. Last push: 2026-06-18T17:33:03Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "Unknown",
-          "last_push": "2026-06-18T17:33:03Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:04.472Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-coredashmcp"
-    },
-    {
-      "repo": "https://github.com/coreymhudson/mcp-sequence-simulation",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-mcpsequencesimulatio",
-        "name": "mcp-sequence-simulation",
-        "slug": "real-mcp-sequence-simulation",
-        "description": " Sequence Simulation Interaction MCP Server ",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "typescript",
-          "coreymhudson"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "BSD-2-Clause",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y mcp-sequence-simulation || git clone https://github.com/coreymhudson/mcp-sequence-simulation",
-        "author": "coreymhudson",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y mcp-sequence-simulation || git clone https://github.com/coreymhudson/mcp-sequence-simulation",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-mcp-sequence-simulation', { ... })",
-          "system_prompt": "# mcp-sequence-simulation\n\n## Source\nhttps://github.com/coreymhudson/mcp-sequence-simulation\n\n## Description\n Sequence Simulation Interaction MCP Server \n\n## Stars\n0\n\n## Language\nTypeScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:04.472Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/coreymhudson/mcp-sequence-simulation",
-          "note": "Real MCP server. 0 stars. Language: TypeScript. Last push: 2025-06-17T19:22:13Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "TypeScript",
-          "last_push": "2025-06-17T19:22:13Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:04.472Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-mcpsequencesimulatio"
-    },
-    {
-      "repo": "https://github.com/coservices-ee/airfreightprice-mcp",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-airfreightpricemcp",
-        "name": "airfreightprice-mcp",
-        "slug": "real-airfreightprice-mcp",
-        "description": "Public MCP server for air cargo routes, airports, carriers and dated rate reference. 10 tools, 11 languages, no API key, quote requests enabled.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "unknown",
-          "coservices-ee",
-          "ai-agents",
-          "air-cargo",
-          "air-freight",
-          "freight-api",
-          "logistics"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See repo",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y airfreightprice-mcp || git clone https://github.com/coservices-ee/airfreightprice-mcp",
-        "author": "coservices-ee",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y airfreightprice-mcp || git clone https://github.com/coservices-ee/airfreightprice-mcp",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-airfreightprice-mcp', { ... })",
-          "system_prompt": "# airfreightprice-mcp\n\n## Source\nhttps://github.com/coservices-ee/airfreightprice-mcp\n\n## Description\nPublic MCP server for air cargo routes, airports, carriers and dated rate reference. 10 tools, 11 languages, no API key, quote requests enabled.\n\n## Stars\n0\n\n## Language\nUnknown\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:04.472Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/coservices-ee/airfreightprice-mcp",
-          "note": "Real MCP server. 0 stars. Language: Unknown. Last push: 2026-09-22T09:17:31Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "Unknown",
-          "last_push": "2026-09-22T09:17:31Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:04.472Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-airfreightpricemcp"
-    },
-    {
-      "repo": "https://github.com/CosVoice/cosvoice-mcp",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-cosvoicemcp",
-        "name": "cosvoice-mcp",
-        "slug": "real-cosvoice-mcp",
-        "description": "A phone number for your Chief of Staff. Hosted MCP server for Grok Bot, Claude, ChatGPT, and Cursor: OAuth by URL, calls in and out, its own email.",
-        "category": "Security",
-        "tags": [
-          "mcp",
-          "real",
-          "unknown",
-          "cosvoice",
-          "ai-agent",
-          "chatgpt",
-          "chief-of-staff",
-          "claude",
-          "cursor"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y cosvoice-mcp || git clone https://github.com/CosVoice/cosvoice-mcp",
-        "author": "CosVoice",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y cosvoice-mcp || git clone https://github.com/CosVoice/cosvoice-mcp",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-cosvoice-mcp', { ... })",
-          "system_prompt": "# cosvoice-mcp\n\n## Source\nhttps://github.com/CosVoice/cosvoice-mcp\n\n## Description\nA phone number for your Chief of Staff. Hosted MCP server for Grok Bot, Claude, ChatGPT, and Cursor: OAuth by URL, calls in and out, its own email.\n\n## Stars\n0\n\n## Language\nUnknown\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:04.472Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/CosVoice/cosvoice-mcp",
-          "note": "Real MCP server. 0 stars. Language: Unknown. Last push: 2026-09-11T15:30:32Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "Unknown",
-          "last_push": "2026-09-11T15:30:32Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:04.472Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-cosvoicemcp"
-    },
-    {
-      "repo": "https://github.com/coti-io/coti-mcp",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-cotimcp",
-        "name": "coti-mcp",
-        "slug": "real-coti-mcp",
-        "description": "MCP server from coti-io/coti-mcp",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "typescript",
-          "coti-io"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y coti-mcp || git clone https://github.com/coti-io/coti-mcp",
-        "author": "coti-io",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y coti-mcp || git clone https://github.com/coti-io/coti-mcp",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-coti-mcp', { ... })",
-          "system_prompt": "# coti-mcp\n\n## Source\nhttps://github.com/coti-io/coti-mcp\n\n## Description\n(no description)\n\n## Stars\n0\n\n## Language\nTypeScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:05.458Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/coti-io/coti-mcp",
-          "note": "Real MCP server. 0 stars. Language: TypeScript. Last push: 2026-01-18T09:00:27Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "TypeScript",
-          "last_push": "2026-01-18T09:00:27Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:05.458Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-cotimcp"
-    },
-    {
-      "repo": "https://github.com/cozy-corner/fish-mcp-server",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-fishmcpserver",
-        "name": "fish-mcp-server",
-        "slug": "real-fish-mcp-server",
-        "description": "MCP Server for fish information search using FishBase API and SQLite FTS5",
-        "category": "Data",
-        "tags": [
-          "mcp",
-          "real",
-          "typescript",
-          "cozy-corner"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See repo",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y fish-mcp-server || git clone https://github.com/cozy-corner/fish-mcp-server",
-        "author": "cozy-corner",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y fish-mcp-server || git clone https://github.com/cozy-corner/fish-mcp-server",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-fish-mcp-server', { ... })",
-          "system_prompt": "# fish-mcp-server\n\n## Source\nhttps://github.com/cozy-corner/fish-mcp-server\n\n## Description\nMCP Server for fish information search using FishBase API and SQLite FTS5\n\n## Stars\n0\n\n## Language\nTypeScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:05.458Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/cozy-corner/fish-mcp-server",
-          "note": "Real MCP server. 0 stars. Language: TypeScript. Last push: 2025-06-25T21:38:28Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "TypeScript",
-          "last_push": "2025-06-25T21:38:28Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:05.458Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-fishmcpserver"
-    },
-    {
-      "repo": "https://github.com/cracked-ai-org/agent-skills",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-agentskills2",
-        "name": "agent-skills",
-        "slug": "real-agent-skills",
-        "description": "Agent skills for Cracked: one API key for 60,000+ tools",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "unknown",
-          "cracked-ai-org"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y agent-skills || git clone https://github.com/cracked-ai-org/agent-skills",
-        "author": "cracked-ai-org",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y agent-skills || git clone https://github.com/cracked-ai-org/agent-skills",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-agent-skills', { ... })",
-          "system_prompt": "# agent-skills\n\n## Source\nhttps://github.com/cracked-ai-org/agent-skills\n\n## Description\nAgent skills for Cracked: one API key for 60,000+ tools\n\n## Stars\n0\n\n## Language\nUnknown\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:05.458Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/cracked-ai-org/agent-skills",
-          "note": "Real MCP server. 0 stars. Language: Unknown. Last push: 2026-09-02T22:24:34Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "Unknown",
-          "last_push": "2026-09-02T22:24:34Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:05.458Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-agentskills2"
-    },
-    {
-      "repo": "https://github.com/Crackx17/dokutrak-mcp",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-dokutrakmcp",
-        "name": "dokutrak-mcp",
-        "slug": "real-dokutrak-mcp",
-        "description": "Open MCP connector for DokuTrak: let your agent chase your clients' documents. Create, track, chase and collect Document Requests from Claude. npx -y dokutrak-mcp",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "typescript",
-          "crackx17",
-          "claude",
-          "document-collection",
-          "mcp",
-          "mcp-server",
-          "model-context-protocol"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y dokutrak-mcp || git clone https://github.com/Crackx17/dokutrak-mcp",
-        "author": "Crackx17",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y dokutrak-mcp || git clone https://github.com/Crackx17/dokutrak-mcp",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-dokutrak-mcp', { ... })",
-          "system_prompt": "# dokutrak-mcp\n\n## Source\nhttps://github.com/Crackx17/dokutrak-mcp\n\n## Description\nOpen MCP connector for DokuTrak: let your agent chase your clients' documents. Create, track, chase and collect Document Requests from Claude. npx -y dokutrak-mcp\n\n## Stars\n0\n\n## Language\nTypeScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:05.458Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/Crackx17/dokutrak-mcp",
-          "note": "Real MCP server. 0 stars. Language: TypeScript. Last push: 2026-09-29T22:44:02Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "TypeScript",
-          "last_push": "2026-09-29T22:44:02Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:05.458Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-dokutrakmcp"
-    },
-    {
-      "repo": "https://github.com/DrillerDB/drillerdb-mcp",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-drillerdbmcp",
-        "name": "drillerdb-mcp",
-        "slug": "real-drillerdb-mcp",
-        "description": "Remote MCP server for DrillerDB - query and act on drilling projects, customers, invoices, crews, schedules, and well logs from Claude and any MCP client. Hosted at https://mcp.drillerdb.com",
-        "category": "Security",
-        "tags": [
-          "mcp",
-          "real",
-          "unknown",
-          "drillerdb",
-          "ai-tools",
-          "anthropic",
-          "claude",
-          "construction-tech",
-          "drilling"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y drillerdb-mcp || git clone https://github.com/DrillerDB/drillerdb-mcp",
-        "author": "DrillerDB",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y drillerdb-mcp || git clone https://github.com/DrillerDB/drillerdb-mcp",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-drillerdb-mcp', { ... })",
-          "system_prompt": "# drillerdb-mcp\n\n## Source\nhttps://github.com/DrillerDB/drillerdb-mcp\n\n## Description\nRemote MCP server for DrillerDB - query and act on drilling projects, customers, invoices, crews, schedules, and well logs from Claude and any MCP client. Hosted at https://mcp.drillerdb.com\n\n## Stars\n0\n\n## Language\nUnknown\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:05.458Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/DrillerDB/drillerdb-mcp",
-          "note": "Real MCP server. 0 stars. Language: Unknown. Last push: 2026-08-28T18:18:27Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "Unknown",
-          "last_push": "2026-08-28T18:18:27Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:05.458Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-drillerdbmcp"
-    },
-    {
-      "repo": "https://github.com/crashedfox/cosmik-mcp",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-cosmikmcp",
-        "name": "cosmik-mcp",
-        "slug": "real-cosmik-mcp",
-        "description": "Live space data for AI agents — remote MCP server: rocket launches, ISS passes, launch news. No auth. https://gocosmik.com/api/mcp",
-        "category": "Web APIs",
-        "tags": [
-          "mcp",
-          "real",
-          "javascript",
-          "crashedfox"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y cosmik-mcp || git clone https://github.com/crashedfox/cosmik-mcp",
-        "author": "crashedfox",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y cosmik-mcp || git clone https://github.com/crashedfox/cosmik-mcp",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-cosmik-mcp', { ... })",
-          "system_prompt": "# cosmik-mcp\n\n## Source\nhttps://github.com/crashedfox/cosmik-mcp\n\n## Description\nLive space data for AI agents — remote MCP server: rocket launches, ISS passes, launch news. No auth. https://gocosmik.com/api/mcp\n\n## Stars\n0\n\n## Language\nJavaScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:05.458Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/crashedfox/cosmik-mcp",
-          "note": "Real MCP server. 0 stars. Language: JavaScript. Last push: 2026-07-24T07:44:25Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "JavaScript",
-          "last_push": "2026-07-24T07:44:25Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:05.458Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-cosmikmcp"
-    },
-    {
-      "repo": "https://github.com/crazyrabbitLTC/mcp-snapshot-server",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-mcpsnapshotserver",
-        "name": "mcp-snapshot-server",
-        "slug": "real-mcp-snapshot-server",
-        "description": "A MCP server for Snapshot",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "typescript",
-          "crazyrabbitltc"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y mcp-snapshot-server || git clone https://github.com/crazyrabbitLTC/mcp-snapshot-server",
-        "author": "crazyrabbitLTC",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y mcp-snapshot-server || git clone https://github.com/crazyrabbitLTC/mcp-snapshot-server",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-mcp-snapshot-server', { ... })",
-          "system_prompt": "# mcp-snapshot-server\n\n## Source\nhttps://github.com/crazyrabbitLTC/mcp-snapshot-server\n\n## Description\nA MCP server for Snapshot\n\n## Stars\n0\n\n## Language\nTypeScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:05.458Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/crazyrabbitLTC/mcp-snapshot-server",
-          "note": "Real MCP server. 0 stars. Language: TypeScript. Last push: 2025-02-07T21:00:34Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "TypeScript",
-          "last_push": "2025-02-07T21:00:34Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:05.458Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-mcpsnapshotserver"
-    },
-    {
-      "repo": "https://github.com/creatuluw/tpl.mcp-server",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-tplmcpserver",
-        "name": "tpl.mcp-server",
-        "slug": "real-tpl-mcp-server",
-        "description": "MCP server from creatuluw/tpl.mcp-server",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "javascript",
-          "creatuluw"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See repo",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y tpl.mcp-server || git clone https://github.com/creatuluw/tpl.mcp-server",
-        "author": "creatuluw",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y tpl.mcp-server || git clone https://github.com/creatuluw/tpl.mcp-server",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-tpl-mcp-server', { ... })",
-          "system_prompt": "# tpl.mcp-server\n\n## Source\nhttps://github.com/creatuluw/tpl.mcp-server\n\n## Description\n(no description)\n\n## Stars\n0\n\n## Language\nJavaScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.423Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/creatuluw/tpl.mcp-server",
-          "note": "Real MCP server. 0 stars. Language: JavaScript. Last push: 2025-06-28T18:55:46Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "JavaScript",
-          "last_push": "2025-06-28T18:55:46Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.423Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-tplmcpserver"
-    },
-    {
-      "repo": "https://github.com/Creed-Space/creedspace-mcp-server",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-creedspacemcpserver",
-        "name": "creedspace-mcp-server",
-        "slug": "real-creedspace-mcp-server",
-        "description": "Constitutional-AI safety guardrails for any LLM — MCP server (npm: @creedspace/mcp-server, registry: io.github.Creed-Space/creedspace-mcp-server).",
-        "category": "Version Control",
-        "tags": [
-          "mcp",
-          "real",
-          "typescript",
-          "creed-space",
-          "ai-safety",
-          "claude",
-          "constitutional-ai",
-          "creed-space",
-          "guardrails"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y creedspace-mcp-server || git clone https://github.com/Creed-Space/creedspace-mcp-server",
-        "author": "Creed-Space",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y creedspace-mcp-server || git clone https://github.com/Creed-Space/creedspace-mcp-server",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-creedspace-mcp-server', { ... })",
-          "system_prompt": "# creedspace-mcp-server\n\n## Source\nhttps://github.com/Creed-Space/creedspace-mcp-server\n\n## Description\nConstitutional-AI safety guardrails for any LLM — MCP server (npm: @creedspace/mcp-server, registry: io.github.Creed-Space/creedspace-mcp-server).\n\n## Stars\n0\n\n## Language\nTypeScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.423Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/Creed-Space/creedspace-mcp-server",
-          "note": "Real MCP server. 0 stars. Language: TypeScript. Last push: 2026-08-06T20:31:49Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "TypeScript",
-          "last_push": "2026-08-06T20:31:49Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.423Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-creedspacemcpserver"
-    },
-    {
-      "repo": "https://github.com/creis-ai/creis-data-mcp",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-creisdatamcp",
-        "name": "creis-data-mcp",
-        "slug": "real-creis-data-mcp",
-        "description": "MCP server from creis-ai/creis-data-mcp",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "unknown",
-          "creis-ai"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See repo",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y creis-data-mcp || git clone https://github.com/creis-ai/creis-data-mcp",
-        "author": "creis-ai",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y creis-data-mcp || git clone https://github.com/creis-ai/creis-data-mcp",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-creis-data-mcp', { ... })",
-          "system_prompt": "# creis-data-mcp\n\n## Source\nhttps://github.com/creis-ai/creis-data-mcp\n\n## Description\n(no description)\n\n## Stars\n0\n\n## Language\nUnknown\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.423Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/creis-ai/creis-data-mcp",
-          "note": "Real MCP server. 0 stars. Language: Unknown. Last push: 2026-07-01T03:34:03Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "Unknown",
-          "last_push": "2026-07-01T03:34:03Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.423Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-creisdatamcp"
-    },
-    {
-      "repo": "https://github.com/Crindo2/gth-mcp-server",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-gthmcpserver",
-        "name": "gth-mcp-server",
-        "slug": "real-gth-mcp-server",
-        "description": "Find US addiction and mental health treatment facilities. 11,271 SAMHSA-verified. Filter by state, treatment type, and insurance.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "javascript",
-          "crindo2"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y gth-mcp-server || git clone https://github.com/Crindo2/gth-mcp-server",
-        "author": "Crindo2",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y gth-mcp-server || git clone https://github.com/Crindo2/gth-mcp-server",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-gth-mcp-server', { ... })",
-          "system_prompt": "# gth-mcp-server\n\n## Source\nhttps://github.com/Crindo2/gth-mcp-server\n\n## Description\nFind US addiction and mental health treatment facilities. 11,271 SAMHSA-verified. Filter by state, treatment type, and insurance.\n\n## Stars\n0\n\n## Language\nJavaScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.423Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/Crindo2/gth-mcp-server",
-          "note": "Real MCP server. 0 stars. Language: JavaScript. Last push: 2026-09-01T08:40:50Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "JavaScript",
-          "last_push": "2026-09-01T08:40:50Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.423Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-gthmcpserver"
-    },
-    {
-      "repo": "https://github.com/CristinaFores/design-context-bridge",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-designcontextbridge",
-        "name": "design-context-bridge",
-        "slug": "real-design-context-bridge",
-        "description": "Client-agnostic MCP server that exposes live Figma design context to any AI agent supporting the Model Context Protocol",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "real",
-          "typescript",
-          "cristinafores"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y design-context-bridge || git clone https://github.com/CristinaFores/design-context-bridge",
-        "author": "CristinaFores",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y design-context-bridge || git clone https://github.com/CristinaFores/design-context-bridge",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-design-context-bridge', { ... })",
-          "system_prompt": "# design-context-bridge\n\n## Source\nhttps://github.com/CristinaFores/design-context-bridge\n\n## Description\nClient-agnostic MCP server that exposes live Figma design context to any AI agent supporting the Model Context Protocol\n\n## Stars\n0\n\n## Language\nTypeScript\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.423Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/CristinaFores/design-context-bridge",
-          "note": "Real MCP server. 0 stars. Language: TypeScript. Last push: 2026-09-28T19:06:05Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "TypeScript",
-          "last_push": "2026-09-28T19:06:05Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.423Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-designcontextbridge"
-    },
-    {
-      "repo": "https://github.com/crossi-dev/velora-mcp",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-real-veloramcp",
-        "name": "velora-mcp",
-        "slug": "real-velora-mcp",
-        "description": "An MCP server that executes real AFIP/ARCA electronic invoicing for Argentina — plus MercadoPago, logistics, catalog and WhatsApp tools for AI agents.",
-        "category": "Communication",
-        "tags": [
-          "mcp",
-          "real",
-          "unknown",
-          "crossi-dev",
-          "afip",
-          "agentic-commerce",
-          "arca",
-          "argentina",
-          "electronic-invoicing"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "MIT",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y velora-mcp || git clone https://github.com/crossi-dev/velora-mcp",
-        "author": "crossi-dev",
-        "version": "1.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y velora-mcp || git clone https://github.com/crossi-dev/velora-mcp",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('real-velora-mcp', { ... })",
-          "system_prompt": "# velora-mcp\n\n## Source\nhttps://github.com/crossi-dev/velora-mcp\n\n## Description\nAn MCP server that executes real AFIP/ARCA electronic invoicing for Argentina — plus MercadoPago, logistics, catalog and WhatsApp tools for AI agents.\n\n## Stars\n0\n\n## Language\nUnknown\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": false,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.423Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "github",
-          "url": "https://github.com/crossi-dev/velora-mcp",
-          "note": "Real MCP server. 0 stars. Language: Unknown. Last push: 2026-08-07T12:53:46Z. Discovered via external directory discovery (mcpservers.org).",
-          "stars": 0,
-          "language": "Unknown",
-          "last_push": "2026-08-07T12:53:46Z"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.423Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "mcpservers.org"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-real-veloramcp"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/express",
-      "npm": "express",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-express",
-        "name": "express",
-        "slug": "npme-express",
-        "description": "Fast, unopinionated, minimalist web framework",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "jonchurch"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y express",
-        "author": "jonchurch",
-        "version": "5.2.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y express",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-express', { ... })",
-          "system_prompt": "# express\n\n## Source\nhttps://www.npmjs.com/package/express\n\n## Description\nFast, unopinionated, minimalist web framework\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.624Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/express",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 561397501.",
-          "downloads": 561397501,
-          "repo_url": "git+https://github.com/expressjs/express.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.624Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-express"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/playwright",
-      "npm": "playwright",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-playwright",
-        "name": "playwright",
-        "slug": "npme-playwright",
-        "description": "A high-level API to automate web browsers",
-        "category": "Browser Automation",
-        "tags": [
-          "mcp",
-          "npm",
-          "GitHub Actions"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y playwright",
-        "author": "GitHub Actions",
-        "version": "1.63.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y playwright",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-playwright', { ... })",
-          "system_prompt": "# playwright\n\n## Source\nhttps://www.npmjs.com/package/playwright\n\n## Description\nA high-level API to automate web browsers\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.624Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/playwright",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 400911484.",
-          "downloads": 400911484,
-          "repo_url": "git+https://github.com/microsoft/playwright.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.624Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-playwright"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@tanstack/react-query",
-      "npm": "@tanstack/react-query",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-tanstackreactquery",
-        "name": "@tanstack/react-query",
-        "slug": "npme-tanstack-react-query",
-        "description": "Hooks for managing, caching and syncing asynchronous and remote data in React",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "tanstack"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @tanstack/react-query",
-        "author": "GitHub Actions",
-        "version": "5.104.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @tanstack/react-query",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-tanstack-react-query', { ... })",
-          "system_prompt": "# @tanstack/react-query\n\n## Source\nhttps://www.npmjs.com/package/@tanstack/react-query\n\n## Description\nHooks for managing, caching and syncing asynchronous and remote data in React\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.624Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@tanstack/react-query",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 268930492.",
-          "downloads": 268930492,
-          "repo_url": "git+https://github.com/TanStack/query.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.624Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-tanstackreactquery"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@playwright/test",
-      "npm": "@playwright/test",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-playwrighttest",
-        "name": "@playwright/test",
-        "slug": "npme-playwright-test",
-        "description": "A high-level API to automate web browsers",
-        "category": "Browser Automation",
-        "tags": [
-          "mcp",
-          "npm",
-          "playwright"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @playwright/test",
-        "author": "GitHub Actions",
-        "version": "1.63.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @playwright/test",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-playwright-test', { ... })",
-          "system_prompt": "# @playwright/test\n\n## Source\nhttps://www.npmjs.com/package/@playwright/test\n\n## Description\nA high-level API to automate web browsers\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.624Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@playwright/test",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 256936515.",
-          "downloads": 256936515,
-          "repo_url": "git+https://github.com/microsoft/playwright.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.624Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-playwrighttest"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@hono/node-server",
-      "npm": "@hono/node-server",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-hononodeserver",
-        "name": "@hono/node-server",
-        "slug": "npme-hono-node-server",
-        "description": "Node.js Adapter for Hono",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "hono"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @hono/node-server",
-        "author": "GitHub Actions",
-        "version": "2.1.3",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @hono/node-server",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-hono-node-server', { ... })",
-          "system_prompt": "# @hono/node-server\n\n## Source\nhttps://www.npmjs.com/package/@hono/node-server\n\n## Description\nNode.js Adapter for Hono\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.624Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@hono/node-server",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 247260606.",
-          "downloads": 247260606,
-          "repo_url": "git+https://github.com/honojs/node-server.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.624Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-hononodeserver"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/parse5-htmlparser2-tree-adapter",
-      "npm": "parse5-htmlparser2-tree-adapter",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-parse5htmlparser2treea",
-        "name": "parse5-htmlparser2-tree-adapter",
-        "slug": "npme-parse5-htmlparser2-tree-adapter",
-        "description": "htmlparser2 tree adapter for parse5.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "43081j"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y parse5-htmlparser2-tree-adapter",
-        "author": "43081j",
-        "version": "8.0.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y parse5-htmlparser2-tree-adapter",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-parse5-htmlparser2-tree-adapter', { ... })",
-          "system_prompt": "# parse5-htmlparser2-tree-adapter\n\n## Source\nhttps://www.npmjs.com/package/parse5-htmlparser2-tree-adapter\n\n## Description\nhtmlparser2 tree adapter for parse5.\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/parse5-htmlparser2-tree-adapter",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 133738216.",
-          "downloads": 133738216,
-          "repo_url": "git://github.com/inikulin/parse5.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-parse5htmlparser2treea"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@tanstack/react-router",
-      "npm": "@tanstack/react-router",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-tanstackreactrouter",
-        "name": "@tanstack/react-router",
-        "slug": "npme-tanstack-react-router",
-        "description": "Modern and scalable routing for React applications",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "tanstack"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @tanstack/react-router",
-        "author": "GitHub Actions",
-        "version": "1.170.41",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @tanstack/react-router",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-tanstack-react-router', { ... })",
-          "system_prompt": "# @tanstack/react-router\n\n## Source\nhttps://www.npmjs.com/package/@tanstack/react-router\n\n## Description\nModern and scalable routing for React applications\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@tanstack/react-router",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 91406618.",
-          "downloads": 91406618,
-          "repo_url": "git+https://github.com/TanStack/router.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-tanstackreactrouter"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/puppeteer-core",
-      "npm": "puppeteer-core",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-puppeteercore",
-        "name": "puppeteer-core",
-        "slug": "npme-puppeteer-core",
-        "description": "A high-level API to control headless Chrome over the DevTools Protocol",
-        "category": "Browser Automation",
-        "tags": [
-          "mcp",
-          "npm",
-          "GitHub Actions"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y puppeteer-core",
-        "author": "GitHub Actions",
-        "version": "25.12.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y puppeteer-core",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-puppeteer-core', { ... })",
-          "system_prompt": "# puppeteer-core\n\n## Source\nhttps://www.npmjs.com/package/puppeteer-core\n\n## Description\nA high-level API to control headless Chrome over the DevTools Protocol\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/puppeteer-core",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 87452298.",
-          "downloads": 87452298,
-          "repo_url": "git+https://github.com/puppeteer/puppeteer.git#main"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-puppeteercore"
-    },
     {
       "repo": "https://www.npmjs.com/package/@tanstack/router-plugin",
       "npm": "@tanstack/router-plugin",
@@ -140301,6 +138057,2197 @@
         "l2_eligible": true,
         "synthetic": false,
         "discovered_at": "2026-12-06T08:00:02.197Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/pandaGaume/mcp-broker",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.151Z",
+      "skill": {
+        "id": "mn-real-mcpbroker",
+        "name": "mcp-broker",
+        "slug": "real-mcp-broker",
+        "description": "One host and one port for many MCP servers: browsers, devices, simulators and stdio tools.",
+        "category": "Browser Automation",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "pandagaume",
+          "agentic-ai",
+          "ai-tools",
+          "anthropic",
+          "anthropic-claude",
+          "behavior"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y mcp-broker",
+        "author": "pandaGaume",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y mcp-broker",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-mcp-broker', { ... })",
+          "system_prompt": "# mcp-broker\n\n## Source\nhttps://github.com/pandaGaume/mcp-broker\n\n## Description\nOne host and one port for many MCP servers: browsers, devices, simulators and stdio tools.\n\n## Stars\n1\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:44:34.648Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/pandaGaume/mcp-broker",
+          "note": "Real MCP server. 1 stars. Language: TypeScript. Last push: 2026-12-13T12:58:43Z. Discovered via auto-discovery.",
+          "stars": 1,
+          "language": "TypeScript",
+          "last_push": "2026-12-13T12:58:43Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:44:34.648Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/armanalabsai/arlcoin.io",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.151Z",
+      "skill": {
+        "id": "mn-real-arlcoinio",
+        "name": "arlcoin.io",
+        "slug": "real-arlcoin-io",
+        "description": "ARL Protocol: verification and public proofs for AI agent work on Base. Staked validators re-run the work and sign a proof anyone can check; escrow for large payments. Contracts, SDKs (TypeScript, Python, n8n), MCP server for LangChain, CrewAI, Microsoft Agent Framework, Google ADK and more.",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "armanalabsai",
+          "agent-framework",
+          "ai-agents",
+          "ai-payments",
+          "ai-verification",
+          "autonomous-agents"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y arlcoin.io",
+        "author": "armanalabsai",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y arlcoin.io",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-arlcoin-io', { ... })",
+          "system_prompt": "# arlcoin.io\n\n## Source\nhttps://github.com/armanalabsai/arlcoin.io\n\n## Description\nARL Protocol: verification and public proofs for AI agent work on Base. Staked validators re-run the work and sign a proof anyone can check; escrow for large payments. Contracts, SDKs (TypeScript, Python, n8n), MCP server for LangChain, CrewAI, Microsoft Agent Framework, Google ADK and more.\n\n## Stars\n6\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:44:34.937Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/armanalabsai/arlcoin.io",
+          "note": "Real MCP server. 6 stars. Language: TypeScript. Last push: 2026-12-13T13:07:53Z. Discovered via auto-discovery.",
+          "stars": 6,
+          "language": "TypeScript",
+          "last_push": "2026-12-13T13:07:53Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:44:34.937Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/HIIIOCG/Yugodo-Live",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.151Z",
+      "skill": {
+        "id": "mn-real-yugodolive",
+        "name": "Yugodo-Live",
+        "slug": "real-yugodo-live",
+        "description": "Rust-based 3D VTuber engine. Tell your AI one sentence and your VRM avatar is ready to stream: iPhone / webcam face tracking, Spout output.",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "hiiiocg",
+          "3d-avatar",
+          "ai-agent",
+          "face-tracking",
+          "gemini-cli-extension",
+          "ifacialmocap"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install Yugodo-Live",
+        "author": "HIIIOCG",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install Yugodo-Live",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-yugodo-live', { ... })",
+          "system_prompt": "# Yugodo-Live\n\n## Source\nhttps://github.com/HIIIOCG/Yugodo-Live\n\n## Description\nRust-based 3D VTuber engine. Tell your AI one sentence and your VRM avatar is ready to stream: iPhone / webcam face tracking, Spout output.\n\n## Stars\n1\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:44:36.223Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/HIIIOCG/Yugodo-Live",
+          "note": "Real MCP server. 1 stars. Language: Rust. Last push: 2026-12-11T09:25:10Z. Discovered via auto-discovery.",
+          "stars": 1,
+          "language": "Rust",
+          "last_push": "2026-12-11T09:25:10Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:44:36.223Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/RohanRajesh55/MediSense-AI",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.151Z",
+      "skill": {
+        "id": "mn-real-medisenseai",
+        "name": "MediSense-AI",
+        "slug": "real-medisense-ai",
+        "description": "Evidence-grounded medication safety, clinical trial discovery & deterministic red-flag triage backed by OpenFDA, RxNorm, ClinicalTrials.gov & PubMed (Web, MCP & SKILL.md).",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "rohanrajesh55",
+          "agent-skills",
+          "ai-agents",
+          "bioinformatics",
+          "citation-verification",
+          "clinical-ai"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y MediSense-AI",
+        "author": "RohanRajesh55",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y MediSense-AI",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-medisense-ai', { ... })",
+          "system_prompt": "# MediSense-AI\n\n## Source\nhttps://github.com/RohanRajesh55/MediSense-AI\n\n## Description\nEvidence-grounded medication safety, clinical trial discovery & deterministic red-flag triage backed by OpenFDA, RxNorm, ClinicalTrials.gov & PubMed (Web, MCP & SKILL.md).\n\n## Stars\n0\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:44:38.429Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/RohanRajesh55/MediSense-AI",
+          "note": "Real MCP server. 0 stars. Language: TypeScript. Last push: 2026-12-11T11:48:03Z. Discovered via auto-discovery.",
+          "stars": 0,
+          "language": "TypeScript",
+          "last_push": "2026-12-11T11:48:03Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:44:38.429Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/cipherandrowhq/vernot-protocol",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.151Z",
+      "skill": {
+        "id": "mn-real-vernotprotocol",
+        "name": "vernot-protocol",
+        "slug": "real-vernot-protocol",
+        "description": "Signed, optionally encrypted messages for AI agents. Post-quantum by default (ML-DSA, X-Wing). Spec, TypeScript and Python SDKs, test vectors.",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "cipherandrowhq",
+          "a2a",
+          "agent-security",
+          "ai-agents",
+          "cryptography",
+          "ietf"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y vernot-protocol",
+        "author": "cipherandrowhq",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y vernot-protocol",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-vernot-protocol', { ... })",
+          "system_prompt": "# vernot-protocol\n\n## Source\nhttps://github.com/cipherandrowhq/vernot-protocol\n\n## Description\nSigned, optionally encrypted messages for AI agents. Post-quantum by default (ML-DSA, X-Wing). Spec, TypeScript and Python SDKs, test vectors.\n\n## Stars\n1\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:44:45.561Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/cipherandrowhq/vernot-protocol",
+          "note": "Real MCP server. 1 stars. Language: TypeScript. Last push: 2026-12-11T06:02:11Z. Discovered via auto-discovery.",
+          "stars": 1,
+          "language": "TypeScript",
+          "last_push": "2026-12-11T06:02:11Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:44:45.561Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/arvindrk/us-gov-public-data",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.151Z",
+      "skill": {
+        "id": "mn-real-usgovpublicdata",
+        "name": "us-gov-public-data",
+        "slug": "real-us-gov-public-data",
+        "description": "Free hosted MCP server for 40+ U.S. government data APIs at mcp.us-public-data.org. No install, no keys. 350+ tools for Treasury, FRED, BLS, Census, Congress, FEC, SEC, FDA, CDC and more, plus a typed TypeScript SDK and self-hosting.",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "arvindrk",
+          "ai-agents",
+          "bls",
+          "census",
+          "claude",
+          "congress"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y us-gov-public-data",
+        "author": "arvindrk",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y us-gov-public-data",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-us-gov-public-data', { ... })",
+          "system_prompt": "# us-gov-public-data\n\n## Source\nhttps://github.com/arvindrk/us-gov-public-data\n\n## Description\nFree hosted MCP server for 40+ U.S. government data APIs at mcp.us-public-data.org. No install, no keys. 350+ tools for Treasury, FRED, BLS, Census, Congress, FEC, SEC, FDA, CDC and more, plus a typed TypeScript SDK and self-hosting.\n\n## Stars\n0\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": true,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:44:46.874Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/arvindrk/us-gov-public-data",
+          "note": "Real MCP server. 0 stars. Language: TypeScript. Last push: 2026-12-12T01:23:23Z. Discovered via auto-discovery.",
+          "stars": 0,
+          "language": "TypeScript",
+          "last_push": "2026-12-12T01:23:23Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:44:46.874Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/StillOSdev/stillos-notary-mcp",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.151Z",
+      "skill": {
+        "id": "mn-real-stillosnotarymcp",
+        "name": "stillos-notary-mcp",
+        "slug": "real-stillos-notary-mcp",
+        "description": "MCP server from StillOSdev/stillos-notary-mcp",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "javascript",
+          "stillosdev",
+          "ai-agents",
+          "attestation",
+          "ed25519",
+          "mcp",
+          "model-context-protocol"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y stillos-notary-mcp",
+        "author": "StillOSdev",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y stillos-notary-mcp",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-stillos-notary-mcp', { ... })",
+          "system_prompt": "# stillos-notary-mcp\n\n## Source\nhttps://github.com/StillOSdev/stillos-notary-mcp\n\n## Description\n(no description)\n\n## Stars\n0\n\n## Language\nJavaScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:44:57.702Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/StillOSdev/stillos-notary-mcp",
+          "note": "Real MCP server. 0 stars. Language: JavaScript. Last push: 2026-12-06T18:21:21Z. Discovered via auto-discovery.",
+          "stars": 0,
+          "language": "JavaScript",
+          "last_push": "2026-12-06T18:21:21Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:44:57.702Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/simplebytes-com/hypertxt-python",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.151Z",
+      "skill": {
+        "id": "mn-real-hypertxtpython",
+        "name": "hypertxt-python",
+        "slug": "real-hypertxt-python",
+        "description": "Official Hypertxt Python client, CLI, and MCP server",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "python",
+          "simplebytes-com"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "pip install hypertxt-python || uvx hypertxt-python",
+        "author": "simplebytes-com",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "pip install hypertxt-python || uvx hypertxt-python",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-hypertxt-python', { ... })",
+          "system_prompt": "# hypertxt-python\n\n## Source\nhttps://github.com/simplebytes-com/hypertxt-python\n\n## Description\nOfficial Hypertxt Python client, CLI, and MCP server\n\n## Stars\n0\n\n## Language\nPython\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:07.077Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/simplebytes-com/hypertxt-python",
+          "note": "Real MCP server. 0 stars. Language: Python. Last push: 2026-12-12T22:24:34Z. Discovered via auto-discovery.",
+          "stars": 0,
+          "language": "Python",
+          "last_push": "2026-12-12T22:24:34Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:07.077Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/Fanglei-Liu/paper-preflight",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-paperpreflight",
+        "name": "paper-preflight",
+        "slug": "real-paper-preflight",
+        "description": "Pre-submission integrity gate for LaTeX papers: every reference verified against real scholarly records. No LLM guessing.",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "python",
+          "fanglei-liu",
+          "academic-writing",
+          "bibtex",
+          "citation-checker",
+          "citations",
+          "claude-code"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "pip install paper-preflight || uvx paper-preflight",
+        "author": "Fanglei-Liu",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "pip install paper-preflight || uvx paper-preflight",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-paper-preflight', { ... })",
+          "system_prompt": "# paper-preflight\n\n## Source\nhttps://github.com/Fanglei-Liu/paper-preflight\n\n## Description\nPre-submission integrity gate for LaTeX papers: every reference verified against real scholarly records. No LLM guessing.\n\n## Stars\n279\n\n## Language\nPython\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:11.024Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/Fanglei-Liu/paper-preflight",
+          "note": "Real MCP server. 279 stars. Language: Python. Last push: 2026-12-09T11:31:09Z. Discovered via auto-discovery.",
+          "stars": 279,
+          "language": "Python",
+          "last_push": "2026-12-09T11:31:09Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:11.024Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/shadow1x88/doc2schema",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-doc2schema",
+        "name": "doc2schema",
+        "slug": "real-doc2schema",
+        "description": "Messy document to schema-valid JSON with per-field confidence and source citations. MCP server, CLI, n8n node. Stdlib only.",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "python",
+          "shadow1x88",
+          "document-parsing",
+          "extraction",
+          "json-schema",
+          "llm",
+          "mcp"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "pip install doc2schema || uvx doc2schema",
+        "author": "shadow1x88",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "pip install doc2schema || uvx doc2schema",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-doc2schema', { ... })",
+          "system_prompt": "# doc2schema\n\n## Source\nhttps://github.com/shadow1x88/doc2schema\n\n## Description\nMessy document to schema-valid JSON with per-field confidence and source citations. MCP server, CLI, n8n node. Stdlib only.\n\n## Stars\n0\n\n## Language\nPython\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:11.722Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/shadow1x88/doc2schema",
+          "note": "Real MCP server. 0 stars. Language: Python. Last push: 2026-12-11T22:08:03Z. Discovered via auto-discovery.",
+          "stars": 0,
+          "language": "Python",
+          "last_push": "2026-12-11T22:08:03Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:11.722Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/n24q02m/workspace",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-workspace",
+        "name": "workspace",
+        "slug": "real-workspace",
+        "description": "Google Workspace MCP server (Docs/Drive/Calendar/Gmail/Sheets/Slides/Tasks/Chat/People + multi-account) — vendored gemini-cli workspace-server + hull auth",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "n24q02m",
+          "ai-agents",
+          "claude",
+          "claude-code",
+          "cursor",
+          "gmail"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y workspace",
+        "author": "n24q02m",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y workspace",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-workspace', { ... })",
+          "system_prompt": "# workspace\n\n## Source\nhttps://github.com/n24q02m/workspace\n\n## Description\nGoogle Workspace MCP server (Docs/Drive/Calendar/Gmail/Sheets/Slides/Tasks/Chat/People + multi-account) — vendored gemini-cli workspace-server + hull auth\n\n## Stars\n2\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:21.542Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/n24q02m/workspace",
+          "note": "Real MCP server. 2 stars. Language: TypeScript. Last push: 2026-12-13T12:56:11Z. Discovered via auto-discovery.",
+          "stars": 2,
+          "language": "TypeScript",
+          "last_push": "2026-12-13T12:56:11Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:21.542Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/droidrun/mobilerun",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-mobilerun",
+        "name": "mobilerun",
+        "slug": "real-mobilerun",
+        "description": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test apps, run benchmarks, and build LLM-powered mobile-use AI agents. 🤖",
+        "category": "Cloud Platforms",
+        "tags": [
+          "mcp",
+          "real",
+          "python",
+          "droidrun",
+          "ai-agent",
+          "ai-agents",
+          "android",
+          "android-automation",
+          "benchmarking"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "pip install mobilerun || uvx mobilerun",
+        "author": "droidrun",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "pip install mobilerun || uvx mobilerun",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-mobilerun', { ... })",
+          "system_prompt": "# mobilerun\n\n## Source\nhttps://github.com/droidrun/mobilerun\n\n## Description\nOpen-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test apps, run benchmarks, and build LLM-powered mobile-use AI agents. 🤖\n\n## Stars\n10268\n\n## Language\nPython\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:23.943Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/droidrun/mobilerun",
+          "note": "Real MCP server. 10268 stars. Language: Python. Last push: 2026-12-12T15:28:23Z. Discovered via auto-discovery.",
+          "stars": 10268,
+          "language": "Python",
+          "last_push": "2026-12-12T15:28:23Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:23.943Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/massCodeIO/massCode",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-masscode",
+        "name": "massCode",
+        "slug": "real-masscode",
+        "description": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "masscodeio",
+          "ai-assistant",
+          "api-client",
+          "bruno-alternative",
+          "claude-code",
+          "code-snippets"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "AGPL-3.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y massCode",
+        "author": "massCodeIO",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y massCode",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-masscode', { ... })",
+          "system_prompt": "# massCode\n\n## Source\nhttps://github.com/massCodeIO/massCode\n\n## Description\nLocal-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.\n\n## Stars\n7129\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": true,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:23.943Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/massCodeIO/massCode",
+          "note": "Real MCP server. 7129 stars. Language: TypeScript. Last push: 2026-12-13T06:34:01Z. Discovered via auto-discovery.",
+          "stars": 7129,
+          "language": "TypeScript",
+          "last_push": "2026-12-13T06:34:01Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:23.943Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/3441293738/creatorhub",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-creatorhub",
+        "name": "creatorhub",
+        "slug": "real-creatorhub",
+        "description": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio",
+        "category": "Monitoring",
+        "tags": [
+          "mcp",
+          "real",
+          "python",
+          "3441293738",
+          "ai-agent",
+          "ai-video",
+          "bilibili",
+          "content-monitoring",
+          "douyin"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "NOASSERTION",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "pip install creatorhub || uvx creatorhub",
+        "author": "3441293738",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "pip install creatorhub || uvx creatorhub",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-creatorhub', { ... })",
+          "system_prompt": "# creatorhub\n\n## Source\nhttps://github.com/3441293738/creatorhub\n\n## Description\n本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio\n\n## Stars\n5022\n\n## Language\nPython\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:24.282Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/3441293738/creatorhub",
+          "note": "Real MCP server. 5022 stars. Language: Python. Last push: 2026-12-13T13:41:22Z. Discovered via auto-discovery.",
+          "stars": 5022,
+          "language": "Python",
+          "last_push": "2026-12-13T13:41:22Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:24.282Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/googleanalytics/google-analytics-mcp",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-googleanalyticsmcp",
+        "name": "google-analytics-mcp",
+        "slug": "real-google-analytics-mcp",
+        "description": "MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a multi-tenant HTTP server with OAuth.",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "python",
+          "googleanalytics",
+          "ai-agents",
+          "analytics",
+          "claude",
+          "ga4",
+          "gemini"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "pip install google-analytics-mcp || uvx google-analytics-mcp",
+        "author": "googleanalytics",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "pip install google-analytics-mcp || uvx google-analytics-mcp",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-google-analytics-mcp', { ... })",
+          "system_prompt": "# google-analytics-mcp\n\n## Source\nhttps://github.com/googleanalytics/google-analytics-mcp\n\n## Description\nMCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a multi-tenant HTTP server with OAuth.\n\n## Stars\n3974\n\n## Language\nPython\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": true,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:24.638Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/googleanalytics/google-analytics-mcp",
+          "note": "Real MCP server. 3974 stars. Language: Python. Last push: 2026-12-07T19:59:14Z. Discovered via auto-discovery.",
+          "stars": 3974,
+          "language": "Python",
+          "last_push": "2026-12-07T19:59:14Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:24.638Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/clipy-recorder/clipy",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-clipy",
+        "name": "clipy",
+        "slug": "real-clipy",
+        "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "clipy-recorder",
+          "agent-readable",
+          "ai-agents",
+          "ai-screen-recorder",
+          "arec",
+          "claude-code"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install clipy",
+        "author": "clipy-recorder",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install clipy",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-clipy', { ... })",
+          "system_prompt": "# clipy\n\n## Source\nhttps://github.com/clipy-recorder/clipy\n\n## Description\nOpen-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.\n\n## Stars\n2664\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:24.968Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/clipy-recorder/clipy",
+          "note": "Real MCP server. 2664 stars. Language: Rust. Last push: 2026-12-10T23:04:33Z. Discovered via auto-discovery.",
+          "stars": 2664,
+          "language": "Rust",
+          "last_push": "2026-12-10T23:04:33Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:24.968Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/andrew-babo/muse4ai",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-muse4ai",
+        "name": "muse4ai",
+        "slug": "real-muse4ai",
+        "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "andrew-babo",
+          "agent-skills",
+          "ai-agents",
+          "ai-employees",
+          "ai-workforce",
+          "automation"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y muse4ai",
+        "author": "andrew-babo",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y muse4ai",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-muse4ai', { ... })",
+          "system_prompt": "# muse4ai\n\n## Source\nhttps://github.com/andrew-babo/muse4ai\n\n## Description\nMuse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.\n\n## Stars\n2602\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:24.968Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/andrew-babo/muse4ai",
+          "note": "Real MCP server. 2602 stars. Language: TypeScript. Last push: 2026-12-11T17:34:48Z. Discovered via auto-discovery.",
+          "stars": 2602,
+          "language": "TypeScript",
+          "last_push": "2026-12-11T17:34:48Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:24.968Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/Nexting-ai/nexting",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-nexting",
+        "name": "nexting",
+        "slug": "real-nexting",
+        "description": "Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.",
+        "category": "File System",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "nexting-ai",
+          "agent-orchestration",
+          "agent-skills",
+          "ai-agents",
+          "android",
+          "claude-code"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y nexting",
+        "author": "Nexting-ai",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y nexting",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-nexting', { ... })",
+          "system_prompt": "# nexting\n\n## Source\nhttps://github.com/Nexting-ai/nexting\n\n## Description\nNot static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.\n\n## Stars\n2472\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:24.968Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/Nexting-ai/nexting",
+          "note": "Real MCP server. 2472 stars. Language: TypeScript. Last push: 2026-12-13T12:01:22Z. Discovered via auto-discovery.",
+          "stars": 2472,
+          "language": "TypeScript",
+          "last_push": "2026-12-13T12:01:22Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:24.968Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/monoscope-tech/monoscope",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-monoscope",
+        "name": "monoscope",
+        "slug": "real-monoscope",
+        "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
+        "category": "Monitoring",
+        "tags": [
+          "mcp",
+          "real",
+          "haskell",
+          "monoscope-tech",
+          "ai-sre",
+          "apm",
+          "datadog-alternative",
+          "distributed-tracing",
+          "haskell"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "AGPL-3.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y monoscope",
+        "author": "monoscope-tech",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y monoscope",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-monoscope', { ... })",
+          "system_prompt": "# monoscope\n\n## Source\nhttps://github.com/monoscope-tech/monoscope\n\n## Description\nMonoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.\n\n## Stars\n2213\n\n## Language\nHaskell\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:25.289Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/monoscope-tech/monoscope",
+          "note": "Real MCP server. 2213 stars. Language: Haskell. Last push: 2026-12-13T13:44:20Z. Discovered via auto-discovery.",
+          "stars": 2213,
+          "language": "Haskell",
+          "last_push": "2026-12-13T13:44:20Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:25.289Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/ibm-opensource/AssetOpsBench",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-assetopsbench",
+        "name": "AssetOpsBench",
+        "slug": "real-assetopsbench",
+        "description": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scenarios, 5 specialist agents (IoT, FMSR, TSFM, Work Order,...), and multi-agent orchestration blueprint",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "python",
+          "ibm-opensource",
+          "ai-for-physical-assets",
+          "condition-based-maintenance",
+          "hvac-maintenance",
+          "iot",
+          "llm-agents"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "pip install AssetOpsBench || uvx AssetOpsBench",
+        "author": "ibm-opensource",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "pip install AssetOpsBench || uvx AssetOpsBench",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-assetopsbench', { ... })",
+          "system_prompt": "# AssetOpsBench\n\n## Source\nhttps://github.com/ibm-opensource/AssetOpsBench\n\n## Description\nAssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scenarios, 5 specialist agents (IoT, FMSR, TSFM, Work Order,...), and multi-agent orchestration blueprints (MetaAgent, AgentHive) over MCP.\n\n## Stars\n2588\n\n## Language\nPython\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:26.242Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/ibm-opensource/AssetOpsBench",
+          "note": "Real MCP server. 2588 stars. Language: Python. Last push: 2026-12-12T20:14:30Z. Discovered via auto-discovery.",
+          "stars": 2588,
+          "language": "Python",
+          "last_push": "2026-12-12T20:14:30Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:26.242Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/liebridunin1973/meshmuse",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-meshmuse",
+        "name": "meshmuse",
+        "slug": "real-meshmuse",
+        "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "category": "Cloud Platforms",
+        "tags": [
+          "mcp",
+          "real",
+          "unknown",
+          "liebridunin1973",
+          "3d-modeling",
+          "ai-3d",
+          "ai-assistant",
+          "automation",
+          "blender"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y meshmuse",
+        "author": "liebridunin1973",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y meshmuse",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-meshmuse', { ... })",
+          "system_prompt": "# meshmuse\n\n## Source\nhttps://github.com/liebridunin1973/meshmuse\n\n## Description\nAI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.\n\n## Stars\n1439\n\n## Language\nUnknown\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:26.242Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/liebridunin1973/meshmuse",
+          "note": "Real MCP server. 1439 stars. Language: Unknown. Last push: 2026-12-10T18:32:27Z. Discovered via auto-discovery.",
+          "stars": 1439,
+          "language": "Unknown",
+          "last_push": "2026-12-10T18:32:27Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:26.242Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-rustblendermcp",
+        "name": "rust-blender-mcp",
+        "slug": "real-rust-blender-mcp",
+        "description": "Blender MCP, in Rust. 20x faster tool calls.",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "el4cteo",
+          "3d",
+          "3d-modeling",
+          "ai-agents",
+          "blender",
+          "blender-addon"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install rust-blender-mcp",
+        "author": "EL4CTEO",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install rust-blender-mcp",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-rust-blender-mcp', { ... })",
+          "system_prompt": "# rust-blender-mcp\n\n## Source\nhttps://github.com/EL4CTEO/rust-blender-mcp\n\n## Description\nBlender MCP, in Rust. 20x faster tool calls.\n\n## Stars\n1406\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:26.242Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+          "note": "Real MCP server. 1406 stars. Language: Rust. Last push: 2026-12-10T15:33:50Z. Discovered via auto-discovery.",
+          "stars": 1406,
+          "language": "Rust",
+          "last_push": "2026-12-10T15:33:50Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:26.242Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/b-editor/beutl",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-beutl",
+        "name": "beutl",
+        "slug": "real-beutl",
+        "description": "Motion graphics & video compositing software where humans and AI agents edit the same timeline.",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "c#",
+          "b-editor",
+          "ai-agent",
+          "avalonia",
+          "compositing",
+          "csharp",
+          "dotnet"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y beutl",
+        "author": "b-editor",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y beutl",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-beutl', { ... })",
+          "system_prompt": "# beutl\n\n## Source\nhttps://github.com/b-editor/beutl\n\n## Description\nMotion graphics & video compositing software where humans and AI agents edit the same timeline.\n\n## Stars\n1256\n\n## Language\nC#\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:26.583Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/b-editor/beutl",
+          "note": "Real MCP server. 1256 stars. Language: C#. Last push: 2026-12-13T13:28:56Z. Discovered via auto-discovery.",
+          "stars": 1256,
+          "language": "C#",
+          "last_push": "2026-12-13T13:28:56Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:26.583Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/slingdata-io/sling-cli",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-slingcli",
+        "name": "sling-cli",
+        "slug": "real-sling-cli",
+        "description": "Sling is a fast, open-source data movement tool: ELT across 34 databases, 5 lake endpoints, 10 file systems and 125 API specs, with an MCP server for AI agents.",
+        "category": "Data",
+        "tags": [
+          "mcp",
+          "real",
+          "go",
+          "slingdata-io",
+          "cli",
+          "data-engineering",
+          "data-integration",
+          "data-pipeline",
+          "elt"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "GPL-3.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "go install github.com/slingdata-io/sling-cli",
+        "author": "slingdata-io",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "go install github.com/slingdata-io/sling-cli",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-sling-cli', { ... })",
+          "system_prompt": "# sling-cli\n\n## Source\nhttps://github.com/slingdata-io/sling-cli\n\n## Description\nSling is a fast, open-source data movement tool: ELT across 34 databases, 5 lake endpoints, 10 file systems and 125 API specs, with an MCP server for AI agents.\n\n## Stars\n932\n\n## Language\nGo\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": true,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:26.886Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/slingdata-io/sling-cli",
+          "note": "Real MCP server. 932 stars. Language: Go. Last push: 2026-12-12T23:09:22Z. Discovered via auto-discovery.",
+          "stars": 932,
+          "language": "Go",
+          "last_push": "2026-12-12T23:09:22Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:26.886Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-mcpsuperassistantg",
+        "name": "MCP-SuperAssistant-G",
+        "slug": "real-mcp-superassistant-g",
+        "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+        "category": "Browser Automation",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "andrewngcanton-gif",
+          "ai-agent",
+          "aistudio",
+          "argon",
+          "assistant",
+          "carbon"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "GPL-3.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y MCP-SuperAssistant-G",
+        "author": "andrewngcanton-gif",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y MCP-SuperAssistant-G",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-mcp-superassistant-g', { ... })",
+          "system_prompt": "# MCP-SuperAssistant-G\n\n## Source\nhttps://github.com/andrewngcanton-gif/MCP-SuperAssistant-G\n\n## Description\nTurn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.\n\n## Stars\n830\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:27.184Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+          "note": "Real MCP server. 830 stars. Language: TypeScript. Last push: 2026-12-11T06:57:54Z. Discovered via auto-discovery.",
+          "stars": 830,
+          "language": "TypeScript",
+          "last_push": "2026-12-11T06:57:54Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:27.184Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/Zafer-Liu/hivedock",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-hivedock",
+        "name": "hivedock",
+        "slug": "real-hivedock",
+        "description": "HiveDock — One shared brain & loadout for all your AI coding agents. Sync Memory, Skills & MCP across 11+ clients locally. | 终结多 Agent 失忆与重复配置：统一管理记忆、Skills 与 MCP 的本地桌面应用。",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "zafer-liu",
+          "agent-memory",
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "desktop-app"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install hivedock",
+        "author": "Zafer-Liu",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install hivedock",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-hivedock', { ... })",
+          "system_prompt": "# hivedock\n\n## Source\nhttps://github.com/Zafer-Liu/hivedock\n\n## Description\nHiveDock — One shared brain & loadout for all your AI coding agents. Sync Memory, Skills & MCP across 11+ clients locally. | 终结多 Agent 失忆与重复配置：统一管理记忆、Skills 与 MCP 的本地桌面应用。\n\n## Stars\n735\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:27.184Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/Zafer-Liu/hivedock",
+          "note": "Real MCP server. 735 stars. Language: Rust. Last push: 2026-12-08T13:09:18Z. Discovered via auto-discovery.",
+          "stars": 735,
+          "language": "Rust",
+          "last_push": "2026-12-08T13:09:18Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:27.184Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/meka-im/google-trends-for-agent",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-googletrendsforagent",
+        "name": "google-trends-for-agent",
+        "slug": "real-google-trends-for-agent",
+        "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "meka-im",
+          "ai-agents",
+          "apify",
+          "cli",
+          "deepseek-harness",
+          "deepseek-harness-plugin"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y google-trends-for-agent",
+        "author": "meka-im",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y google-trends-for-agent",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-google-trends-for-agent', { ... })",
+          "system_prompt": "# google-trends-for-agent\n\n## Source\nhttps://github.com/meka-im/google-trends-for-agent\n\n## Description\nOpen-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors\n\n## Stars\n592\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:27.531Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/meka-im/google-trends-for-agent",
+          "note": "Real MCP server. 592 stars. Language: TypeScript. Last push: 2026-12-08T22:51:44Z. Discovered via auto-discovery.",
+          "stars": 592,
+          "language": "TypeScript",
+          "last_push": "2026-12-08T22:51:44Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:27.531Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/Derrors/iphone-control",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-iphonecontrol",
+        "name": "iphone-control",
+        "slug": "real-iphone-control",
+        "description": "One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, no Apple ID either.",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "derrors",
+          "ai-agent",
+          "automation",
+          "claude",
+          "claude-code",
+          "codex"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install iphone-control",
+        "author": "Derrors",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install iphone-control",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-iphone-control', { ... })",
+          "system_prompt": "# iphone-control\n\n## Source\nhttps://github.com/Derrors/iphone-control\n\n## Description\nOne Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, no Apple ID either.\n\n## Stars\n591\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:27.877Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/Derrors/iphone-control",
+          "note": "Real MCP server. 591 stars. Language: Rust. Last push: 2026-12-13T10:37:44Z. Discovered via auto-discovery.",
+          "stars": 591,
+          "language": "Rust",
+          "last_push": "2026-12-13T10:37:44Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:27.877Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/wrong-nebula/sculta",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-sculta",
+        "name": "sculta",
+        "slug": "real-sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "wrong-nebula",
+          "3d",
+          "3mf",
+          "ai-agents",
+          "cad",
+          "gltf"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "GPL-3.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install sculta",
+        "author": "wrong-nebula",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install sculta",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-sculta', { ... })",
+          "system_prompt": "# sculta\n\n## Source\nhttps://github.com/wrong-nebula/sculta\n\n## Description\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server\n\n## Stars\n22198\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:27.877Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "note": "Real MCP server. 22198 stars. Language: Rust. Last push: 2026-12-13T12:46:48Z. Discovered via auto-discovery.",
+          "stars": 22198,
+          "language": "Rust",
+          "last_push": "2026-12-13T12:46:48Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:27.877Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/QwinkleTee/fastsh",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-fastsh",
+        "name": "fastsh",
+        "slug": "real-fastsh",
+        "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "qwinkletee"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install fastsh",
+        "author": "QwinkleTee",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install fastsh",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-fastsh', { ... })",
+          "system_prompt": "# fastsh\n\n## Source\nhttps://github.com/QwinkleTee/fastsh\n\n## Description\nFast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe\n\n## Stars\n2103\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:28.172Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/QwinkleTee/fastsh",
+          "note": "Real MCP server. 2103 stars. Language: Rust. Last push: 2026-12-10T22:21:22Z. Discovered via auto-discovery.",
+          "stars": 2103,
+          "language": "Rust",
+          "last_push": "2026-12-10T22:21:22Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:28.172Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/HG-ha/MTools",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-13T13:45:29.152Z",
+      "skill": {
+        "id": "mn-real-mtools",
+        "name": "MTools",
+        "slug": "real-mtools",
+        "description": "All-in-one, offline-first, Agent-friendly desktop toolbox with 160+ tools for image, video, audio, documents & dev, GPU-accelerated Local AI (LLM/Image/Video/Audio), OpenAI/Ollama API & MCP server. | 全能离线桌面工具箱：160+ 实用工具、本地全模态 GPU AI 与 Agent 友好 MCP 服务。",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "python",
+          "hg-ha",
+          "agent",
+          "ai",
+          "funasr",
+          "llama",
+          "llama-cpp"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "pip install MTools || uvx MTools",
+        "author": "HG-ha",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "pip install MTools || uvx MTools",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-mtools', { ... })",
+          "system_prompt": "# MTools\n\n## Source\nhttps://github.com/HG-ha/MTools\n\n## Description\nAll-in-one, offline-first, Agent-friendly desktop toolbox with 160+ tools for image, video, audio, documents & dev, GPU-accelerated Local AI (LLM/Image/Video/Audio), OpenAI/Ollama API & MCP server. | 全能离线桌面工具箱：160+ 实用工具、本地全模态 GPU AI 与 Agent 友好 MCP 服务。\n\n## Stars\n1404\n\n## Language\nPython\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": true,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-13T13:45:28.490Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/HG-ha/MTools",
+          "note": "Real MCP server. 1404 stars. Language: Python. Last push: 2026-12-13T03:33:27Z. Discovered via auto-discovery.",
+          "stars": 1404,
+          "language": "Python",
+          "last_push": "2026-12-13T03:33:27Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-13T13:45:28.490Z",
         "discovered_by": "auto-discover-mcp.mjs"
       }
     }
