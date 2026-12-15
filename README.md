@@ -17,6 +17,18 @@
 [![M8ven](https://m8ven.ai/badge/mcp/alicelabs-llc/universal-trust-adapter)](https://www.m8ven.com/mcp/alicelabs-llc/universal-trust-adapter)
 [![mcpservers.org](https://img.shields.io/badge/mcpservers.org-listed-2EA44F)](https://mcpservers.org/servers/alicelabs-llc/marketnow)
 
+## Inspect a public catalog record
+
+Open [MarketNow](https://marketnow.site) to browse the public catalog, or request the documented example below to inspect a trust-score response directly. This is a read-only lookup; it does not install or execute the listed tool.
+
+```bash
+curl -fsS 'https://marketnow.site/api/trust-score?skillId=mn-gen-00003'
+```
+
+Use the result as one input when deciding what to review. A record is not a blanket guarantee about a tool or a substitute for independent checks of the version you use. This repo owns the live site and catalog pipelines. The installable MCP server and SDK live in [the product repository](https://github.com/alicelabs-llc/MARKETNOW).
+
+If the catalog or its data pipeline is useful to you, star this repository or [open an issue](https://github.com/eddyflores100-lang/marketnow/issues) with the relevant catalog entry.
+
 ## What is MarketNow?
 
 MarketNow is **security infrastructure for AI agents**. Not a marketplace.
