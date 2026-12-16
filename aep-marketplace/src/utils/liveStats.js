@@ -19,7 +19,7 @@ export const FALLBACK_STATS = {
   l2Targets: 2882,       // security.l2_targets
   l2Pct: 97,             // security.l2_completion_pct
   clean: 861,            // security.l2_clean
-  warn: 791,             // security.l2_flagged_warning
+  warn: 790,             // security.l2_flagged_warning
   err: 1258,             // security.l2_flagged_error
   scanErrs: 74,          // security.l2_scan_errors
   ownPackages: 14,       // security.l2_own_packages
