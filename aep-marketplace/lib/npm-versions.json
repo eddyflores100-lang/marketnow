@@ -1,12 +1,12 @@
 {
   "$schema": "https://marketnow.site/api/npm-versions.schema.json",
-  "generated_at": "2026-12-19T14:28:46Z",
+  "generated_at": "2026-12-20T14:44:30Z",
   "source": "registry.npmjs.org dist-tags + api.npmjs.org downloads (last-month) — re-derived by scripts/sync_npm_versions.py (weekly workflow + audit gate)",
   "packages": [
     {
       "name": "marketnow-mcp",
       "version": "1.16.2",
-      "dl_month": 1257
+      "dl_month": 1250
     },
     {
       "name": "agent-trust-card",
@@ -16,37 +16,37 @@
     {
       "name": "marketnow-install-stack",
       "version": "1.2.1",
-      "dl_month": 230
+      "dl_month": 226
     },
     {
       "name": "marketnow-audit",
       "version": "1.0.1",
-      "dl_month": 154
+      "dl_month": 153
     },
     {
       "name": "@marketnow/uts",
       "version": "2.0.3",
-      "dl_month": 159
+      "dl_month": 156
     },
     {
       "name": "@marketnow/trust-core",
       "version": "2.0.3",
-      "dl_month": 209
+      "dl_month": 202
     },
     {
       "name": "@marketnow/trust-adapters",
       "version": "1.0.4",
-      "dl_month": 189
+      "dl_month": 187
     },
     {
       "name": "@marketnow/trust-gateway",
       "version": "1.0.5",
-      "dl_month": 202
+      "dl_month": 198
     },
     {
       "name": "@marketnow/uta-verify",
       "version": "1.0.2",
-      "dl_month": 143
+      "dl_month": 142
     },
     {
       "name": "@marketnow/uta-conformance",
@@ -56,17 +56,17 @@
     {
       "name": "@marketnow/cline-trust-plugin",
       "version": "1.1.2",
-      "dl_month": 157
+      "dl_month": 156
     },
     {
       "name": "@marketnow/sentinel-rules",
       "version": "1.1.2",
-      "dl_month": 201
+      "dl_month": 196
     },
     {
       "name": "@marketnow/trust-mcp-middleware",
       "version": "1.0.2",
-      "dl_month": 202
+      "dl_month": 204
     },
     {
       "name": "@marketnow/trust-observability",
@@ -76,7 +76,7 @@
   ],
   "totals": {
     "packages": 14,
-    "dl_month": 3717
+    "dl_month": 3684
   },
   "conformance_version": "1.4.0",
   "test_vectors": 41,
