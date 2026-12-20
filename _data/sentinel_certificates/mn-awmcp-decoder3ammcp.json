@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1201036",
+  "certificate_id": "MN-SC-2026-6321366",
   "skill_id": "mn-awmcp-decoder3ammcp",
   "skill_name": "decoder-3am-mcp",
-  "issued_at": "2026-12-13T14:13:21.036Z",
-  "expires_at": "2026-12-20T14:13:21.036Z",
+  "issued_at": "2026-12-20T05:58:41.366Z",
+  "expires_at": "2026-12-27T05:58:41.366Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "deea5c44b56959f9bef4534194016be4848a2643b8da17e4693cb56593afd3db",
+  "signature": "71ffcd40e8ae55a6845ed1ebfc51f0264861842d0a60e24d9c6c596cca981ac3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-decoder3ammcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1189805",
+  "certificate_id": "MN-SC-2026-6303991",
   "skill_id": "mn-awmcp-imagegenmcp",
   "skill_name": "imagegen-mcp",
-  "issued_at": "2026-12-13T14:13:09.805Z",
-  "expires_at": "2026-12-20T14:13:09.805Z",
+  "issued_at": "2026-12-20T05:58:23.991Z",
+  "expires_at": "2026-12-27T05:58:23.991Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fc1965136fa8cefff7c6ce238f46bd14a4e24e5e81dcf4d1b90b4b0e7f8e4754",
+  "signature": "f7c18233ab4c3603ca466af00e7ac57ee6842ebe24847a1275b6f112ca28e677",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-imagegenmcp"
 }

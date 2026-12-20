@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1131614",
+  "certificate_id": "MN-SC-2026-6217665",
   "skill_id": "mn-gen-07678",
   "skill_name": "mcp-server-iaptic",
-  "issued_at": "2026-12-13T14:12:11.614Z",
-  "expires_at": "2026-12-20T14:12:11.614Z",
+  "issued_at": "2026-12-20T05:56:57.665Z",
+  "expires_at": "2026-12-27T05:56:57.665Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "15e0c3df17528cbe01ef09077feaf82e797df73131978ff609a6bb58b7e8a124",
+  "signature": "cb1fe296d7f9f51e68f2fe1a479d9304acaf8cb73e08946424bacda2c9276e2d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07678"
 }

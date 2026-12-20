@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1076661",
+  "certificate_id": "MN-SC-2026-6139998",
   "skill_id": "mn-gen-00003",
   "skill_name": "discord-mcp",
-  "issued_at": "2026-12-13T14:11:16.661Z",
-  "expires_at": "2026-12-20T14:11:16.661Z",
+  "issued_at": "2026-12-20T05:55:39.998Z",
+  "expires_at": "2026-12-27T05:55:39.998Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7fdbd957c1d0fb775484180811c93325ff7f0e5f99fc156127faff1c18eaa5af",
+  "signature": "e15140e62aefc1c213ca403bb14b0eddcdf49eff1381d25c0887f2a469cd6616",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00003"
 }

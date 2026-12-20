@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1383065",
+  "certificate_id": "MN-SC-2026-6605610",
   "skill_id": "mn-real-mnemostack",
   "skill_name": "mnemostack",
-  "issued_at": "2026-12-13T14:16:23.065Z",
-  "expires_at": "2026-12-20T14:16:23.065Z",
+  "issued_at": "2026-12-20T06:03:25.610Z",
+  "expires_at": "2026-12-27T06:03:25.610Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fd5f34ab65c1904d5fa4353330a5222a31f86a9ec9397a4919d3c77cfc0c4fad",
+  "signature": "92e4ad02554f8a8c7c95b1578f8f329041bbd9daa83b30ed5e52cf005c67da0d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mnemostack"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1387272",
+  "certificate_id": "MN-SC-2026-6612140",
   "skill_id": "mn-real-docxmcp",
   "skill_name": "docx-mcp",
-  "issued_at": "2026-12-13T14:16:27.272Z",
-  "expires_at": "2026-12-20T14:16:27.272Z",
+  "issued_at": "2026-12-20T06:03:32.140Z",
+  "expires_at": "2026-12-27T06:03:32.140Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d1a6e68df8147dc92dd284e71e8bdc9ab09c98e1ae70100eaa6c75b9cf844f9d",
+  "signature": "2a7ea7c5c328bc21ea82438b4174b379db5c89b5dede07f821ed8f0664a3476f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-docxmcp"
 }

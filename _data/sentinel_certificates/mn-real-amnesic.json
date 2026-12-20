@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1263383",
+  "certificate_id": "MN-SC-2026-6422241",
   "skill_id": "mn-real-amnesic",
   "skill_name": "amnesic",
-  "issued_at": "2026-12-13T14:14:23.383Z",
-  "expires_at": "2026-12-20T14:14:23.383Z",
+  "issued_at": "2026-12-20T06:00:22.241Z",
+  "expires_at": "2026-12-27T06:00:22.241Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "305a72db643d5978dad0d7cccf1fcb7c37bbb2beac8e4826846ac6509733c22f",
+  "signature": "7b506dd97d55cc83910c390ed6d46ebef3d515bbf2e95c8efaf339fd0fd378c1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-amnesic"
 }

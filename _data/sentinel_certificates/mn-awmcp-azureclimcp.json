@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1217756",
+  "certificate_id": "MN-SC-2026-6346141",
   "skill_id": "mn-awmcp-azureclimcp",
   "skill_name": "azure-cli-mcp",
-  "issued_at": "2026-12-13T14:13:37.756Z",
-  "expires_at": "2026-12-20T14:13:37.756Z",
+  "issued_at": "2026-12-20T05:59:06.141Z",
+  "expires_at": "2026-12-27T05:59:06.141Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "73ee00c28f3c37cfdfb2b76ba89e71a4fa42facc4a0639d4bfdf3203da967f73",
+  "signature": "2918c445531ea7c832bf424454b9559928915c6c3e2177fbef6ddeacd4e00fc5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-azureclimcp"
 }

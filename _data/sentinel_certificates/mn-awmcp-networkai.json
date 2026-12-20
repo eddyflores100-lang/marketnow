@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1179714",
+  "certificate_id": "MN-SC-2026-6288610",
   "skill_id": "mn-awmcp-networkai",
   "skill_name": "Network-AI",
-  "issued_at": "2026-12-13T14:12:59.714Z",
-  "expires_at": "2026-12-20T14:12:59.714Z",
+  "issued_at": "2026-12-20T05:58:08.610Z",
+  "expires_at": "2026-12-27T05:58:08.610Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "02720ed4146c92da7bfa205ecf262dc2283a7238b75122b90b8a3871e53bc2bb",
+  "signature": "17e9af3037de7d56072a99d0f60790a4830b85160842477a0b7deb0013a3ba35",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-networkai"
 }

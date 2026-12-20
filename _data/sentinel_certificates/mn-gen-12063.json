@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1156560",
+  "certificate_id": "MN-SC-2026-6254125",
   "skill_id": "mn-gen-12063",
   "skill_name": "spectrawl",
-  "issued_at": "2026-12-13T14:12:36.560Z",
-  "expires_at": "2026-12-20T14:12:36.560Z",
+  "issued_at": "2026-12-20T05:57:34.125Z",
+  "expires_at": "2026-12-27T05:57:34.125Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 3,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0f19f2d904bab5be7aa48aee2f3b51e9d784bbd5bd8eb198f80ac62947e36ee1",
+  "signature": "5abfd2ab658f3f90ec6e1857fa81e0164fbadd3716bc08eccd29a828ed905685",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12063"
 }

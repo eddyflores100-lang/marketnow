@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1240414",
+  "certificate_id": "MN-SC-2026-6379175",
   "skill_id": "mn-awmcp-mcptmux",
   "skill_name": "mcp-tmux",
-  "issued_at": "2026-12-13T14:14:00.414Z",
-  "expires_at": "2026-12-20T14:14:00.414Z",
+  "issued_at": "2026-12-20T05:59:39.175Z",
+  "expires_at": "2026-12-27T05:59:39.175Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2c5cef50b659ee5b9a3d43e4b59d2197b2d115c3d21a3aa1c8af48a00cba01f8",
+  "signature": "66f3e95928dd8e4bde8af428fed3fa949e6cf87ca4b38972b09941c338dd574d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcptmux"
 }

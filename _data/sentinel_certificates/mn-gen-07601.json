@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1130371",
+  "certificate_id": "MN-SC-2026-6215997",
   "skill_id": "mn-gen-07601",
   "skill_name": "mcp-code-runner",
-  "issued_at": "2026-12-13T14:12:10.371Z",
-  "expires_at": "2026-12-20T14:12:10.371Z",
+  "issued_at": "2026-12-20T05:56:55.997Z",
+  "expires_at": "2026-12-27T05:56:55.997Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f64897d73722ef5e4694aad8d08675b27b7e953f13e76315697e6cc8d9299390",
+  "signature": "dd15697ffe350da5f4743ce0705622dcc8a38049802e99729487bbeb2761f771",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07601"
 }

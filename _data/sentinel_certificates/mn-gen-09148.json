@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1139645",
+  "certificate_id": "MN-SC-2026-6229052",
   "skill_id": "mn-gen-09148",
   "skill_name": "mockd",
-  "issued_at": "2026-12-13T14:12:19.645Z",
-  "expires_at": "2026-12-20T14:12:19.645Z",
+  "issued_at": "2026-12-20T05:57:09.052Z",
+  "expires_at": "2026-12-27T05:57:09.052Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d6f83565cee4d44ec917fc58d9395098a12ee84a2709169034979dc088e111c0",
+  "signature": "4623ec69f36a5813af2b00450dc445ff4882bb3b4eae609782976608194430ce",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09148"
 }

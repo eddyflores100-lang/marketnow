@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1282466",
+  "certificate_id": "MN-SC-2026-6457778",
   "skill_id": "mn-real-lynxpromptmcp",
   "skill_name": "lynxprompt-mcp",
-  "issued_at": "2026-12-13T14:14:42.466Z",
-  "expires_at": "2026-12-20T14:14:42.466Z",
+  "issued_at": "2026-12-20T06:00:57.778Z",
+  "expires_at": "2026-12-27T06:00:57.778Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b9b63f1c2dbacb33dba279c152c0ce85cf4d2e6007d2dda62ebaa7b23cf9aa87",
+  "signature": "b6fc39542f7f9d5f40642f211ad196f71899e8887075eb324e411ed054a0c876",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-lynxpromptmcp"
 }

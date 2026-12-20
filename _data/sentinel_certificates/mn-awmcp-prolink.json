@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1177850",
+  "certificate_id": "MN-SC-2026-6285510",
   "skill_id": "mn-awmcp-prolink",
   "skill_name": "prolink",
-  "issued_at": "2026-12-13T14:12:57.850Z",
-  "expires_at": "2026-12-20T14:12:57.850Z",
+  "issued_at": "2026-12-20T05:58:05.510Z",
+  "expires_at": "2026-12-27T05:58:05.510Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "07cc8c6e28cf0d3643008470efa8dd3bb72659925ca1e0477be1f0851358ac74",
+  "signature": "bb1821eebe74b26b95d12350b1a42f48fd6382484b4a0895fc93d90eeaf9aee6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-prolink"
 }

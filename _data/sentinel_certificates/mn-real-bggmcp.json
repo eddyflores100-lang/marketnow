@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1368956",
+  "certificate_id": "MN-SC-2026-6584153",
   "skill_id": "mn-real-bggmcp",
   "skill_name": "bgg-mcp",
-  "issued_at": "2026-12-13T14:16:08.956Z",
-  "expires_at": "2026-12-20T14:16:08.956Z",
+  "issued_at": "2026-12-20T06:03:04.153Z",
+  "expires_at": "2026-12-27T06:03:04.153Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2d04306d9e5adec3a83b4f3ec03bcdd5428b01b5028e62a8ce5a14d8d9786782",
+  "signature": "1e46462a08e9e313aea5345220eb44824e51235948fdef5a364d9616163a9917",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-bggmcp"
 }

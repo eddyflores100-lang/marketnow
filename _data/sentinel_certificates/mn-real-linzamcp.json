@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1387976",
+  "certificate_id": "MN-SC-2026-6613380",
   "skill_id": "mn-real-linzamcp",
   "skill_name": "LINZA-MCP",
-  "issued_at": "2026-12-13T14:16:27.976Z",
-  "expires_at": "2026-12-20T14:16:27.976Z",
+  "issued_at": "2026-12-20T06:03:33.380Z",
+  "expires_at": "2026-12-27T06:03:33.380Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c8decb0a44576f81163367d86e450222301b4a89d97614442e31425852dd34d6",
+  "signature": "02813b44b36b993bcc16998990f59ab40e787d6187b23efab0e52ebf6ec0186a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-linzamcp"
 }

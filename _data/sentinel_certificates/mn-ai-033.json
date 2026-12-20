@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1169179",
+  "certificate_id": "MN-SC-2026-6272481",
   "skill_id": "mn-ai-033",
   "skill_name": "mcp-summarizer",
-  "issued_at": "2026-12-13T14:12:49.179Z",
-  "expires_at": "2026-12-20T14:12:49.179Z",
+  "issued_at": "2026-12-20T05:57:52.481Z",
+  "expires_at": "2026-12-27T05:57:52.481Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7ed735e1baceb42a061803b57531965d4bdc2836500568134d7c7dcba1d11abe",
+  "signature": "d5356a4c1c8da80a0ff95eb725c310ffa44277b4d61f950c327b81ae57a77fc0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-033"
 }

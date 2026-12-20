@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1377155",
+  "certificate_id": "MN-SC-2026-6597338",
   "skill_id": "mn-real-mem0mcpselfhosted",
   "skill_name": "mem0-mcp-selfhosted",
-  "issued_at": "2026-12-13T14:16:17.155Z",
-  "expires_at": "2026-12-20T14:16:17.155Z",
+  "issued_at": "2026-12-20T06:03:17.338Z",
+  "expires_at": "2026-12-27T06:03:17.338Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b4ae6fd0edf52189085f3d8805c0040227c0f162f47a65dc28722ec90cbd1c10",
+  "signature": "6459aa2d9efbd8b7f0f498049bbd0bc053bac04b0e71ed3b63797d91a7529d2c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mem0mcpselfhosted"
 }

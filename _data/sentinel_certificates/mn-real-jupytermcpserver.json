@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1317804",
+  "certificate_id": "MN-SC-2026-6501434",
   "skill_id": "mn-real-jupytermcpserver",
   "skill_name": "jupyter-mcp-server",
-  "issued_at": "2026-12-13T14:15:17.804Z",
-  "expires_at": "2026-12-20T14:15:17.804Z",
+  "issued_at": "2026-12-20T06:01:41.434Z",
+  "expires_at": "2026-12-27T06:01:41.434Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4d370f9df183b1ff0d16419dd7b7d37e639b0e41787f772c94a7b859117429ed",
+  "signature": "4e84555ac3b8d78e5888811491b97eb13423d72757f7fd2d43b8c3f58146817f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-jupytermcpserver"
 }

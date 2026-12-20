@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1163291",
+  "certificate_id": "MN-SC-2026-6264285",
   "skill_id": "mn-leg-13060",
   "skill_name": "us-legal-mcp",
-  "issued_at": "2026-12-13T14:12:43.291Z",
-  "expires_at": "2026-12-20T14:12:43.291Z",
+  "issued_at": "2026-12-20T05:57:44.285Z",
+  "expires_at": "2026-12-27T05:57:44.285Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8b63739822d39b6a6bcd68cc32e5111cfd0bbdabd95f18bad99d181bd0c910d5",
+  "signature": "e8231beafedbb6a1d5838dc22f173be72dd66a60e8c5de5820b0b5ccecbef183",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-leg-13060"
 }

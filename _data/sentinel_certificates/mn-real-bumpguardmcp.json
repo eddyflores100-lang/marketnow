@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1269483",
+  "certificate_id": "MN-SC-2026-6433132",
   "skill_id": "mn-real-bumpguardmcp",
   "skill_name": "bumpguard-mcp",
-  "issued_at": "2026-12-13T14:14:29.483Z",
-  "expires_at": "2026-12-20T14:14:29.483Z",
+  "issued_at": "2026-12-20T06:00:33.132Z",
+  "expires_at": "2026-12-27T06:00:33.132Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b7bde433b3f70d93d8c3ce4c21f8bac95ea800aa9abd06ddb982b2ade28c1081",
+  "signature": "6b53347256c7531e6f57ce220a00f43663dd30713835cd36c843a1538f72a159",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-bumpguardmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1335199",
+  "certificate_id": "MN-SC-2026-6528792",
   "skill_id": "mn-real-marketpulsemcp",
   "skill_name": "market-pulse-mcp",
-  "issued_at": "2026-12-13T14:15:35.199Z",
-  "expires_at": "2026-12-20T14:15:35.199Z",
+  "issued_at": "2026-12-20T06:02:08.792Z",
+  "expires_at": "2026-12-27T06:02:08.792Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d559dddda849bb8a3d17c16217d2a2b05c9743e63a32be6596434bb1b0130697",
+  "signature": "752450e51d2a57f72b526440eae14d11d1fc8c41873da2e9f853a154b51bde6e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-marketpulsemcp"
 }

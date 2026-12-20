@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1079913",
+  "certificate_id": "MN-SC-2026-6144497",
   "skill_id": "mn-gen-00399",
   "skill_name": "agent-kit",
-  "issued_at": "2026-12-13T14:11:19.913Z",
-  "expires_at": "2026-12-20T14:11:19.913Z",
+  "issued_at": "2026-12-20T05:55:44.497Z",
+  "expires_at": "2026-12-27T05:55:44.497Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0262bb416ae837e97bdc13ba44f22fbd6df19ab09b0ccc2761b0df47320a802b",
+  "signature": "02a1c3cc4de00a1243b1dfe442d3e19c6fbf777724b4e9d00f38d72a57419759",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00399"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1290084",
+  "certificate_id": "MN-SC-2026-6470575",
   "skill_id": "mn-real-ollamahandoff",
   "skill_name": "ollama-handoff",
-  "issued_at": "2026-12-13T14:14:50.084Z",
-  "expires_at": "2026-12-20T14:14:50.084Z",
+  "issued_at": "2026-12-20T06:01:10.575Z",
+  "expires_at": "2026-12-27T06:01:10.575Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bd8a94f71309424510bf05d4020abb3de2d7ddbb57b860f1234f78642906a4cc",
+  "signature": "41dcbdedf5798377466e65013ae867700f0e119e6d224c3bfd757432730a583e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-ollamahandoff"
 }

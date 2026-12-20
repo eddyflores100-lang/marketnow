@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1208776",
+  "certificate_id": "MN-SC-2026-6332607",
   "skill_id": "mn-awmcp-obscuramcp",
   "skill_name": "obscura-mcp",
-  "issued_at": "2026-12-13T14:13:28.776Z",
-  "expires_at": "2026-12-20T14:13:28.776Z",
+  "issued_at": "2026-12-20T05:58:52.607Z",
+  "expires_at": "2026-12-27T05:58:52.607Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ee0775add5528bd127ad213ae1a205926debf876e2c1929dcebe678c893220dc",
+  "signature": "d02c389dbc3f818a2719fb81332c1ebc788312a8cb336e2f977125c661103213",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-obscuramcp"
 }

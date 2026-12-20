@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1091581",
+  "certificate_id": "MN-SC-2026-6160458",
   "skill_id": "mn-gen-02178",
   "skill_name": "claude-talk-to-figma-mcp",
-  "issued_at": "2026-12-13T14:11:31.581Z",
-  "expires_at": "2026-12-20T14:11:31.581Z",
+  "issued_at": "2026-12-20T05:56:00.458Z",
+  "expires_at": "2026-12-27T05:56:00.458Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "19787dfe87994a0f0377009a731add74f7886e03c2575ce2d78651209f88f477",
+  "signature": "1decad354f2034d9fe0e1ca85ed0756e4396b5d2f82106962fa9f6e454dc3d0f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02178"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1156181",
+  "certificate_id": "MN-SC-2026-6253768",
   "skill_id": "mn-gen-12059",
   "skill_name": "spec-workflow-mcp",
-  "issued_at": "2026-12-13T14:12:36.181Z",
-  "expires_at": "2026-12-20T14:12:36.181Z",
+  "issued_at": "2026-12-20T05:57:33.768Z",
+  "expires_at": "2026-12-27T05:57:33.768Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f54839591becb52984486b63f3ffbf8e45ced721279dd433299509c9636835df",
+  "signature": "8a3732a49f23815722506d55994643a847536c6fed192263a7312a36a4c59ff8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12059"
 }

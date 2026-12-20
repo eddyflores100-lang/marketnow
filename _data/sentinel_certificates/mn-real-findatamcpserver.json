@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1362578",
+  "certificate_id": "MN-SC-2026-6575051",
   "skill_id": "mn-real-findatamcpserver",
   "skill_name": "finData-mcp-server",
-  "issued_at": "2026-12-13T14:16:02.578Z",
-  "expires_at": "2026-12-20T14:16:02.578Z",
+  "issued_at": "2026-12-20T06:02:55.051Z",
+  "expires_at": "2026-12-27T06:02:55.051Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "658f313c3612453eb1eba8792fe310b8ab5025d132ad81db1cf1ddb43bff0bde",
+  "signature": "c699249ac636c7fcb2dae2f585f0f145917b180a645b14d2f917e5b73bac7e59",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-findatamcpserver"
 }

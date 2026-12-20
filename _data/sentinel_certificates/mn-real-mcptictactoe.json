@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1370536",
+  "certificate_id": "MN-SC-2026-6586500",
   "skill_id": "mn-real-mcptictactoe",
   "skill_name": "mcp-tic-tac-toe",
-  "issued_at": "2026-12-13T14:16:10.536Z",
-  "expires_at": "2026-12-20T14:16:10.536Z",
+  "issued_at": "2026-12-20T06:03:06.500Z",
+  "expires_at": "2026-12-27T06:03:06.500Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b1dd6bdb6e22f62c1ac63578f285ca615f733b768da8be91442804c35b71872e",
+  "signature": "85352ab3022cda635d22e1ed71e230c9793d421caf781a652acb16fea96bd25d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcptictactoe"
 }

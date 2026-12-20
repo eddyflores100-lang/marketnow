@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1230618",
+  "certificate_id": "MN-SC-2026-6365206",
   "skill_id": "mn-awmcp-llmcouncil",
   "skill_name": "llm-council",
-  "issued_at": "2026-12-13T14:13:50.618Z",
-  "expires_at": "2026-12-20T14:13:50.618Z",
+  "issued_at": "2026-12-20T05:59:25.206Z",
+  "expires_at": "2026-12-27T05:59:25.206Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "73ec63035f060eb5297063bd1f2b65e10bfc06787ef356070f3ad4609098e243",
+  "signature": "0f84d6d0353d8ef4d627a42d17e9d8469bf7931f5ca65081399360042d89c50e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-llmcouncil"
 }

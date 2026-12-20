@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1160825",
+  "certificate_id": "MN-SC-2026-6260833",
   "skill_id": "mn-gen-12757",
   "skill_name": "toreador-mcp-server",
-  "issued_at": "2026-12-13T14:12:40.825Z",
-  "expires_at": "2026-12-20T14:12:40.825Z",
+  "issued_at": "2026-12-20T05:57:40.833Z",
+  "expires_at": "2026-12-27T05:57:40.833Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2f36fb5cf634c5588986166df27a3e149ea88d79d79c95a5bd9a025d1997ade3",
+  "signature": "98a856d7f56a59582a142292a250a3f5d7da9fa8cc4714bb8b1f589eab23ae6a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12757"
 }

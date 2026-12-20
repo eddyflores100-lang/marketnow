@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1154213",
+  "certificate_id": "MN-SC-2026-6249973",
   "skill_id": "mn-res-11538",
   "skill_name": "searchatlas-mcp-server",
-  "issued_at": "2026-12-13T14:12:34.213Z",
-  "expires_at": "2026-12-20T14:12:34.213Z",
+  "issued_at": "2026-12-20T05:57:29.973Z",
+  "expires_at": "2026-12-27T05:57:29.973Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "25bf33a685025e7cc9e68742c6a3ce9f65ff0249d0a89ec48b11db599b9263c3",
+  "signature": "f1f6766f3cf67117159ad5fdc91ebf743ac348d5540aeef97261b8e0da8b2d0c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-res-11538"
 }

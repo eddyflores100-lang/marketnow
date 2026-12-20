@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1297123",
+  "certificate_id": "MN-SC-2026-6476032",
   "skill_id": "mn-real-plinkmcp",
   "skill_name": "P-Link-MCP",
-  "issued_at": "2026-12-13T14:14:57.123Z",
-  "expires_at": "2026-12-20T14:14:57.123Z",
+  "issued_at": "2026-12-20T06:01:16.032Z",
+  "expires_at": "2026-12-27T06:01:16.032Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "831540128440eaff4447016b110043e4d7da94dbc068e9a55bf3e2fdda296318",
+  "signature": "f4ea97254b7ab9c2d1df0118b89ca2fa25f055cca59bcd0a91768c67ef6af3fa",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-plinkmcp"
 }

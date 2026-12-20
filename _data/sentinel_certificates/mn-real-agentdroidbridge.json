@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1292106",
+  "certificate_id": "MN-SC-2026-6474172",
   "skill_id": "mn-real-agentdroidbridge",
   "skill_name": "agent-droid-bridge",
-  "issued_at": "2026-12-13T14:14:52.106Z",
-  "expires_at": "2026-12-20T14:14:52.106Z",
+  "issued_at": "2026-12-20T06:01:14.172Z",
+  "expires_at": "2026-12-27T06:01:14.172Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "65bd100161151ff7af638e3f2029ffa10c026aef9643341abf310f80fc1c7467",
+  "signature": "210eec51e801ca8a1cf9d93ef62861a4816b9b75163864319edea3e1c998ccb5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-agentdroidbridge"
 }

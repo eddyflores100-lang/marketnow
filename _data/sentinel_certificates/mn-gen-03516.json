@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1100967",
+  "certificate_id": "MN-SC-2026-6174628",
   "skill_id": "mn-gen-03516",
   "skill_name": "drift",
-  "issued_at": "2026-12-13T14:11:40.967Z",
-  "expires_at": "2026-12-20T14:11:40.967Z",
+  "issued_at": "2026-12-20T05:56:14.628Z",
+  "expires_at": "2026-12-27T05:56:14.628Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "02533d3fc82267c5946d88f23963732e2aaf326291db8994758eb1bdb00d69a4",
+  "signature": "9bd633ba000ef63a0b6268e9e11aa5e3d0dde1f53aea72c2314c84a9ed0f9b40",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03516"
 }

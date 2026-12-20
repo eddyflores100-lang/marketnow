@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1258951",
+  "certificate_id": "MN-SC-2026-6414754",
   "skill_id": "mn-real-mcpconfluent",
   "skill_name": "mcp-confluent",
-  "issued_at": "2026-12-13T14:14:18.951Z",
-  "expires_at": "2026-12-20T14:14:18.951Z",
+  "issued_at": "2026-12-20T06:00:14.754Z",
+  "expires_at": "2026-12-27T06:00:14.754Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f9d97d089e44617000a8cb742b2833cbd88c9336ed8c0805f7773f06c8f477fb",
+  "signature": "e5643f93c35bb984a0bd866e7a92d5057e8eb8fc242c2ed5914d28a5a81ccee3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpconfluent"
 }

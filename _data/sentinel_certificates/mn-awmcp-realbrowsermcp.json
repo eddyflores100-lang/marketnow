@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1209271",
+  "certificate_id": "MN-SC-2026-6333675",
   "skill_id": "mn-awmcp-realbrowsermcp",
   "skill_name": "real-browser-mcp",
-  "issued_at": "2026-12-13T14:13:29.271Z",
-  "expires_at": "2026-12-20T14:13:29.271Z",
+  "issued_at": "2026-12-20T05:58:53.675Z",
+  "expires_at": "2026-12-27T05:58:53.675Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4094b41d207e0207a66e2736e48eb69dfe68903a88f60a0b6b2be22087d0484b",
+  "signature": "a0c923bf6d583117a657678cf7d6ca3545bbd485a5207c5192f7581ee9d4efb1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-realbrowsermcp"
 }

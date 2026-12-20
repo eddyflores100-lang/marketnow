@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1202604",
+  "certificate_id": "MN-SC-2026-6323939",
   "skill_id": "mn-awmcp-interceptmcp",
   "skill_name": "intercept-mcp",
-  "issued_at": "2026-12-13T14:13:22.604Z",
-  "expires_at": "2026-12-20T14:13:22.604Z",
+  "issued_at": "2026-12-20T05:58:43.939Z",
+  "expires_at": "2026-12-27T05:58:43.939Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ae0f250593abb3c7b3e6aac7a891648f7b12889b6c5ba8f123b37e4899dbe5df",
+  "signature": "513902b5846aa66b19b1b4dfd9e56c9e53c09833cf91e0025e9c9ebd4652ec7c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-interceptmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1278664",
+  "certificate_id": "MN-SC-2026-6452023",
   "skill_id": "mn-real-mcpservercircleci",
   "skill_name": "mcp-server-circleci",
-  "issued_at": "2026-12-13T14:14:38.664Z",
-  "expires_at": "2026-12-20T14:14:38.664Z",
+  "issued_at": "2026-12-20T06:00:52.023Z",
+  "expires_at": "2026-12-27T06:00:52.023Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "81b9bf52959eedb3e2dff48a35a79714e85034b7d64b7b731c52188c43671e47",
+  "signature": "dee3afe25b9182e4060ff7d047b7a9af9ebd6c04a13d1516ee8a987a7ce6c743",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpservercircleci"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1217862",
+  "certificate_id": "MN-SC-2026-6346389",
   "skill_id": "mn-awmcp-mcpserverpython",
   "skill_name": "mcp-server-python",
-  "issued_at": "2026-12-13T14:13:37.862Z",
-  "expires_at": "2026-12-20T14:13:37.862Z",
+  "issued_at": "2026-12-20T05:59:06.389Z",
+  "expires_at": "2026-12-27T05:59:06.389Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b43d7b843b12599f935cfea3815655bdd1e8482cf64608775a5b8b0739a9beb8",
+  "signature": "6202afbac8d92c113d6eaaff99c44461d574c3fc04732bede762fe37bf223d01",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpserverpython"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1323186",
+  "certificate_id": "MN-SC-2026-6509814",
   "skill_id": "mn-real-patchistrymcpserver",
   "skill_name": "patchistry-mcp-server",
-  "issued_at": "2026-12-13T14:15:23.186Z",
-  "expires_at": "2026-12-20T14:15:23.186Z",
+  "issued_at": "2026-12-20T06:01:49.814Z",
+  "expires_at": "2026-12-27T06:01:49.814Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5a4912c46c7e71204393f1bce0dd81e7c7bd05c22f637260c6768b43983348b1",
+  "signature": "804f130ca49e33e0d36b3ce34485acadb91b055bb9dad1f8c4217220a2dc5897",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-patchistrymcpserver"
 }

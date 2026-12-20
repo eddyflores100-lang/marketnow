@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1278440",
+  "certificate_id": "MN-SC-2026-6451662",
   "skill_id": "mn-real-memorydetective",
   "skill_name": "memorydetective",
-  "issued_at": "2026-12-13T14:14:38.440Z",
-  "expires_at": "2026-12-20T14:14:38.440Z",
+  "issued_at": "2026-12-20T06:00:51.662Z",
+  "expires_at": "2026-12-27T06:00:51.662Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4c9505e54f9bafffe10b535f4bce2360c55fec50ec5723ed1f634691c526ec4a",
+  "signature": "e3f5abbf2fd6272c7c84114f31e7855fc50674a1a71acb0e5da1021b4525b0e8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-memorydetective"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1287534",
+  "certificate_id": "MN-SC-2026-6465931",
   "skill_id": "mn-real-repocrunch",
   "skill_name": "repocrunch",
-  "issued_at": "2026-12-13T14:14:47.534Z",
-  "expires_at": "2026-12-20T14:14:47.534Z",
+  "issued_at": "2026-12-20T06:01:05.931Z",
+  "expires_at": "2026-12-27T06:01:05.931Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "80fa0093e06d1592d62942381b8e4fab61359cf4475e3b6b2c3911c2173b5f58",
+  "signature": "5c479862463a200606500764c45053d72fd592baea94f0932a924a35e84b35c7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-repocrunch"
 }

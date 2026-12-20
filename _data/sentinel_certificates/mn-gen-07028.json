@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1125166",
+  "certificate_id": "MN-SC-2026-6208897",
   "skill_id": "mn-gen-07028",
   "skill_name": "mcp-local-rag",
-  "issued_at": "2026-12-13T14:12:05.166Z",
-  "expires_at": "2026-12-20T14:12:05.166Z",
+  "issued_at": "2026-12-20T05:56:48.897Z",
+  "expires_at": "2026-12-27T05:56:48.897Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c32d9cac88073a1fca32826f35e521f8cd390462069f243f82e93ae86970b067",
+  "signature": "8fecc3e8de3e4b884872e9b6ebf4a6bbcd1fea4d56da872f6dc83d8c4d003c33",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07028"
 }

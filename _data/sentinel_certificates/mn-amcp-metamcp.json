@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1172086",
+  "certificate_id": "MN-SC-2026-6277009",
   "skill_id": "mn-amcp-metamcp",
   "skill_name": "metamcp",
-  "issued_at": "2026-12-13T14:12:52.086Z",
-  "expires_at": "2026-12-20T14:12:52.086Z",
+  "issued_at": "2026-12-20T05:57:57.009Z",
+  "expires_at": "2026-12-27T05:57:57.009Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "647417f5516b6c37925dcb1972219dec0f9997803de59663501b53728a2fc6e3",
+  "signature": "2c8641a1e7a23ddfce9b5b41cc5aa9fe8e9ee5014ca6f486028967810918abb1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-amcp-metamcp"
 }

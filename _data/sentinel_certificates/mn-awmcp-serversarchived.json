@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1208354",
+  "certificate_id": "MN-SC-2026-6331788",
   "skill_id": "mn-awmcp-serversarchived",
   "skill_name": "servers-archived",
-  "issued_at": "2026-12-13T14:13:28.354Z",
-  "expires_at": "2026-12-20T14:13:28.354Z",
+  "issued_at": "2026-12-20T05:58:51.788Z",
+  "expires_at": "2026-12-27T05:58:51.788Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6decf35b75f5951f8d972335a2cd611da5d38cfa89e6061e101192c212bff4f5",
+  "signature": "b86e0a765ffa55a34cb9e4f2c852a87e0c09b12d0d3b4f2439f234069c7379e0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-serversarchived"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1370935",
+  "certificate_id": "MN-SC-2026-6587123",
   "skill_id": "mn-real-wemomcpserver",
   "skill_name": "wemo-mcp-server",
-  "issued_at": "2026-12-13T14:16:10.935Z",
-  "expires_at": "2026-12-20T14:16:10.935Z",
+  "issued_at": "2026-12-20T06:03:07.123Z",
+  "expires_at": "2026-12-27T06:03:07.123Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5ad9124ecf91792219b605b0920aefd5fe9d3852992831bcad3345357984b6a8",
+  "signature": "532424a9a4976e0c2937a3283cfff8edb9c876244b075a5045ac3427c5641f4d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-wemomcpserver"
 }

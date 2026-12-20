@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1095273",
+  "certificate_id": "MN-SC-2026-6166344",
   "skill_id": "mn-gen-02748",
   "skill_name": "context-memory",
-  "issued_at": "2026-12-13T14:11:35.273Z",
-  "expires_at": "2026-12-20T14:11:35.273Z",
+  "issued_at": "2026-12-20T05:56:06.344Z",
+  "expires_at": "2026-12-27T05:56:06.344Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7da827879b80796d546bb48678cc9f8c6ca02bb74707d76048ca5b6220e1a3d3",
+  "signature": "7f3280eaa1df699279198a2d36251a8673e71ec95c0cc4dd1357ada6c774b0bb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02748"
 }

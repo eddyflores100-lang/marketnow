@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1134638",
+  "certificate_id": "MN-SC-2026-6222107",
   "skill_id": "mn-gen-07910",
   "skill_name": "mcp-shrimp-task-manager",
-  "issued_at": "2026-12-13T14:12:14.638Z",
-  "expires_at": "2026-12-20T14:12:14.638Z",
+  "issued_at": "2026-12-20T05:57:02.107Z",
+  "expires_at": "2026-12-27T05:57:02.107Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bc6d38436b7fbbe773944c350adc731c49da2c93e81324511fed5643c07ee0a2",
+  "signature": "85fc98fa4a75f1f9ddccec7702e484a28305230d102ec1cde2d05518c17b5af9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07910"
 }

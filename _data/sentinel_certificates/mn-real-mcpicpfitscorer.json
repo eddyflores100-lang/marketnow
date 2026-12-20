@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1257841",
+  "certificate_id": "MN-SC-2026-6412658",
   "skill_id": "mn-real-mcpicpfitscorer",
   "skill_name": "mcp-icp-fit-scorer",
-  "issued_at": "2026-12-13T14:14:17.841Z",
-  "expires_at": "2026-12-20T14:14:17.841Z",
+  "issued_at": "2026-12-20T06:00:12.658Z",
+  "expires_at": "2026-12-27T06:00:12.658Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "808e4f0d976e02ea7d2f612c617db26004f9c4909b1448a4eb225fc2ce7d1a78",
+  "signature": "25d1e534a219fc3b07502272a77a986f4957f61d665dee7b911542c31926d9e3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpicpfitscorer"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1293173",
+  "certificate_id": "MN-SC-2026-6475634",
   "skill_id": "mn-real-claudecriticalrulesm",
   "skill_name": "claude-critical-rules-mcp",
-  "issued_at": "2026-12-13T14:14:53.173Z",
-  "expires_at": "2026-12-20T14:14:53.173Z",
+  "issued_at": "2026-12-20T06:01:15.634Z",
+  "expires_at": "2026-12-27T06:01:15.634Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5550235d0de7e3feeddec42bdbfdd48881d1aeeabb802c97cb30dd8cffb0f56c",
+  "signature": "f81db32f8d34704a37bad3fda0d75ffb4feaffbac74d84178118f54a570d3bd7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-claudecriticalrulesm"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1349674",
+  "certificate_id": "MN-SC-2026-6553787",
   "skill_id": "mn-real-etfflowmcp",
   "skill_name": "etf-flow-mcp",
-  "issued_at": "2026-12-13T14:15:49.674Z",
-  "expires_at": "2026-12-20T14:15:49.674Z",
+  "issued_at": "2026-12-20T06:02:33.787Z",
+  "expires_at": "2026-12-27T06:02:33.787Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "24c4923324af8ca60bedbb81fd39c87e087b77dbf66fb352f48668fa60039b55",
+  "signature": "0d4f51f9400fc861b1d28e93f2c309f8b6220283d92cadd029f6bf61e7a4a880",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-etfflowmcp"
 }

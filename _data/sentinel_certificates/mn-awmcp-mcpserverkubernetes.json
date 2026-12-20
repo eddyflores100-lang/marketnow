@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1215665",
+  "certificate_id": "MN-SC-2026-6342721",
   "skill_id": "mn-awmcp-mcpserverkubernetes",
   "skill_name": "mcp-server-kubernetes",
-  "issued_at": "2026-12-13T14:13:35.665Z",
-  "expires_at": "2026-12-20T14:13:35.665Z",
+  "issued_at": "2026-12-20T05:59:02.721Z",
+  "expires_at": "2026-12-27T05:59:02.721Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 0,
   "max_score": 10,
@@ -29,14 +29,14 @@
   "artifact": {
     "bound": true,
     "source": "npm",
-    "version": "4.2.3",
-    "shasum": "0997cd1dde68bd25117f52884c687e2669d948c1",
-    "integrity": "sha512-jKsGXMghOrn8IVRl7VVZGi/f5P+XVWLq0iZi6JuoogG4ZYI4QT582o2GPxzdYKcyYMkEoA3kpZBQ57wogQ3lnw==",
-    "tarball_bytes": 80752,
-    "resolved_at": "2026-11-28T14:27:16.747Z"
+    "version": "4.2.5",
+    "shasum": "d12ad9a97874d27b2166aaad7cab122934a21c71",
+    "integrity": "sha512-R693hreeIlr9ZHCzHUV0z6Ni2IxQ5V6h5fcquuL9lCat3wCGve2AQJaFwvwk1Y4P2L7zjP8Rocu5w0emA2cFkw==",
+    "tarball_bytes": 87581,
+    "resolved_at": "2026-12-16T01:27:22.133Z"
   },
   "cert_v": 2,
-  "signature": "4808c928937f668b5b20c4e52f2fe0e3111037dfe31bedf974222122181136d5",
+  "signature": "47dc0dddade30e0a0d70d7560c16a5edaea3fa5787f14e4b9743b08cb297388a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpserverkubernetes"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1113898",
+  "certificate_id": "MN-SC-2026-6192933",
   "skill_id": "mn-gen-05273",
   "skill_name": "jenkins-mcp-server",
-  "issued_at": "2026-12-13T14:11:53.898Z",
-  "expires_at": "2026-12-20T14:11:53.898Z",
+  "issued_at": "2026-12-20T05:56:32.933Z",
+  "expires_at": "2026-12-27T05:56:32.933Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9ae851ac0ddaadc03490f684f053ddc8d112b0fdaa11531a43fc292f9c938c45",
+  "signature": "bbe2e482e12e54a0b50cc049cf96737f1ec0c2a6f925d1da53e17a22d200616a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05273"
 }

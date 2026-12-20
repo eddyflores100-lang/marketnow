@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1226731",
+  "certificate_id": "MN-SC-2026-6359994",
   "skill_id": "mn-awmcp-prologreasoner",
   "skill_name": "prolog-reasoner",
-  "issued_at": "2026-12-13T14:13:46.731Z",
-  "expires_at": "2026-12-20T14:13:46.731Z",
+  "issued_at": "2026-12-20T05:59:19.994Z",
+  "expires_at": "2026-12-27T05:59:19.994Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fbab1b53324de83f7bbfbff5efb4dc885a79394d326470590c814eb551e2f3de",
+  "signature": "dba41c45fa810908d4e0d7eec707903a85dba4ce22fc2f8674518642c5868262",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-prologreasoner"
 }

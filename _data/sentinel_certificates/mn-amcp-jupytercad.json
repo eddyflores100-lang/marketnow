@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1173308",
+  "certificate_id": "MN-SC-2026-6278715",
   "skill_id": "mn-amcp-jupytercad",
   "skill_name": "JupyterCAD",
-  "issued_at": "2026-12-13T14:12:53.308Z",
-  "expires_at": "2026-12-20T14:12:53.308Z",
+  "issued_at": "2026-12-20T05:57:58.715Z",
+  "expires_at": "2026-12-27T05:57:58.715Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "65b8c722619b65823098c060648a2d0c3c19fe774fb2d6c0c0e59bf9c22379a5",
+  "signature": "55c75475109fd7052c5ed56683148cf586f58cc8a43310aa85e93b40cd8867d7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-amcp-jupytercad"
 }

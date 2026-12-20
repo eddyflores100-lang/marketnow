@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1211688",
+  "certificate_id": "MN-SC-2026-6337053",
   "skill_id": "mn-awmcp-pageshotapi",
   "skill_name": "pageshot-api",
-  "issued_at": "2026-12-13T14:13:31.688Z",
-  "expires_at": "2026-12-20T14:13:31.688Z",
+  "issued_at": "2026-12-20T05:58:57.053Z",
+  "expires_at": "2026-12-27T05:58:57.053Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dc641669141fb7a27e5553b3a504dc2f007812b721056d99cc27194ccfead5d8",
+  "signature": "a574c1030639e6ed2bdc13ccfa83f3d69484fa213513d1a57ccf71dce6f9a70a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-pageshotapi"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1173560",
+  "certificate_id": "MN-SC-2026-6279114",
   "skill_id": "mn-amcp-magg",
   "skill_name": "magg",
-  "issued_at": "2026-12-13T14:12:53.560Z",
-  "expires_at": "2026-12-20T14:12:53.560Z",
+  "issued_at": "2026-12-20T05:57:59.114Z",
+  "expires_at": "2026-12-27T05:57:59.114Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0a5ce29d071a02780e5b847ff36b209d62680d93aa2790a36c938385f54a5cef",
+  "signature": "9ae06a10222076394c8b3a62f34f62fbd626353cc395903828185ad5429b0f33",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-amcp-magg"
 }

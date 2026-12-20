@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1165242",
+  "certificate_id": "MN-SC-2026-6267013",
   "skill_id": "mn-gen-13307",
   "skill_name": "wc26-mcp",
-  "issued_at": "2026-12-13T14:12:45.242Z",
-  "expires_at": "2026-12-20T14:12:45.242Z",
+  "issued_at": "2026-12-20T05:57:47.013Z",
+  "expires_at": "2026-12-27T05:57:47.013Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ac6905fabf8071436b620ffe7455b3829549f77a4939e2527ea16d7bef53b3f9",
+  "signature": "668acc301ff330d1f21977e418ca6f018795b8cf00865766768b805f3a2ba0da",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13307"
 }

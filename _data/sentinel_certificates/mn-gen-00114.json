@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1077285",
+  "certificate_id": "MN-SC-2026-6140833",
   "skill_id": "mn-gen-00114",
   "skill_name": "acheron-mcp-server",
-  "issued_at": "2026-12-13T14:11:17.285Z",
-  "expires_at": "2026-12-20T14:11:17.285Z",
+  "issued_at": "2026-12-20T05:55:40.833Z",
+  "expires_at": "2026-12-27T05:55:40.833Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e792e8527877406241f54195f799a9cb1479ae3763aa82bb6d458a28a3bff31c",
+  "signature": "5984afde5c249e9952f1ec50cfb0af1dc6ebe58aa0781c2f96384c6b63018fee",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00114"
 }

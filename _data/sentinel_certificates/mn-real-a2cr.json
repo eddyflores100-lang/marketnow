@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1371768",
+  "certificate_id": "MN-SC-2026-6588480",
   "skill_id": "mn-real-a2cr",
   "skill_name": "a2cr",
-  "issued_at": "2026-12-13T14:16:11.768Z",
-  "expires_at": "2026-12-20T14:16:11.768Z",
+  "issued_at": "2026-12-20T06:03:08.480Z",
+  "expires_at": "2026-12-27T06:03:08.480Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f1c13768738418bc94444fe5cceb3381be16d2ea287595028295fe5fb62d5755",
+  "signature": "856f882cfecc27dc8c5483693a967d2a87e02b9d3d369de6c8a2b1e4b6be5911",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-a2cr"
 }

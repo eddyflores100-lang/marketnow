@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1325472",
+  "certificate_id": "MN-SC-2026-6513382",
   "skill_id": "mn-real-chisel",
   "skill_name": "Chisel",
-  "issued_at": "2026-12-13T14:15:25.472Z",
-  "expires_at": "2026-12-20T14:15:25.472Z",
+  "issued_at": "2026-12-20T06:01:53.382Z",
+  "expires_at": "2026-12-27T06:01:53.382Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "41623366cba9297292907463158fcd7d0bb8033fb408c8d8658356cc1ae6b198",
+  "signature": "61def636bd84ec2c9771841a406ec32cc7acffa296b5c7de1e8879b923828be6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-chisel"
 }

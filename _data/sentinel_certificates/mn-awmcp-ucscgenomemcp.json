@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1198274",
+  "certificate_id": "MN-SC-2026-6316708",
   "skill_id": "mn-awmcp-ucscgenomemcp",
   "skill_name": "ucsc-genome-mcp",
-  "issued_at": "2026-12-13T14:13:18.274Z",
-  "expires_at": "2026-12-20T14:13:18.274Z",
+  "issued_at": "2026-12-20T05:58:36.708Z",
+  "expires_at": "2026-12-27T05:58:36.708Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6894223cf1b36ae6041d16d504b0fa2ce71e4ed4cd9292bff674c62c5bf9c2dc",
+  "signature": "50eb8cf0cb2f7c52ccfdf2471bd82c29815f4003c52de9d613b7c9cfcd8c16c4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-ucscgenomemcp"
 }

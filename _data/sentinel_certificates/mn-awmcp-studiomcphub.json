@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1189934",
+  "certificate_id": "MN-SC-2026-6304261",
   "skill_id": "mn-awmcp-studiomcphub",
   "skill_name": "studiomcphub",
-  "issued_at": "2026-12-13T14:13:09.934Z",
-  "expires_at": "2026-12-20T14:13:09.934Z",
+  "issued_at": "2026-12-20T05:58:24.261Z",
+  "expires_at": "2026-12-27T05:58:24.261Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c2e8964a1bed29f96382899b36bad9a72f51c7b768fb1f1ca20ceb077db373d4",
+  "signature": "2d79c5f2cc404af6892093eb3762bf397cefa07488e30d6a5ed33102e9d8c30f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-studiomcphub"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1275614",
+  "certificate_id": "MN-SC-2026-6447382",
   "skill_id": "mn-real-webhooktestermcp",
   "skill_name": "webhook-tester-mcp",
-  "issued_at": "2026-12-13T14:14:35.614Z",
-  "expires_at": "2026-12-20T14:14:35.614Z",
+  "issued_at": "2026-12-20T06:00:47.382Z",
+  "expires_at": "2026-12-27T06:00:47.382Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2d3c0b0cdaf37d8a7c3e3ef15b1f3440eccfeadd71955d63cc07742fef696ffa",
+  "signature": "a3436eb6493993eb843bc87eb300d6bd0d751d09b4335a71e4ed25ca0312aedc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-webhooktestermcp"
 }

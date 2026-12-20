@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1091660",
+  "certificate_id": "MN-SC-2026-6160589",
   "skill_id": "mn-gen-02180",
   "skill_name": "integrations",
-  "issued_at": "2026-12-13T14:11:31.660Z",
-  "expires_at": "2026-12-20T14:11:31.660Z",
+  "issued_at": "2026-12-20T05:56:00.589Z",
+  "expires_at": "2026-12-27T05:56:00.589Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fec1cfdf846238a6a389ecb64def64f24cfa47ca2e9b2a17d495bf5a9bdbb88a",
+  "signature": "d25aaf1253f76ce8a2ab4b918c9cfef6f37289a465f596247cd48a9d9a861770",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02180"
 }

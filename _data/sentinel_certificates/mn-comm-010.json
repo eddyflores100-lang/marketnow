@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1169275",
+  "certificate_id": "MN-SC-2026-6272745",
   "skill_id": "mn-comm-010",
   "skill_name": "mcp-server-calculator",
-  "issued_at": "2026-12-13T14:12:49.275Z",
-  "expires_at": "2026-12-20T14:12:49.275Z",
+  "issued_at": "2026-12-20T05:57:52.745Z",
+  "expires_at": "2026-12-27T05:57:52.745Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "799c78a48c34ac6283c15eefd6ca62342167019d07d8b039978b137db26c7078",
+  "signature": "db7a08fe8d1e6875c672172619bc520f9ea6e207b8542c15336f4fcf8888fff0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-comm-010"
 }

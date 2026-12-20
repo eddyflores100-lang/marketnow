@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1374212",
+  "certificate_id": "MN-SC-2026-6592285",
   "skill_id": "mn-real-beeveratlas",
   "skill_name": "beever-atlas",
-  "issued_at": "2026-12-13T14:16:14.212Z",
-  "expires_at": "2026-12-20T14:16:14.212Z",
+  "issued_at": "2026-12-20T06:03:12.285Z",
+  "expires_at": "2026-12-27T06:03:12.285Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e55c94739156b9753b01bee90ac01c7ef75d7567dc787faa0887b5c785b98e50",
+  "signature": "35394348ae50845b4c38a2aa008c36268562c846b91679960bad77f84f40ae24",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-beeveratlas"
 }

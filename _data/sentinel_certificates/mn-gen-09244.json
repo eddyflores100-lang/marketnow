@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1140956",
+  "certificate_id": "MN-SC-2026-6230683",
   "skill_id": "mn-gen-09244",
   "skill_name": "magic",
-  "issued_at": "2026-12-13T14:12:20.956Z",
-  "expires_at": "2026-12-20T14:12:20.956Z",
+  "issued_at": "2026-12-20T05:57:10.683Z",
+  "expires_at": "2026-12-27T05:57:10.683Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7157aae4dc994fc50709b44fba6d5919bce9ec30c886d1e632c28f274f5cfb15",
+  "signature": "43ff81ae291b5c310a7c3204a13bc046825b2e1ca00e817288ce8fe9b515aa20",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09244"
 }

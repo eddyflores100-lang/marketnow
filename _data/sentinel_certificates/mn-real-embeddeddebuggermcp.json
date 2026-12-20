@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1320603",
+  "certificate_id": "MN-SC-2026-6506181",
   "skill_id": "mn-real-embeddeddebuggermcp",
   "skill_name": "embedded-debugger-mcp",
-  "issued_at": "2026-12-13T14:15:20.603Z",
-  "expires_at": "2026-12-20T14:15:20.603Z",
+  "issued_at": "2026-12-20T06:01:46.181Z",
+  "expires_at": "2026-12-27T06:01:46.181Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "01ee43a6c69c4b73750ef0b474d5730d3f1407ba1592adfde1917f60df9cbca4",
+  "signature": "8df71b3ddcbb4a299a3f1429022f2358cc43516a80e3a74420223f86e81f7668",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-embeddeddebuggermcp"
 }

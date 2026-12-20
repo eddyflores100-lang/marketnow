@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1255512",
+  "certificate_id": "MN-SC-2026-6403723",
   "skill_id": "mn-real-neurodock",
   "skill_name": "neurodock",
-  "issued_at": "2026-12-13T14:14:15.512Z",
-  "expires_at": "2026-12-20T14:14:15.512Z",
+  "issued_at": "2026-12-20T06:00:03.723Z",
+  "expires_at": "2026-12-27T06:00:03.723Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "42083eba4344ea5bbd0e963c21829a590e00747ec7b78f39afc45d01547dfc04",
+  "signature": "f161ac11226dd8380ca361560cb3506e21435425c041704786fac23cb5a5c970",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-neurodock"
 }

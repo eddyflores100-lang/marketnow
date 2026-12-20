@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1081425",
+  "certificate_id": "MN-SC-2026-6146177",
   "skill_id": "mn-ai-00639",
   "skill_name": "airtable-mcp",
-  "issued_at": "2026-12-13T14:11:21.425Z",
-  "expires_at": "2026-12-20T14:11:21.425Z",
+  "issued_at": "2026-12-20T05:55:46.177Z",
+  "expires_at": "2026-12-27T05:55:46.177Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b33df66429838ba9bcb52a67d0910e0b09940aee8fc71cb0245213c48e1ad162",
+  "signature": "59dc48f5777e7648e941233fefd8fb316fbf3235bfc41f50bb245fc796e7f0b8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-00639"
 }

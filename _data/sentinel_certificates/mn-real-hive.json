@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1383405",
+  "certificate_id": "MN-SC-2026-6606105",
   "skill_id": "mn-real-hive",
   "skill_name": "hive",
-  "issued_at": "2026-12-13T14:16:23.405Z",
-  "expires_at": "2026-12-20T14:16:23.405Z",
+  "issued_at": "2026-12-20T06:03:26.105Z",
+  "expires_at": "2026-12-27T06:03:26.105Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5fef230e5e10cca40fb74b1a266bb3895eed7b1c2d064fd27e77fbd0abaea056",
+  "signature": "a33e2fe82a5e67af5a3c3d1fbe9c09df49d4006db0f70bbabd1e48fc5e35bcf0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-hive"
 }

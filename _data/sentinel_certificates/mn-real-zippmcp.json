@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1335416",
+  "certificate_id": "MN-SC-2026-6529160",
   "skill_id": "mn-real-zippmcp",
   "skill_name": "zipp-mcp",
-  "issued_at": "2026-12-13T14:15:35.416Z",
-  "expires_at": "2026-12-20T14:15:35.416Z",
+  "issued_at": "2026-12-20T06:02:09.160Z",
+  "expires_at": "2026-12-27T06:02:09.160Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c5f16a82db3b8dc00c5c63c1ad22fd01a0fb1bda463bd0ff191dd53e3e708ec3",
+  "signature": "bd8119ef8508655ee0fc11d5e0586d0785b7a5e24bba62cc5e763b3eb81a0bfe",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-zippmcp"
 }

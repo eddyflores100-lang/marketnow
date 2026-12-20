@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1347567",
+  "certificate_id": "MN-SC-2026-6545605",
   "skill_id": "mn-real-cryptoorderbookmcp",
   "skill_name": "crypto-orderbook-mcp",
-  "issued_at": "2026-12-13T14:15:47.567Z",
-  "expires_at": "2026-12-20T14:15:47.567Z",
+  "issued_at": "2026-12-20T06:02:25.605Z",
+  "expires_at": "2026-12-27T06:02:25.605Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "09c5f81f026cd302aa7d6b8dc450a7e56edcbfd899e2f7f1cc2ebc71e261c768",
+  "signature": "7fd790571652c25d01758b18078e6521f900a1a51938d1290c38eaefafcc101f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cryptoorderbookmcp"
 }

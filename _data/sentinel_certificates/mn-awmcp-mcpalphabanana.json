@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1194336",
+  "certificate_id": "MN-SC-2026-6311216",
   "skill_id": "mn-awmcp-mcpalphabanana",
   "skill_name": "mcp-alphabanana",
-  "issued_at": "2026-12-13T14:13:14.336Z",
-  "expires_at": "2026-12-20T14:13:14.336Z",
+  "issued_at": "2026-12-20T05:58:31.216Z",
+  "expires_at": "2026-12-27T05:58:31.216Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a3e44dfea8c74dcb31d0b0dfa70ecec5d9dcdf6f8ac5d17021f6a5709f22c3a8",
+  "signature": "fafd2f7754399e104385c7b360d491919a26362bce2937898409b14c612e43a6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpalphabanana"
 }

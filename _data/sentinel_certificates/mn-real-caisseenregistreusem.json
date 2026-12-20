@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1268480",
+  "certificate_id": "MN-SC-2026-6431342",
   "skill_id": "mn-real-caisseenregistreusem",
   "skill_name": "caisse-enregistreuse-mcp-server",
-  "issued_at": "2026-12-13T14:14:28.480Z",
-  "expires_at": "2026-12-20T14:14:28.480Z",
+  "issued_at": "2026-12-20T06:00:31.342Z",
+  "expires_at": "2026-12-27T06:00:31.342Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3f594ae104c0155517cfe516cb153c1c7749c573c0a9adb3bf7fe4e379288d3e",
+  "signature": "5508fbbaaf9f78114607bfc50e426f526cb7771cdcaf0816d1619f779653fd77",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-caisseenregistreusem"
 }

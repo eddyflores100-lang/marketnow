@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1149412",
+  "certificate_id": "MN-SC-2026-6243252",
   "skill_id": "mn-gen-10795",
   "skill_name": "devpulse-mcp",
-  "issued_at": "2026-12-13T14:12:29.412Z",
-  "expires_at": "2026-12-20T14:12:29.412Z",
+  "issued_at": "2026-12-20T05:57:23.252Z",
+  "expires_at": "2026-12-27T05:57:23.252Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4d6d640e662fb672ad2b61beba24134e766538061ed28c9a2618b39b0ac9ec9c",
+  "signature": "f3dea1168960a9e647d785082e6d9b0a0617f23d293797288ea3824a5f3d2a8e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-10795"
 }

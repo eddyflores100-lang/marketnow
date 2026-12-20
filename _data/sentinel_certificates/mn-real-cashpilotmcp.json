@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1339636",
+  "certificate_id": "MN-SC-2026-6535243",
   "skill_id": "mn-real-cashpilotmcp",
   "skill_name": "cashpilot-mcp",
-  "issued_at": "2026-12-13T14:15:39.636Z",
-  "expires_at": "2026-12-20T14:15:39.636Z",
+  "issued_at": "2026-12-20T06:02:15.243Z",
+  "expires_at": "2026-12-27T06:02:15.243Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cbb58e63e51fc2aebec92c6e4f4f0e9f916fe6520fad0b07faa6bdf430a7cd0d",
+  "signature": "e785331f01d455256937b55c61460ce3de8293cf2db88130f249eb23ae8b131a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cashpilotmcp"
 }

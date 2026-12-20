@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1316682",
+  "certificate_id": "MN-SC-2026-6499589",
   "skill_id": "mn-real-qaprobe",
   "skill_name": "qa-probe",
-  "issued_at": "2026-12-13T14:15:16.682Z",
-  "expires_at": "2026-12-20T14:15:16.682Z",
+  "issued_at": "2026-12-20T06:01:39.589Z",
+  "expires_at": "2026-12-27T06:01:39.589Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4bf2493a30e913d55cf4e51ba0eaccc600f0b691be5a784cefbdfd0554e240ea",
+  "signature": "d85a152d9a0b80dc50fed78561db62318c596784ec66c8b59351d9cdf2f2061a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-qaprobe"
 }

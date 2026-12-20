@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1224866",
+  "certificate_id": "MN-SC-2026-6357142",
   "skill_id": "mn-awmcp-nodecodesandboxmcp",
   "skill_name": "node-code-sandbox-mcp",
-  "issued_at": "2026-12-13T14:13:44.866Z",
-  "expires_at": "2026-12-20T14:13:44.866Z",
+  "issued_at": "2026-12-20T05:59:17.142Z",
+  "expires_at": "2026-12-27T05:59:17.142Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d736b770a7694ee95b4a110e396a639e2b7d3869473f25bfeef6f64d6cbfaaa3",
+  "signature": "f1ccef5ccd08f6d90343b5bdd5b3cf0e7cea9f1b1066390d160a1e7aa58de885",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-nodecodesandboxmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1164491",
+  "certificate_id": "MN-SC-2026-6265960",
   "skill_id": "mn-gen-13255",
   "skill_name": "mcp-golang",
-  "issued_at": "2026-12-13T14:12:44.491Z",
-  "expires_at": "2026-12-20T14:12:44.491Z",
+  "issued_at": "2026-12-20T05:57:45.960Z",
+  "expires_at": "2026-12-27T05:57:45.960Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7eb202d77fac7cd130824f2fe1f68a2401846bedb97cc14394adfc3b5afa863c",
+  "signature": "05db46e1000033230f1972dcc57ef5467e729cb9c519ca856f49a470b5e122bd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13255"
 }

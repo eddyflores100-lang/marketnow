@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1147400",
+  "certificate_id": "MN-SC-2026-6240355",
   "skill_id": "mn-net-10406",
   "skill_name": "piapi-mcp-server",
-  "issued_at": "2026-12-13T14:12:27.400Z",
-  "expires_at": "2026-12-20T14:12:27.400Z",
+  "issued_at": "2026-12-20T05:57:20.355Z",
+  "expires_at": "2026-12-27T05:57:20.355Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9e0e773d70c492df9cea1f5f7c7a72aea83864a822bc762cf84e96297dc4b83f",
+  "signature": "cb6324aa1a0908a9ff478f8b7cd0c2992bfcc84e9948df824bd9588ed03b66fb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-net-10406"
 }

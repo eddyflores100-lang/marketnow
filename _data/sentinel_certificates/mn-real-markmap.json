@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1380495",
+  "certificate_id": "MN-SC-2026-6602283",
   "skill_id": "mn-real-markmap",
   "skill_name": "markmap",
-  "issued_at": "2026-12-13T14:16:20.495Z",
-  "expires_at": "2026-12-20T14:16:20.495Z",
+  "issued_at": "2026-12-20T06:03:22.283Z",
+  "expires_at": "2026-12-27T06:03:22.283Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "972abf8837e574edb18988ddd160d4b2f69e79a1d3ef62061ffa8a6117408199",
+  "signature": "617c25ee56d81cd4ae60975f259637646ed673bb71098375b2f36340a2f927b0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-markmap"
 }

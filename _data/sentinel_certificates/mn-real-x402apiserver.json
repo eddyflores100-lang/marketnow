@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1337919",
+  "certificate_id": "MN-SC-2026-6533071",
   "skill_id": "mn-real-x402apiserver",
   "skill_name": "x402-api-server",
-  "issued_at": "2026-12-13T14:15:37.919Z",
-  "expires_at": "2026-12-20T14:15:37.919Z",
+  "issued_at": "2026-12-20T06:02:13.071Z",
+  "expires_at": "2026-12-27T06:02:13.071Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "18185cfb2998d8b0b6d81876e8633aeaa4529e174cec3a849bb0fc10cdd76a5a",
+  "signature": "4af165fc498255b4276e95118bb129a94683d9d642bfb8e71a043f634aec75c9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-x402apiserver"
 }

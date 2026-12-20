@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1233736",
+  "certificate_id": "MN-SC-2026-6369340",
   "skill_id": "mn-awmcp-vscodemcpserver",
   "skill_name": "vscode-mcp-server",
-  "issued_at": "2026-12-13T14:13:53.736Z",
-  "expires_at": "2026-12-20T14:13:53.736Z",
+  "issued_at": "2026-12-20T05:59:29.340Z",
+  "expires_at": "2026-12-27T05:59:29.340Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "daffd89498856d7a11c297d69f70fb9397c72a88fd7d81360ad7cf7095580438",
+  "signature": "c7b36f881a9361181da3ff36d8601a61dbf930ddc6488ef46f21ecc494ec3be4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-vscodemcpserver"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1215886",
+  "certificate_id": "MN-SC-2026-6342966",
   "skill_id": "mn-awmcp-dockermcpserver",
   "skill_name": "docker-mcp-server",
-  "issued_at": "2026-12-13T14:13:35.886Z",
-  "expires_at": "2026-12-20T14:13:35.886Z",
+  "issued_at": "2026-12-20T05:59:02.966Z",
+  "expires_at": "2026-12-27T05:59:02.966Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b20ea2b48fca35552aa37938d624ee9bb4b0029aff60a00cbe9cf2d556457689",
+  "signature": "90805bb69f0b1fd41a2e969d09e2db1ef7c8a6c80fbb4a081fce7737622c156e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-dockermcpserver"
 }

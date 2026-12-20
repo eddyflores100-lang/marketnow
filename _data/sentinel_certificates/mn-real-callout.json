@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1282000",
+  "certificate_id": "MN-SC-2026-6456837",
   "skill_id": "mn-real-callout",
   "skill_name": "callout",
-  "issued_at": "2026-12-13T14:14:42.000Z",
-  "expires_at": "2026-12-20T14:14:42.000Z",
+  "issued_at": "2026-12-20T06:00:56.837Z",
+  "expires_at": "2026-12-27T06:00:56.837Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "42aea243bbd81ea4a2bf89e8142a0620f947e130fb8ae4427b21a389fcbacf54",
+  "signature": "de99e183d8c83623760dad10b43202fb96b62326fa1e7bfb3a84d88c0d0071e7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-callout"
 }

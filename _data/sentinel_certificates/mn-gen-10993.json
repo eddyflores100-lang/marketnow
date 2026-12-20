@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1149982",
+  "certificate_id": "MN-SC-2026-6244173",
   "skill_id": "mn-gen-10993",
   "skill_name": "ragie-mcp-server",
-  "issued_at": "2026-12-13T14:12:29.982Z",
-  "expires_at": "2026-12-20T14:12:29.982Z",
+  "issued_at": "2026-12-20T05:57:24.173Z",
+  "expires_at": "2026-12-27T05:57:24.173Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4ff1d44e867506e33fa265df5cfd1ff537cfebb8d9247604b5024dfbd61008a7",
+  "signature": "eb569ef32975e7a5773188a30f5b8bdc20d3a62a4849d2f7134693065454fa13",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-10993"
 }

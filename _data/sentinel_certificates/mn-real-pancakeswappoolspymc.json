@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1350192",
+  "certificate_id": "MN-SC-2026-6554655",
   "skill_id": "mn-real-pancakeswappoolspymc",
   "skill_name": "pancakeswap-poolspy-mcp",
-  "issued_at": "2026-12-13T14:15:50.192Z",
-  "expires_at": "2026-12-20T14:15:50.192Z",
+  "issued_at": "2026-12-20T06:02:34.655Z",
+  "expires_at": "2026-12-27T06:02:34.655Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "93fc73de8898a901e1b520c6a2610a02458a8bca3843654832adceaa4051f55f",
+  "signature": "abe89b7811d41f2c0c4ace10fd7aee707579eaa686cc649489fd50e6c9c3aaa5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-pancakeswappoolspymc"
 }

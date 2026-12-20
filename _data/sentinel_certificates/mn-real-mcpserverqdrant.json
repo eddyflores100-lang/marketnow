@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1262372",
+  "certificate_id": "MN-SC-2026-6420658",
   "skill_id": "mn-real-mcpserverqdrant",
   "skill_name": "mcp-server-qdrant",
-  "issued_at": "2026-12-13T14:14:22.372Z",
-  "expires_at": "2026-12-20T14:14:22.372Z",
+  "issued_at": "2026-12-20T06:00:20.658Z",
+  "expires_at": "2026-12-27T06:00:20.658Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c2e2a1d8b262cf663d41bf77ef1647c8412616362209631e14004d93a91a6def",
+  "signature": "15bd21380631aa8d033eca0a5fa46b38ff8bc65aff905b7cc1ea8e9960f02af7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpserverqdrant"
 }

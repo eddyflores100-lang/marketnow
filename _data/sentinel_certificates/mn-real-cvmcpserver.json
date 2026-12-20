@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1254308",
+  "certificate_id": "MN-SC-2026-6401817",
   "skill_id": "mn-real-cvmcpserver",
   "skill_name": "cv-mcp-server",
-  "issued_at": "2026-12-13T14:14:14.308Z",
-  "expires_at": "2026-12-20T14:14:14.308Z",
+  "issued_at": "2026-12-20T06:00:01.817Z",
+  "expires_at": "2026-12-27T06:00:01.817Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "01e10d789bd7fece3285e237eb77d6c547112c800ab7a6453e3250e14e822cc2",
+  "signature": "13087a863997389792e798458a6667ff340b8ac440b9a64a0f739fde6f927bad",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cvmcpserver"
 }

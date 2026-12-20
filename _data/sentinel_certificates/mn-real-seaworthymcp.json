@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1358749",
+  "certificate_id": "MN-SC-2026-6568606",
   "skill_id": "mn-real-seaworthymcp",
   "skill_name": "seaworthy-mcp",
-  "issued_at": "2026-12-13T14:15:58.749Z",
-  "expires_at": "2026-12-20T14:15:58.749Z",
+  "issued_at": "2026-12-20T06:02:48.606Z",
+  "expires_at": "2026-12-27T06:02:48.606Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "43dfb358fd31f121c6ec3a4f5da1ba26125aa48576ac9e121699057924796922",
+  "signature": "e88859d89ddd66c03f592dc7ed52d263c4dc9d87e58b3eb4b37e1d07cbcb829b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-seaworthymcp"
 }

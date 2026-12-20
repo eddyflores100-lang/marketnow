@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1159256",
+  "certificate_id": "MN-SC-2026-6258418",
   "skill_id": "mn-gen-12564",
   "skill_name": "testdino-mcp",
-  "issued_at": "2026-12-13T14:12:39.256Z",
-  "expires_at": "2026-12-20T14:12:39.256Z",
+  "issued_at": "2026-12-20T05:57:38.418Z",
+  "expires_at": "2026-12-27T05:57:38.418Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c2b3f74baccce2bba66740e9cedd37eea1498b44fdcad269d4c0d1b77b8219bc",
+  "signature": "4d3ea7e48bc8b3bab1de5d22a5b96f8a5fbe3853956b650be186b6b31a37e076",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12564"
 }

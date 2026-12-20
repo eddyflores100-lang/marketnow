@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1099714",
+  "certificate_id": "MN-SC-2026-6172909",
   "skill_id": "mn-gen-03331",
   "skill_name": "dicom-mcp",
-  "issued_at": "2026-12-13T14:11:39.714Z",
-  "expires_at": "2026-12-20T14:11:39.714Z",
+  "issued_at": "2026-12-20T05:56:12.909Z",
+  "expires_at": "2026-12-27T05:56:12.909Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5a6f0e3c4de72effea661cbd9389f8fa3bdbfb9c89752f196c686107ddaf8e27",
+  "signature": "40eec8a5a6e17e5f7eb74d09a1a7f40b1fe417294cc8247954ea6f4250e023a1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03331"
 }

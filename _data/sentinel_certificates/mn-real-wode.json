@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1264647",
+  "certificate_id": "MN-SC-2026-6425169",
   "skill_id": "mn-real-wode",
   "skill_name": "wode",
-  "issued_at": "2026-12-13T14:14:24.647Z",
-  "expires_at": "2026-12-20T14:14:24.647Z",
+  "issued_at": "2026-12-20T06:00:25.169Z",
+  "expires_at": "2026-12-27T06:00:25.169Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "91ade3fbebab6561777ddb4807e4ce78fa3860e6cd85ac2d760c56d3e9e35e7e",
+  "signature": "5c2f1dafde156cfce79ee50ed04a6495236c9d29383ed79850cfc9e87b21baed",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-wode"
 }

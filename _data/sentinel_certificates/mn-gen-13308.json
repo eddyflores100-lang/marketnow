@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1165395",
+  "certificate_id": "MN-SC-2026-6267259",
   "skill_id": "mn-gen-13308",
   "skill_name": "wcgw",
-  "issued_at": "2026-12-13T14:12:45.395Z",
-  "expires_at": "2026-12-20T14:12:45.395Z",
+  "issued_at": "2026-12-20T05:57:47.259Z",
+  "expires_at": "2026-12-27T05:57:47.259Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "04df62d6cd9b629a66c050d032234899857dddd3d86ac256774178bb9e7f0a58",
+  "signature": "202c60b9ad727a92524b363c477318802f0cccd186be51c0882b41b4edeec002",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13308"
 }

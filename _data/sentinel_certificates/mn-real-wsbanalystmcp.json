@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1338320",
+  "certificate_id": "MN-SC-2026-6533621",
   "skill_id": "mn-real-wsbanalystmcp",
   "skill_name": "wsb-analyst-mcp",
-  "issued_at": "2026-12-13T14:15:38.320Z",
-  "expires_at": "2026-12-20T14:15:38.320Z",
+  "issued_at": "2026-12-20T06:02:13.621Z",
+  "expires_at": "2026-12-27T06:02:13.621Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ec10b5e698443d1d0f0ceb23394270c61b53ac92e403d3eda959b3106fc3deb7",
+  "signature": "9acb76597442300db14d97c6634c55dd591245dd923ffb7cda03d021c2fd918e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-wsbanalystmcp"
 }

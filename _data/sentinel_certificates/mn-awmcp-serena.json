@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1235254",
+  "certificate_id": "MN-SC-2026-6371552",
   "skill_id": "mn-awmcp-serena",
   "skill_name": "serena",
-  "issued_at": "2026-12-13T14:13:55.254Z",
-  "expires_at": "2026-12-20T14:13:55.254Z",
+  "issued_at": "2026-12-20T05:59:31.552Z",
+  "expires_at": "2026-12-27T05:59:31.552Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2109f6431bc12c342b11b821d84e238a66a6f79ef32c132a839951a06abfbb5b",
+  "signature": "2006cd2dcca47539f9cff7d682c72078d851a1cb2d6532fe378641841e0e0f03",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-serena"
 }

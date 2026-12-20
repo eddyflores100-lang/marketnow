@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1194023",
+  "certificate_id": "MN-SC-2026-6310646",
   "skill_id": "mn-awmcp-falmcpserver",
   "skill_name": "fal-mcp-server",
-  "issued_at": "2026-12-13T14:13:14.023Z",
-  "expires_at": "2026-12-20T14:13:14.023Z",
+  "issued_at": "2026-12-20T05:58:30.646Z",
+  "expires_at": "2026-12-27T05:58:30.646Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "00731aae687c73ca57c8fcc9f30c464ffdc869c0ea4eb68002e8affbe496ba76",
+  "signature": "deccae91f47c43ba97546d8aa15770e88686d69c2abdaa7b4b62b323b785952e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-falmcpserver"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1123601",
+  "certificate_id": "MN-SC-2026-6206611",
   "skill_id": "mn-dat-06704",
   "skill_name": "mcp-feedback-collector",
-  "issued_at": "2026-12-13T14:12:03.601Z",
-  "expires_at": "2026-12-20T14:12:03.601Z",
+  "issued_at": "2026-12-20T05:56:46.611Z",
+  "expires_at": "2026-12-27T05:56:46.611Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "620181df1ec3d9f9de1e0013132e130969d24246869f2c3dee8f23de4be5c89c",
+  "signature": "2fb2594c0acf2b5edcd383c4a98309570cb015f76cc806461b7763fc99d72c5a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-dat-06704"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1364598",
+  "certificate_id": "MN-SC-2026-6577840",
   "skill_id": "mn-real-signaldaemon",
   "skill_name": "signaldaemon",
-  "issued_at": "2026-12-13T14:16:04.598Z",
-  "expires_at": "2026-12-20T14:16:04.598Z",
+  "issued_at": "2026-12-20T06:02:57.840Z",
+  "expires_at": "2026-12-27T06:02:57.840Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8e65fc0d0dbe6512be0e06d576e2752285f6625f5b3ef0e349891c18c9e88e62",
+  "signature": "7469f10a1c43febac91b920dd78891ef788ed6f6fe27b7169b20dd80d16a7540",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-signaldaemon"
 }

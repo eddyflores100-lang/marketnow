@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1355044",
+  "certificate_id": "MN-SC-2026-6562703",
   "skill_id": "mn-real-mcpwalletsigner",
   "skill_name": "mcp-wallet-signer",
-  "issued_at": "2026-12-13T14:15:55.044Z",
-  "expires_at": "2026-12-20T14:15:55.044Z",
+  "issued_at": "2026-12-20T06:02:42.703Z",
+  "expires_at": "2026-12-27T06:02:42.703Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "621fd65a53ffd149ebc1db7dd87fd6be62d1e299645f16873113e413ea3ef3c7",
+  "signature": "871b1236c6100983bf01579bf7b9cf15f57b6aa529374527a79d785704c8706c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpwalletsigner"
 }

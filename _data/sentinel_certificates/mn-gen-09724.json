@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1144188",
+  "certificate_id": "MN-SC-2026-6235632",
   "skill_id": "mn-gen-09724",
   "skill_name": "obsidian-mcp-plugin",
-  "issued_at": "2026-12-13T14:12:24.188Z",
-  "expires_at": "2026-12-20T14:12:24.188Z",
+  "issued_at": "2026-12-20T05:57:15.632Z",
+  "expires_at": "2026-12-27T05:57:15.632Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6462f8204bc19ef767466f175c3e1c535a3d55907cbb26186988c38248d45477",
+  "signature": "59bdc5f17910c7916b1eb685fea9129b017a6592a24f09b8bf5376dd13f51d17",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09724"
 }

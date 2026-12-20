@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1076889",
+  "certificate_id": "MN-SC-2026-6140314",
   "skill_id": "mn-gen-00024",
   "skill_name": "fast-mcp",
-  "issued_at": "2026-12-13T14:11:16.889Z",
-  "expires_at": "2026-12-20T14:11:16.889Z",
+  "issued_at": "2026-12-20T05:55:40.314Z",
+  "expires_at": "2026-12-27T05:55:40.314Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "087cb9674d577f88647392407f26ec190ef97a94b0f7b974de8c0143537c4953",
+  "signature": "13abe23b946f58019ddecf3c4d98ed38fed70d294490df4abc6eef86ed133f22",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00024"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1307382",
+  "certificate_id": "MN-SC-2026-6492317",
   "skill_id": "mn-real-scriptflowmcp",
   "skill_name": "scriptflow-mcp",
-  "issued_at": "2026-12-13T14:15:07.382Z",
-  "expires_at": "2026-12-20T14:15:07.382Z",
+  "issued_at": "2026-12-20T06:01:32.317Z",
+  "expires_at": "2026-12-27T06:01:32.317Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9a2a98d498e50a2fac9ec53b0f506f3079fa5eacead20faef7f8b0d52ba29808",
+  "signature": "630a2e5aaa3961ec39c2ea89bae36a2ac9566d21ce9415d3a597be751eaa2420",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-scriptflowmcp"
 }

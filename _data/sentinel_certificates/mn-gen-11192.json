@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1151759",
+  "certificate_id": "MN-SC-2026-6246867",
   "skill_id": "mn-gen-11192",
   "skill_name": "reportflow-mcp",
-  "issued_at": "2026-12-13T14:12:31.759Z",
-  "expires_at": "2026-12-20T14:12:31.759Z",
+  "issued_at": "2026-12-20T05:57:26.867Z",
+  "expires_at": "2026-12-27T05:57:26.867Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "447c9e5e28394ada56b678273560b4f71240b92992ebba77a5c86f1688f57217",
+  "signature": "cc22643a869db6c86e6a7e17a30999f9d19756d6b0f78d434db4b2d63cb971e0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11192"
 }

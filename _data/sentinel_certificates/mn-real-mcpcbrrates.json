@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1330900",
+  "certificate_id": "MN-SC-2026-6522092",
   "skill_id": "mn-real-mcpcbrrates",
   "skill_name": "mcp-cbr-rates",
-  "issued_at": "2026-12-13T14:15:30.900Z",
-  "expires_at": "2026-12-20T14:15:30.900Z",
+  "issued_at": "2026-12-20T06:02:02.092Z",
+  "expires_at": "2026-12-27T06:02:02.092Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2ceee358a24b8dc462e75c8add1b6a5270161fb172d5151350709c3229c4f9ca",
+  "signature": "dfeaf6305752c171a0e5e7bb722c8fcd9cbbe7a806a2fd93bf71d7531272ffda",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpcbrrates"
 }

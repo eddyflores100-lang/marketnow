@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1291297",
+  "certificate_id": "MN-SC-2026-6472598",
   "skill_id": "mn-real-n8nworkflowtestersaf",
   "skill_name": "n8n-workflow-tester-safe",
-  "issued_at": "2026-12-13T14:14:51.297Z",
-  "expires_at": "2026-12-20T14:14:51.297Z",
+  "issued_at": "2026-12-20T06:01:12.598Z",
+  "expires_at": "2026-12-27T06:01:12.598Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fbb51dedbc3e79d4eaa6075173cf7c6fd8cd38a36731cdda5084930956721768",
+  "signature": "00a242a3ead22f7c65212c99396d1419cb664f5efc5070d837afb1dfdd464707",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-n8nworkflowtestersaf"
 }

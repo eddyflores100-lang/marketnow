@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1138158",
+  "certificate_id": "MN-SC-2026-6226939",
   "skill_id": "mn-gen-08936",
   "skill_name": "memvid",
-  "issued_at": "2026-12-13T14:12:18.158Z",
-  "expires_at": "2026-12-20T14:12:18.158Z",
+  "issued_at": "2026-12-20T05:57:06.939Z",
+  "expires_at": "2026-12-27T05:57:06.939Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "95417a10083e8a3920ad8c75c7b1721b35a7965c2d0b998fc19e886fe15684f2",
+  "signature": "2bd67dbc7f4858d1f1b28208b8cc8c456cdf1620318b9df5658ea909c6fe875b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-08936"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1096633",
+  "certificate_id": "MN-SC-2026-6168337",
   "skill_id": "mn-gen-02882",
   "skill_name": "Crawleo-MCP",
-  "issued_at": "2026-12-13T14:11:36.633Z",
-  "expires_at": "2026-12-20T14:11:36.633Z",
+  "issued_at": "2026-12-20T05:56:08.337Z",
+  "expires_at": "2026-12-27T05:56:08.337Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7b550dda7397b1d615d12cd366e035e9d56679c18467ebad839fd94ade1c8298",
+  "signature": "c5095f31bb4d1a47d4d3ab9669aaefa00515840e4574faedbe2afae1938b855b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02882"
 }

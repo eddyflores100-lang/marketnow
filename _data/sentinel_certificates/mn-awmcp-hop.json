@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1238964",
+  "certificate_id": "MN-SC-2026-6377090",
   "skill_id": "mn-awmcp-hop",
   "skill_name": "hop",
-  "issued_at": "2026-12-13T14:13:58.964Z",
-  "expires_at": "2026-12-20T14:13:58.964Z",
+  "issued_at": "2026-12-20T05:59:37.090Z",
+  "expires_at": "2026-12-27T05:59:37.090Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2633d524d42310de4acd78850c11a8a00d105f86fd96c8dc6f252dc17c7228c9",
+  "signature": "a678575624857a5013d91a1305ee1f6c22939d5632ae43fc07415ce7dbf44e74",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-hop"
 }

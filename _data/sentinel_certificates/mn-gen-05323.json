@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1115046",
+  "certificate_id": "MN-SC-2026-6194445",
   "skill_id": "mn-gen-05323",
   "skill_name": "jobgpt-mcp-server",
-  "issued_at": "2026-12-13T14:11:55.046Z",
-  "expires_at": "2026-12-20T14:11:55.046Z",
+  "issued_at": "2026-12-20T05:56:34.445Z",
+  "expires_at": "2026-12-27T05:56:34.445Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "91adc3a092aaf42fe76cdb6b27d02bf832d28573cfb7629473f4b879b7cbaf0c",
+  "signature": "dcde798b8fa112169f2b7582358897ba01a94b660418745d4d1e276e276538ce",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05323"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1318685",
+  "certificate_id": "MN-SC-2026-6503050",
   "skill_id": "mn-real-pcq",
   "skill_name": "pcq",
-  "issued_at": "2026-12-13T14:15:18.685Z",
-  "expires_at": "2026-12-20T14:15:18.685Z",
+  "issued_at": "2026-12-20T06:01:43.050Z",
+  "expires_at": "2026-12-27T06:01:43.050Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1f381320b90786bda9aa44a86ca6f539b225afff472c68f24cb4d2ecb653bf83",
+  "signature": "4d2b0247bd3dac050b2ad829dc9dde284653f76c38d893571611d4372dd39c5d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-pcq"
 }

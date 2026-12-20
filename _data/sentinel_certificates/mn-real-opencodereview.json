@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1272932",
+  "certificate_id": "MN-SC-2026-6438330",
   "skill_id": "mn-real-opencodereview",
   "skill_name": "open-code-review",
-  "issued_at": "2026-12-13T14:14:32.932Z",
-  "expires_at": "2026-12-20T14:14:32.932Z",
+  "issued_at": "2026-12-20T06:00:38.330Z",
+  "expires_at": "2026-12-27T06:00:38.330Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "69a861acb99bbf446e55c155b4d5d83bd3127556e88045b26a797a9daa9b2f7a",
+  "signature": "59e7e51a8fed809340e08c2ac5ecc8d3aa99419c2b6c99e4a05a196a7c586b66",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-opencodereview"
 }

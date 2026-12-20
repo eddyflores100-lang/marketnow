@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1121782",
+  "certificate_id": "MN-SC-2026-6204254",
   "skill_id": "mn-gen-06471",
   "skill_name": "code-graph-rag",
-  "issued_at": "2026-12-13T14:12:01.782Z",
-  "expires_at": "2026-12-20T14:12:01.782Z",
+  "issued_at": "2026-12-20T05:56:44.254Z",
+  "expires_at": "2026-12-27T05:56:44.254Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "77fccbb0325b24e07aa0d53587e9beaaefab05535b99582eded52941967fa42b",
+  "signature": "20015da08f36e148a09e633f53b2dfb269bebd70c74ef41bcc2ad03b51f12127",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06471"
 }

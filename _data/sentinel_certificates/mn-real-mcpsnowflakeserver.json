@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1260314",
+  "certificate_id": "MN-SC-2026-6417185",
   "skill_id": "mn-real-mcpsnowflakeserver",
   "skill_name": "mcp-snowflake-server",
-  "issued_at": "2026-12-13T14:14:20.314Z",
-  "expires_at": "2026-12-20T14:14:20.314Z",
+  "issued_at": "2026-12-20T06:00:17.185Z",
+  "expires_at": "2026-12-27T06:00:17.185Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d1be3e19c347e77cd56cc9dabe8dc8737436536c5c7eee9b1cc0f35e9c8b955b",
+  "signature": "d3cd69e1b0ddf21d96e22cf20978fd3e8cff3b452e5539259f527d3b7fc20844",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpsnowflakeserver"
 }

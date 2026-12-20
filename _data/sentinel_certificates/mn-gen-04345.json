@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1107619",
+  "certificate_id": "MN-SC-2026-6184241",
   "skill_id": "mn-gen-04345",
   "skill_name": "gemini-cli",
-  "issued_at": "2026-12-13T14:11:47.619Z",
-  "expires_at": "2026-12-20T14:11:47.619Z",
+  "issued_at": "2026-12-20T05:56:24.241Z",
+  "expires_at": "2026-12-27T05:56:24.241Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "284078ce4ed73a746553f6077912cb7ee253b69c9e98ea823bbc7988f417c44a",
+  "signature": "eceac7e8a10f0b91310a5738f967ad6f6fdfe69d3d52c41861cbc786523d397a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04345"
 }

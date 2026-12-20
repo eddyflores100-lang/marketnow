@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1205424",
+  "certificate_id": "MN-SC-2026-6328063",
   "skill_id": "mn-awmcp-ashramcp",
   "skill_name": "ashra-mcp",
-  "issued_at": "2026-12-13T14:13:25.424Z",
-  "expires_at": "2026-12-20T14:13:25.424Z",
+  "issued_at": "2026-12-20T05:58:48.063Z",
+  "expires_at": "2026-12-27T05:58:48.063Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fa43991c51d7eef06b300454633674893e85c4ccd0222e59a068d31b3058280a",
+  "signature": "cc6545feb3837904d588d88df583480a8c1eb8f9aea61864600c867b5bfb4a2e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-ashramcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1164640",
+  "certificate_id": "MN-SC-2026-6266249",
   "skill_id": "mn-gen-13273",
   "skill_name": "damn-vulnerable-MCP-server",
-  "issued_at": "2026-12-13T14:12:44.640Z",
-  "expires_at": "2026-12-20T14:12:44.640Z",
+  "issued_at": "2026-12-20T05:57:46.249Z",
+  "expires_at": "2026-12-27T05:57:46.249Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "439d481938a88fd696db320375b941ceebdee9194dd5840bec31574a27c44f82",
+  "signature": "2ea913aa4af4462a995c9ba8786e520fcd80dfa4d99d95884af1cae11642fcdb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13273"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1098643",
+  "certificate_id": "MN-SC-2026-6171298",
   "skill_id": "mn-res-03178",
   "skill_name": "deep-research",
-  "issued_at": "2026-12-13T14:11:38.643Z",
-  "expires_at": "2026-12-20T14:11:38.643Z",
+  "issued_at": "2026-12-20T05:56:11.298Z",
+  "expires_at": "2026-12-27T05:56:11.298Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "893a3bac5c59aec645c7043309828516f10c38f50655a59549d11797166def19",
+  "signature": "3cabf03ced80712d3945a91c042a4d285c8f3e0daeb2f0169d908f5b79826184",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-res-03178"
 }

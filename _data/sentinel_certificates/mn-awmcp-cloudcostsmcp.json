@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1223904",
+  "certificate_id": "MN-SC-2026-6355442",
   "skill_id": "mn-awmcp-cloudcostsmcp",
   "skill_name": "cloudcostsmcp",
-  "issued_at": "2026-12-13T14:13:43.904Z",
-  "expires_at": "2026-12-20T14:13:43.904Z",
+  "issued_at": "2026-12-20T05:59:15.442Z",
+  "expires_at": "2026-12-27T05:59:15.442Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "aae1cfd6add79fa9fe9bf08d649418832ee59a9480c5ee62a60f47e4ac4118c0",
+  "signature": "c17fc9c672f588173aeb6cd0adc3ea174eebf2d0f352d80c378b92364c2e49dd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-cloudcostsmcp"
 }

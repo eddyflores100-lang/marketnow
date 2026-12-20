@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1176210",
+  "certificate_id": "MN-SC-2026-6283049",
   "skill_id": "mn-awmcp-aimarketplugins",
   "skill_name": "aimarket-plugins",
-  "issued_at": "2026-12-13T14:12:56.210Z",
-  "expires_at": "2026-12-20T14:12:56.210Z",
+  "issued_at": "2026-12-20T05:58:03.049Z",
+  "expires_at": "2026-12-27T05:58:03.049Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "abd165dc001deb35407daf58bd1d771fe7939e7f5a277f71c0a8868d32ef2f18",
+  "signature": "9c9d3a906244b48f26ca0003b733e688ba2d4b4c8f408790d237197dad86ba56",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-aimarketplugins"
 }

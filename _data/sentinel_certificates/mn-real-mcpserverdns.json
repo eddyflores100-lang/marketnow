@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1292626",
+  "certificate_id": "MN-SC-2026-6474687",
   "skill_id": "mn-real-mcpserverdns",
   "skill_name": "mcp-server-dns",
-  "issued_at": "2026-12-13T14:14:52.626Z",
-  "expires_at": "2026-12-20T14:14:52.626Z",
+  "issued_at": "2026-12-20T06:01:14.687Z",
+  "expires_at": "2026-12-27T06:01:14.687Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "83feb57be346104aa63c47ae5f33f24acb6b48f03b150345a6c3890da2d3a24a",
+  "signature": "323ad5ea50443d705e185a1d741ce73b265f909c8dd67c2178d97adb5007eb07",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpserverdns"
 }

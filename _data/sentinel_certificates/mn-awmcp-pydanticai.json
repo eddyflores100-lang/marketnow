@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1226614",
+  "certificate_id": "MN-SC-2026-6359720",
   "skill_id": "mn-awmcp-pydanticai",
   "skill_name": "pydantic-ai",
-  "issued_at": "2026-12-13T14:13:46.614Z",
-  "expires_at": "2026-12-20T14:13:46.614Z",
+  "issued_at": "2026-12-20T05:59:19.720Z",
+  "expires_at": "2026-12-27T05:59:19.720Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "50774c4a14eb8e354bf21db1a59308950eead36d97fad891adb75f6c716ae6bb",
+  "signature": "8696dc33584142f7b8b3c780ffafb72b58bc19d3bbea6e26f6e3f6103642fc9d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-pydanticai"
 }

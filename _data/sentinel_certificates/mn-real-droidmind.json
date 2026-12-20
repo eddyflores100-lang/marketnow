@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1283753",
+  "certificate_id": "MN-SC-2026-6459909",
   "skill_id": "mn-real-droidmind",
   "skill_name": "droidmind",
-  "issued_at": "2026-12-13T14:14:43.753Z",
-  "expires_at": "2026-12-20T14:14:43.753Z",
+  "issued_at": "2026-12-20T06:00:59.909Z",
+  "expires_at": "2026-12-27T06:00:59.909Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "39612e4e793ae8696ece50448db873a9214f1097799106c7ffe20a04b0f0bc69",
+  "signature": "e41709c40e90cd49227cae872ec99bd3c789cde4829552be633cf2e8077a56cb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-droidmind"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1095955",
+  "certificate_id": "MN-SC-2026-6167407",
   "skill_id": "mn-gen-02778",
   "skill_name": "conversation-handoff-mcp",
-  "issued_at": "2026-12-13T14:11:35.955Z",
-  "expires_at": "2026-12-20T14:11:35.955Z",
+  "issued_at": "2026-12-20T05:56:07.407Z",
+  "expires_at": "2026-12-27T05:56:07.407Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "41815678a9be428b1f9ac821239a50e695ba6b02cce3fbeafac12e9761425f84",
+  "signature": "f9932142f77b2ef1a9102341e7203361b374dce12ddcc4f3c1e7d3d4a0716be3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02778"
 }

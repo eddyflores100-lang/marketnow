@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1098902",
+  "certificate_id": "MN-SC-2026-6171706",
   "skill_id": "mn-gen-03236",
   "skill_name": "deploy-mcp",
-  "issued_at": "2026-12-13T14:11:38.902Z",
-  "expires_at": "2026-12-20T14:11:38.902Z",
+  "issued_at": "2026-12-20T05:56:11.706Z",
+  "expires_at": "2026-12-27T05:56:11.706Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "518e9ba37e1b2db23480445bbd75d548ccc20220b8d9d4e1d2864adb69c1458c",
+  "signature": "a0b93b6b3893e883466c937a56247d28b94222f94f02d1e05b9a0db957a11498",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03236"
 }

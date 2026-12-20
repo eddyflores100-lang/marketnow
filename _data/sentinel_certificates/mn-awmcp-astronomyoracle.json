@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1187233",
+  "certificate_id": "MN-SC-2026-6300042",
   "skill_id": "mn-awmcp-astronomyoracle",
   "skill_name": "astronomy-oracle",
-  "issued_at": "2026-12-13T14:13:07.233Z",
-  "expires_at": "2026-12-20T14:13:07.233Z",
+  "issued_at": "2026-12-20T05:58:20.042Z",
+  "expires_at": "2026-12-27T05:58:20.042Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0cde59763a51d3c26f6a9fce62f3eebf21180e55f969a22600c28266b4b20b93",
+  "signature": "3840afeded9a53414a85aaea05fea24a950bbed943ee9671a17a06346346277b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-astronomyoracle"
 }

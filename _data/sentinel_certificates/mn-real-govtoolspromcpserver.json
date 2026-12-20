@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1359848",
+  "certificate_id": "MN-SC-2026-6570222",
   "skill_id": "mn-real-govtoolspromcpserver",
   "skill_name": "govtoolspro-mcp-server",
-  "issued_at": "2026-12-13T14:15:59.848Z",
-  "expires_at": "2026-12-20T14:15:59.848Z",
+  "issued_at": "2026-12-20T06:02:50.222Z",
+  "expires_at": "2026-12-27T06:02:50.222Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "afbc5123e5e9832175ca6a6eb765865f03fdce0b52ecba87dcbc7aa18cc6dc68",
+  "signature": "ec0db835150b830fad119925f7de59a38b56ca1feed0bcf8eb3f71b0472b1d8b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-govtoolspromcpserver"
 }

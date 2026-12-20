@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1210057",
+  "certificate_id": "MN-SC-2026-6334890",
   "skill_id": "mn-awmcp-unbrowser",
   "skill_name": "unbrowser",
-  "issued_at": "2026-12-13T14:13:30.057Z",
-  "expires_at": "2026-12-20T14:13:30.057Z",
+  "issued_at": "2026-12-20T05:58:54.890Z",
+  "expires_at": "2026-12-27T05:58:54.890Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "476fde878bfbcb7df770587fd10fc5a8ee71b15d25abb6b8df4295f8be7dc370",
+  "signature": "cefc5fe2fdbf19e261c1a05c403c1f311cb871b885dcf8598c8187f4c0aafdfe",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-unbrowser"
 }

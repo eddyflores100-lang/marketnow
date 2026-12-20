@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1078271",
+  "certificate_id": "MN-SC-2026-6142387",
   "skill_id": "mn-gen-00236",
   "skill_name": "agent-comm-hub",
-  "issued_at": "2026-12-13T14:11:18.271Z",
-  "expires_at": "2026-12-20T14:11:18.271Z",
+  "issued_at": "2026-12-20T05:55:42.387Z",
+  "expires_at": "2026-12-27T05:55:42.387Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e776dd3e701048653419f1a088bea165b92d85ecb5b8e8cc1b9c4e05b5de4254",
+  "signature": "db14f7be7cf71bb2767c7d449669d81d432ce1aeaa7d2ee7c2138f498fe6d4af",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00236"
 }

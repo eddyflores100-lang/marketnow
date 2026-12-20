@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1372502",
+  "certificate_id": "MN-SC-2026-6589591",
   "skill_id": "mn-real-claudeengram",
   "skill_name": "claude-engram",
-  "issued_at": "2026-12-13T14:16:12.502Z",
-  "expires_at": "2026-12-20T14:16:12.502Z",
+  "issued_at": "2026-12-20T06:03:09.591Z",
+  "expires_at": "2026-12-27T06:03:09.591Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5879560a258fa6c1b458247e4a46868e790248a4e36dd24c248a7b11f7ff70c5",
+  "signature": "78604f572f7feadab8d21d8d1947c46ce02de1928d9d51469733a700db93fc91",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-claudeengram"
 }

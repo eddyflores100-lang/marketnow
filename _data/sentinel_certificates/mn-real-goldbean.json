@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1364557",
+  "certificate_id": "MN-SC-2026-6577717",
   "skill_id": "mn-real-goldbean",
   "skill_name": "goldbean",
-  "issued_at": "2026-12-13T14:16:04.557Z",
-  "expires_at": "2026-12-20T14:16:04.557Z",
+  "issued_at": "2026-12-20T06:02:57.717Z",
+  "expires_at": "2026-12-27T06:02:57.717Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2b241f37130a9adaef825791790d0a0b299f537feba9ff70090809088f67a40a",
+  "signature": "f55b4cd5a33993111bc2ac0048f096d011f8589ebad307433acfb6671c483d81",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-goldbean"
 }

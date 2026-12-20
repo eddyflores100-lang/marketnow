@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1169231",
+  "certificate_id": "MN-SC-2026-6272628",
   "skill_id": "mn-auto-014",
   "skill_name": "mcp-rss-aggregator",
-  "issued_at": "2026-12-13T14:12:49.231Z",
-  "expires_at": "2026-12-20T14:12:49.231Z",
+  "issued_at": "2026-12-20T05:57:52.628Z",
+  "expires_at": "2026-12-27T05:57:52.628Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0ff094d1dc5b0c973963c52337036cb483bb523dca19454ee3edf8182e7b091d",
+  "signature": "376e1e06a744df4da45a3c8a01b05d67f86fd443fbf269b81f2f6d6731012654",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-auto-014"
 }

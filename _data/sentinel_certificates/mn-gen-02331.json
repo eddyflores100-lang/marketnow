@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1092634",
+  "certificate_id": "MN-SC-2026-6162101",
   "skill_id": "mn-gen-02331",
   "skill_name": "mcp-proxy-server",
-  "issued_at": "2026-12-13T14:11:32.634Z",
-  "expires_at": "2026-12-20T14:11:32.634Z",
+  "issued_at": "2026-12-20T05:56:02.101Z",
+  "expires_at": "2026-12-27T05:56:02.101Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "917cfef99db7e24909dd4b1640e9879fa26cbcbdc44c1a219d69860ea8b8d51d",
+  "signature": "d45f09c5a86598730c553ae19dfdb5e91278b368c97588290d559317f5768178",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02331"
 }

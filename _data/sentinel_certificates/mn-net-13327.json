@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1165454",
+  "certificate_id": "MN-SC-2026-6267379",
   "skill_id": "mn-net-13327",
   "skill_name": "webfetch",
-  "issued_at": "2026-12-13T14:12:45.454Z",
-  "expires_at": "2026-12-20T14:12:45.454Z",
+  "issued_at": "2026-12-20T05:57:47.379Z",
+  "expires_at": "2026-12-27T05:57:47.379Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7fd6bad8e54bf02eeeaa4c98bbaf658a19be1c29fe0bfa423517e7a2607a2ad8",
+  "signature": "8e48881d17fe21038bee45b88969cb9e56fa66125efbbbc2ff8e73adc31ae4a9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-net-13327"
 }

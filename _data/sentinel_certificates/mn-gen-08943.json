@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1138309",
+  "certificate_id": "MN-SC-2026-6227177",
   "skill_id": "mn-gen-08943",
   "skill_name": "mercadopago-tool",
-  "issued_at": "2026-12-13T14:12:18.309Z",
-  "expires_at": "2026-12-20T14:12:18.309Z",
+  "issued_at": "2026-12-20T05:57:07.177Z",
+  "expires_at": "2026-12-27T05:57:07.177Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cc26628a7561ac39fc9fe467e908bee72323047e03634a178dbb65153b1143a6",
+  "signature": "e3db5f5430d6adf797db0a11732b3379d672db25735685c47a8ae14b5c890133",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-08943"
 }

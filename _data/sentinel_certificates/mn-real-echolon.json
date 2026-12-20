@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1335780",
+  "certificate_id": "MN-SC-2026-6529837",
   "skill_id": "mn-real-echolon",
   "skill_name": "echolon",
-  "issued_at": "2026-12-13T14:15:35.780Z",
-  "expires_at": "2026-12-20T14:15:35.780Z",
+  "issued_at": "2026-12-20T06:02:09.837Z",
+  "expires_at": "2026-12-27T06:02:09.837Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2566db2735eac97d505c834121987fa2575d0374fcca5b361709492586225e33",
+  "signature": "a17f0f02d6e02f6a08ef178107a2fee38b4690f73e80be8787c69ebfe21b453f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-echolon"
 }

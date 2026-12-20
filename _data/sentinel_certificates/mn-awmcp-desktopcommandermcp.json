@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1237704",
+  "certificate_id": "MN-SC-2026-6375343",
   "skill_id": "mn-awmcp-desktopcommandermcp",
   "skill_name": "DesktopCommanderMCP",
-  "issued_at": "2026-12-13T14:13:57.704Z",
-  "expires_at": "2026-12-20T14:13:57.704Z",
+  "issued_at": "2026-12-20T05:59:35.343Z",
+  "expires_at": "2026-12-27T05:59:35.343Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "de395c5524893c88c8ffad74fe0ab3337552fe146e0cd84538ba3ea01e765aae",
+  "signature": "df1116c866ee7e464f2466ed001094902b09b27b13e848dd0559bb1bbf10d503",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-desktopcommandermcp"
 }

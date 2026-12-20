@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1210828",
+  "certificate_id": "MN-SC-2026-6335934",
   "skill_id": "mn-awmcp-retiopagemap",
   "skill_name": "Retio-pagemap",
-  "issued_at": "2026-12-13T14:13:30.828Z",
-  "expires_at": "2026-12-20T14:13:30.828Z",
+  "issued_at": "2026-12-20T05:58:55.934Z",
+  "expires_at": "2026-12-27T05:58:55.934Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cf2cc8840e1e1522cbe382f11c086db78c3402399fa07d46f77145fc6f8e03e9",
+  "signature": "377fcb587861fe647deb6b5b0d1b80897443a1f59e7ee5a010dde2fff6e6778d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-retiopagemap"
 }

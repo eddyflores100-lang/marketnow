@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1207135",
+  "certificate_id": "MN-SC-2026-6330340",
   "skill_id": "mn-awmcp-gomcp",
   "skill_name": "gomcp",
-  "issued_at": "2026-12-13T14:13:27.135Z",
-  "expires_at": "2026-12-20T14:13:27.135Z",
+  "issued_at": "2026-12-20T05:58:50.340Z",
+  "expires_at": "2026-12-27T05:58:50.340Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "77c522dc867fc3218d3a4d573df41360434a8ab2c29d6e18b9c2655bcd83917c",
+  "signature": "cf1d48289c1b7c0dec687656f2eae9028ab84a879ef3b34a7bc9c0c69233697e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-gomcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1327693",
+  "certificate_id": "MN-SC-2026-6516876",
   "skill_id": "mn-real-blankinvoicemakermcp",
   "skill_name": "blank-invoice-maker-mcp",
-  "issued_at": "2026-12-13T14:15:27.693Z",
-  "expires_at": "2026-12-20T14:15:27.693Z",
+  "issued_at": "2026-12-20T06:01:56.876Z",
+  "expires_at": "2026-12-27T06:01:56.876Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fee49e8d0644bec7268665913413b4a41a04a7c5d16b34b0a59dbd5669730275",
+  "signature": "cad558c1811f83258855b2630c590be6e0797d5dd05e342f5587763f39ac720b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-blankinvoicemakermcp"
 }

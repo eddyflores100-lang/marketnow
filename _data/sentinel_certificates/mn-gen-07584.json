@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1130300",
+  "certificate_id": "MN-SC-2026-6215842",
   "skill_id": "mn-gen-07584",
   "skill_name": "ARBuilder",
-  "issued_at": "2026-12-13T14:12:10.300Z",
-  "expires_at": "2026-12-20T14:12:10.300Z",
+  "issued_at": "2026-12-20T05:56:55.842Z",
+  "expires_at": "2026-12-27T05:56:55.842Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3001d7f5bd1a913c50c3ee6acfad676104002c5737bf377f16577b4aa5798b06",
+  "signature": "5a2ee8f3278b9b1cec34cef123350d775922df556fea3540637bc398d073bb39",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07584"
 }

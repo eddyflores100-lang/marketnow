@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1260266",
+  "certificate_id": "MN-SC-2026-6417049",
   "skill_id": "mn-real-influxdb3mcpserver",
   "skill_name": "influxdb3_mcp_server",
-  "issued_at": "2026-12-13T14:14:20.266Z",
-  "expires_at": "2026-12-20T14:14:20.266Z",
+  "issued_at": "2026-12-20T06:00:17.049Z",
+  "expires_at": "2026-12-27T06:00:17.049Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e53166b55b71338b268a1564b262b90fc8e778a49c317471d1e46e1ebe081fec",
+  "signature": "eb33d4a59cbde9147829abce3012080f741c53f67855120a0cae178958b5e176",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-influxdb3mcpserver"
 }

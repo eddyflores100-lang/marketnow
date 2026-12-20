@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1097329",
+  "certificate_id": "MN-SC-2026-6169423",
   "skill_id": "mn-gen-02999",
   "skill_name": "customgpt-mcp",
-  "issued_at": "2026-12-13T14:11:37.329Z",
-  "expires_at": "2026-12-20T14:11:37.329Z",
+  "issued_at": "2026-12-20T05:56:09.423Z",
+  "expires_at": "2026-12-27T05:56:09.423Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f5d4ad1248e294bec9a5e9f2248573d668ba3c8ae0e6f1fb9e98f30580983e48",
+  "signature": "215472c6a765e542463f0b69583e8d3bcfe6a6888788d56bf94f4dc0510bdee5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02999"
 }

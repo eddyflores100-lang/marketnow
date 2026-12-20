@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1376385",
+  "certificate_id": "MN-SC-2026-6596070",
   "skill_id": "mn-real-connapse",
   "skill_name": "Connapse",
-  "issued_at": "2026-12-13T14:16:16.385Z",
-  "expires_at": "2026-12-20T14:16:16.385Z",
+  "issued_at": "2026-12-20T06:03:16.070Z",
+  "expires_at": "2026-12-27T06:03:16.070Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "00161e79543c2332057b40b06fe67418f3a512d1c6cd21ccfc4b5d4a47a6285c",
+  "signature": "97acd5bca135c9ab7b8f2f4780ba1cf9bbec22c1d968f5e6e27d145d2d452dc1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-connapse"
 }

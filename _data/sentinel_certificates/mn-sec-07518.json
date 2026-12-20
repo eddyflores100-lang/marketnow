@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1129873",
+  "certificate_id": "MN-SC-2026-6215242",
   "skill_id": "mn-sec-07518",
   "skill_name": "mcp-security-audit",
-  "issued_at": "2026-12-13T14:12:09.873Z",
-  "expires_at": "2026-12-20T14:12:09.873Z",
+  "issued_at": "2026-12-20T05:56:55.242Z",
+  "expires_at": "2026-12-27T05:56:55.242Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dd4cf0509ec717b3454a41e88affd2beace9300590ec5ec10fff5d5eea4fb032",
+  "signature": "8e41f59afbf4cb89bdbe43973a8e56c5ef07dc9d2faf3f25a1bb0e7f3fcd3b20",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-sec-07518"
 }

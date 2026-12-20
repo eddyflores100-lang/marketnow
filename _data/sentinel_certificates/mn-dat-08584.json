@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1136982",
+  "certificate_id": "MN-SC-2026-6225225",
   "skill_id": "mn-dat-08584",
   "skill_name": "mongodb-mcp-server",
-  "issued_at": "2026-12-13T14:12:16.982Z",
-  "expires_at": "2026-12-20T14:12:16.982Z",
+  "issued_at": "2026-12-20T05:57:05.225Z",
+  "expires_at": "2026-12-27T05:57:05.225Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -29,14 +29,14 @@
   "artifact": {
     "bound": true,
     "source": "npm",
-    "version": "3.4.0",
-    "shasum": "845b49ea021dca9b5de0385f58e6d8e17d25374e",
-    "integrity": "sha512-xDWM3Twm+s47a+T7GBwsHhkJArJCtRHzGclTB56Gl7v7uLCEnJ7P8CqPRphxdn7S/gmWc++QN2z4BhgBXMgozg==",
-    "tarball_bytes": 38225,
-    "resolved_at": "2026-11-28T14:26:44.616Z"
+    "version": "3.6.0",
+    "shasum": "a566211102a42d766bad445fc56542a61b65f7aa",
+    "integrity": "sha512-2V/Vziicf/Vg7C1I3GCtpJ0k6GQFay4QkzU4NqFfM1B4Qhz4n+Rs8S7MEVYUCbW7TKfBeYoU4jDo1Mg88Kvrrg==",
+    "tarball_bytes": 39423,
+    "resolved_at": "2026-12-16T01:26:53.251Z"
   },
   "cert_v": 2,
-  "signature": "ae392e21616480b5080e428bca0710a55c9cc3d485e6c56b576bb31db458d12b",
+  "signature": "172ab2ca82587d92c457d4bbeddfc47fef22245e4c0d854f35c93f30c8a54d65",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-dat-08584"
 }

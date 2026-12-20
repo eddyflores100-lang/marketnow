@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1227687",
+  "certificate_id": "MN-SC-2026-6361375",
   "skill_id": "mn-awmcp-owlex",
   "skill_name": "owlex",
-  "issued_at": "2026-12-13T14:13:47.687Z",
-  "expires_at": "2026-12-20T14:13:47.687Z",
+  "issued_at": "2026-12-20T05:59:21.375Z",
+  "expires_at": "2026-12-27T05:59:21.375Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4a7458afa62bd0c432f8888920c81f32337c26a0b5195ccff73532b733322ec6",
+  "signature": "0c23c50b855e0a71ed538a5cab780e0b6c0b53d0e661b95a2da9a7c8d64eeba3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-owlex"
 }

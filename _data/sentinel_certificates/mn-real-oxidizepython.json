@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1325425",
+  "certificate_id": "MN-SC-2026-6513262",
   "skill_id": "mn-real-oxidizepython",
   "skill_name": "oxidize-python",
-  "issued_at": "2026-12-13T14:15:25.425Z",
-  "expires_at": "2026-12-20T14:15:25.425Z",
+  "issued_at": "2026-12-20T06:01:53.262Z",
+  "expires_at": "2026-12-27T06:01:53.262Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "40497270f58f04fca7f2a59f471e292faf3c09da98e466a5314641a8afe39203",
+  "signature": "377a9b8b4b6634b9b849a1c7644e889c9debd30f7c0e82f96a549028fa535314",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-oxidizepython"
 }

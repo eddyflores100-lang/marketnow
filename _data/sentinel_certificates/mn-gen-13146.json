@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1163907",
+  "certificate_id": "MN-SC-2026-6265217",
   "skill_id": "mn-gen-13146",
   "skill_name": "vibe-check-mcp-server",
-  "issued_at": "2026-12-13T14:12:43.907Z",
-  "expires_at": "2026-12-20T14:12:43.907Z",
+  "issued_at": "2026-12-20T05:57:45.217Z",
+  "expires_at": "2026-12-27T05:57:45.217Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2b87181a6dbd33940616417eaeb792cbe9debd6eae92b8758512850647875b20",
+  "signature": "b129bb01b601edbfadee22ae0184cd347479485636c9d018ae652dc5785f1f66",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13146"
 }

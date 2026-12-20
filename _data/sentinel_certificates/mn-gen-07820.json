@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1133381",
+  "certificate_id": "MN-SC-2026-6220407",
   "skill_id": "mn-gen-07820",
   "skill_name": "studio-mcp",
-  "issued_at": "2026-12-13T14:12:13.381Z",
-  "expires_at": "2026-12-20T14:12:13.381Z",
+  "issued_at": "2026-12-20T05:57:00.407Z",
+  "expires_at": "2026-12-27T05:57:00.407Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "019a133aaf603d8a08dd9e671240dffa080ed45365c8f2ad0c38f71fcbf70538",
+  "signature": "28161b07769a41a5b26ba66328f8e793f435d77878eeb93971d05d6846c15a93",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07820"
 }

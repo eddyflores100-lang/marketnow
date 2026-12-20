@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1196673",
+  "certificate_id": "MN-SC-2026-6314359",
   "skill_id": "mn-awmcp-mermaidmcp",
   "skill_name": "mermaid-mcp",
-  "issued_at": "2026-12-13T14:13:16.673Z",
-  "expires_at": "2026-12-20T14:13:16.673Z",
+  "issued_at": "2026-12-20T05:58:34.359Z",
+  "expires_at": "2026-12-27T05:58:34.359Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8da0ef9c59c37ccdcee73618e21f894502a6aad84ab0dbc962b646dfdb1a35eb",
+  "signature": "e095e3815c90ed920dc995dd39b40fd1da13dc2e81fdcc5302ce6097bdbae2cc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mermaidmcp"
 }

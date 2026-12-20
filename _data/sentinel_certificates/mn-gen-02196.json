@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1091867",
+  "certificate_id": "MN-SC-2026-6160877",
   "skill_id": "mn-gen-02196",
   "skill_name": "claude-soul",
-  "issued_at": "2026-12-13T14:11:31.867Z",
-  "expires_at": "2026-12-20T14:11:31.867Z",
+  "issued_at": "2026-12-20T05:56:00.877Z",
+  "expires_at": "2026-12-27T05:56:00.877Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5ba8c39553219ff940220162a22aa460b906b59e03df5b4b0dd34a24529abb9c",
+  "signature": "438727469cf7da05a8fcf740e178fd1a56e5f1ae56380feb4d58f36f2fb88610",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02196"
 }

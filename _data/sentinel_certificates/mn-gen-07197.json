@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1128172",
+  "certificate_id": "MN-SC-2026-6212422",
   "skill_id": "mn-gen-07197",
   "skill_name": "modelcontextprotocol",
-  "issued_at": "2026-12-13T14:12:08.172Z",
-  "expires_at": "2026-12-20T14:12:08.172Z",
+  "issued_at": "2026-12-20T05:56:52.422Z",
+  "expires_at": "2026-12-27T05:56:52.422Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e8b4bf5bcb88c575c50ce89137189fa12630fedf87da5fa6f6d967c3b0706a7f",
+  "signature": "8027e1d366a1f02d0d5a7eadb89b17369e24b63efd220fc82eb4b609940510d5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07197"
 }

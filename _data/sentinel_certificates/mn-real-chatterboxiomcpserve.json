@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1254242",
+  "certificate_id": "MN-SC-2026-6401690",
   "skill_id": "mn-real-chatterboxiomcpserve",
   "skill_name": "chatterboxio-mcp-server",
-  "issued_at": "2026-12-13T14:14:14.242Z",
-  "expires_at": "2026-12-20T14:14:14.242Z",
+  "issued_at": "2026-12-20T06:00:01.690Z",
+  "expires_at": "2026-12-27T06:00:01.690Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "244369aacd0b3c2b2c817069d8950cc491895a56cce75f69a5f2a7ecc0118b51",
+  "signature": "6076dc4f3c857ed5e3e62407168d6e29597344730bffc57924e21410dcb045b2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-chatterboxiomcpserve"
 }

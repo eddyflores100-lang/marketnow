@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1227003",
+  "certificate_id": "MN-SC-2026-6360360",
   "skill_id": "mn-awmcp-colabmcp",
   "skill_name": "colab-mcp",
-  "issued_at": "2026-12-13T14:13:47.003Z",
-  "expires_at": "2026-12-20T14:13:47.003Z",
+  "issued_at": "2026-12-20T05:59:20.360Z",
+  "expires_at": "2026-12-27T05:59:20.360Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2bde44faf2424db7294fe37ed6c9712cefb3376cf0785d366f58e1aab6d12f28",
+  "signature": "5e362a980e1f96323f2d51af884a06407e3d7e5f7fc35db249e84e7fb38409ce",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-colabmcp"
 }

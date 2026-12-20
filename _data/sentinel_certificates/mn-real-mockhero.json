@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1290780",
+  "certificate_id": "MN-SC-2026-6471660",
   "skill_id": "mn-real-mockhero",
   "skill_name": "mockhero",
-  "issued_at": "2026-12-13T14:14:50.780Z",
-  "expires_at": "2026-12-20T14:14:50.780Z",
+  "issued_at": "2026-12-20T06:01:11.660Z",
+  "expires_at": "2026-12-27T06:01:11.660Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fea6591c138281c4c964b0c0fa2a2cbbf7efae8b35acb50d00c04d3b5b601527",
+  "signature": "449bd765c1a604d4a6328630acf5cb94f497aa5cb1fe28a4c97173c979709b4f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mockhero"
 }

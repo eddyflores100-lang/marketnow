@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1186814",
+  "certificate_id": "MN-SC-2026-6299465",
   "skill_id": "mn-awmcp-swarmwage",
   "skill_name": "swarmwage",
-  "issued_at": "2026-12-13T14:13:06.814Z",
-  "expires_at": "2026-12-20T14:13:06.814Z",
+  "issued_at": "2026-12-20T05:58:19.465Z",
+  "expires_at": "2026-12-27T05:58:19.465Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a2f0cedb2250d37a7f5f1be7ff29c2ecd01909458eaeab64720353235f2de65e",
+  "signature": "f0a09e96fd13cf2cf46aec43ff41cf78b460cdfeb2cdc7d683e6b382658b987b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-swarmwage"
 }

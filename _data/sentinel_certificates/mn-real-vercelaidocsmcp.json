@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1284610",
+  "certificate_id": "MN-SC-2026-6461294",
   "skill_id": "mn-real-vercelaidocsmcp",
   "skill_name": "vercel-ai-docs-mcp",
-  "issued_at": "2026-12-13T14:14:44.610Z",
-  "expires_at": "2026-12-20T14:14:44.610Z",
+  "issued_at": "2026-12-20T06:01:01.294Z",
+  "expires_at": "2026-12-27T06:01:01.294Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1b132bebd4c8490cd710d4defe348963d147d824a265e32f988c12a906caa68f",
+  "signature": "6d020c16f39428c34d9c1b5c2ac0aa3f1eed8ef6f9ce9a60bf8703e0d3cc27a7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-vercelaidocsmcp"
 }

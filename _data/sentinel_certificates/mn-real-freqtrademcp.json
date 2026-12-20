@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1349819",
+  "certificate_id": "MN-SC-2026-6554075",
   "skill_id": "mn-real-freqtrademcp",
   "skill_name": "freqtrade-mcp",
-  "issued_at": "2026-12-13T14:15:49.819Z",
-  "expires_at": "2026-12-20T14:15:49.819Z",
+  "issued_at": "2026-12-20T06:02:34.075Z",
+  "expires_at": "2026-12-27T06:02:34.075Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a13f9620875a4e0915f32ae9bd98530823e6a726a268e2c186a74756e53a172f",
+  "signature": "36aca46cd88974881ef8015dcb1654a20600c8bcb49169868b65dbbfa84cba59",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-freqtrademcp"
 }

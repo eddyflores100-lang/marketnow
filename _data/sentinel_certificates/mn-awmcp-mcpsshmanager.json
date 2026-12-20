@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1238451",
+  "certificate_id": "MN-SC-2026-6376459",
   "skill_id": "mn-awmcp-mcpsshmanager",
   "skill_name": "mcp-ssh-manager",
-  "issued_at": "2026-12-13T14:13:58.451Z",
-  "expires_at": "2026-12-20T14:13:58.451Z",
+  "issued_at": "2026-12-20T05:59:36.459Z",
+  "expires_at": "2026-12-27T05:59:36.459Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1613ec28d89b0e9f393c08e9fbb61da7b92d5cecfdc1397b5888ae7b4ca99e15",
+  "signature": "63359fb1e6e17949fccbe9561554bd94e97523d21005d60f53e5df89869a61ae",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpsshmanager"
 }

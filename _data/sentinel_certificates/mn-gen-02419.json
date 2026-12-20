@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1092883",
+  "certificate_id": "MN-SC-2026-6162597",
   "skill_id": "mn-gen-02419",
   "skill_name": "mcp-clickhouse",
-  "issued_at": "2026-12-13T14:11:32.883Z",
-  "expires_at": "2026-12-20T14:11:32.883Z",
+  "issued_at": "2026-12-20T05:56:02.597Z",
+  "expires_at": "2026-12-27T05:56:02.597Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f970ddf7601313f50653405582457225c325f0e13a9a4cc209e527f1b6c630a7",
+  "signature": "aeb60ab392637f1f93e4d1da1bfc9f8a196ac5ebc7b6669941621db5a56445c9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02419"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1328355",
+  "certificate_id": "MN-SC-2026-6518014",
   "skill_id": "mn-real-intelicamcp",
   "skill_name": "intelica-mcp",
-  "issued_at": "2026-12-13T14:15:28.355Z",
-  "expires_at": "2026-12-20T14:15:28.355Z",
+  "issued_at": "2026-12-20T06:01:58.014Z",
+  "expires_at": "2026-12-27T06:01:58.014Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "19a3169b8e1fadede2b81894ee100fb0f699862daf1194fd82cb88a9fe776e77",
+  "signature": "c23eb4b40edd9b71a6c59c928955589cbe968572e6cf762092a99d28f2082ac7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-intelicamcp"
 }

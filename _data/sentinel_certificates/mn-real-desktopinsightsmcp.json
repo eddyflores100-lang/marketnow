@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1276289",
+  "certificate_id": "MN-SC-2026-6448280",
   "skill_id": "mn-real-desktopinsightsmcp",
   "skill_name": "desktopinsights-mcp",
-  "issued_at": "2026-12-13T14:14:36.289Z",
-  "expires_at": "2026-12-20T14:14:36.289Z",
+  "issued_at": "2026-12-20T06:00:48.280Z",
+  "expires_at": "2026-12-27T06:00:48.280Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f4d3a128ea6600e81ad46209cf4c8d4cd90a08226af101916e919a11371ac8d1",
+  "signature": "ec1c3e08dcc2b1e76fdd040f9725b4637c31725dbd4ea948b76207def19e0be4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-desktopinsightsmcp"
 }

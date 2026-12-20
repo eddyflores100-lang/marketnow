@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1128884",
+  "certificate_id": "MN-SC-2026-6213568",
   "skill_id": "mn-gen-07330",
   "skill_name": "mcp-prompt-server",
-  "issued_at": "2026-12-13T14:12:08.884Z",
-  "expires_at": "2026-12-20T14:12:08.884Z",
+  "issued_at": "2026-12-20T05:56:53.568Z",
+  "expires_at": "2026-12-27T05:56:53.568Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fe7ca562c305d785f887bccb87a8057d56e700825246c75833905c2be401ea82",
+  "signature": "3020f63e084d49c93fb8c2ed10f97eb29a5d27d9f3897f9a1df392c2276a2a28",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07330"
 }

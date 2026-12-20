@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1120618",
+  "certificate_id": "MN-SC-2026-6202451",
   "skill_id": "mn-gen-06293",
   "skill_name": "bifrost",
-  "issued_at": "2026-12-13T14:12:00.618Z",
-  "expires_at": "2026-12-20T14:12:00.618Z",
+  "issued_at": "2026-12-20T05:56:42.451Z",
+  "expires_at": "2026-12-27T05:56:42.451Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f402f1e667ba192efdb85100fd388c4b3d01afb7686b07f57014873a10fdaa3e",
+  "signature": "133288bf03d7e358dab4d10c8bca5ae0c6cff0b0946e044151672193a025f7cf",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06293"
 }

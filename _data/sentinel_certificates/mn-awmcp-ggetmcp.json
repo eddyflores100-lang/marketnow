@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1199027",
+  "certificate_id": "MN-SC-2026-6318264",
   "skill_id": "mn-awmcp-ggetmcp",
   "skill_name": "gget-mcp",
-  "issued_at": "2026-12-13T14:13:19.027Z",
-  "expires_at": "2026-12-20T14:13:19.027Z",
+  "issued_at": "2026-12-20T05:58:38.264Z",
+  "expires_at": "2026-12-27T05:58:38.264Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6343370330e991dcd874602a1052581053a651ad342315b02357cf5929c71689",
+  "signature": "9a63999927ce8185c120b51cbd7d1871eaa05f0c0dda23c9ec154a57bf7de273",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-ggetmcp"
 }

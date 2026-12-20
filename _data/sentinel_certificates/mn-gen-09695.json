@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1143616",
+  "certificate_id": "MN-SC-2026-6234925",
   "skill_id": "mn-gen-09695",
   "skill_name": "mcpo",
-  "issued_at": "2026-12-13T14:12:23.616Z",
-  "expires_at": "2026-12-20T14:12:23.616Z",
+  "issued_at": "2026-12-20T05:57:14.925Z",
+  "expires_at": "2026-12-27T05:57:14.925Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e0178ae6dda796fc9708dd01aa0b42d87200fd7e70b84a21f71313e406d5d02c",
+  "signature": "cf0bdb697ba375fd052dd0fb88f2e0dba07e3d816c58aa8fda74c608677ff411",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09695"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1123003",
+  "certificate_id": "MN-SC-2026-6205877",
   "skill_id": "mn-gen-06619",
   "skill_name": "NoteDiscovery",
-  "issued_at": "2026-12-13T14:12:03.003Z",
-  "expires_at": "2026-12-20T14:12:03.003Z",
+  "issued_at": "2026-12-20T05:56:45.877Z",
+  "expires_at": "2026-12-27T05:56:45.877Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3781852b6be45d8461aded87369efab59d5dc708188d7d4d672c80d5a088f708",
+  "signature": "a17011913a95a0eb3c26f4a44c038e26a8eaa2c6cd189c59f41e361e43419d32",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06619"
 }

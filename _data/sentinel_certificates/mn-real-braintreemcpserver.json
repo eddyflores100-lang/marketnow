@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1357720",
+  "certificate_id": "MN-SC-2026-6567016",
   "skill_id": "mn-real-braintreemcpserver",
   "skill_name": "braintree-mcp-server",
-  "issued_at": "2026-12-13T14:15:57.720Z",
-  "expires_at": "2026-12-20T14:15:57.720Z",
+  "issued_at": "2026-12-20T06:02:47.016Z",
+  "expires_at": "2026-12-27T06:02:47.016Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "93f38fde0ca88e4a22de7ff3e8fe7cee0f414af3cf74588b25d40b3e44087680",
+  "signature": "21a2883b305d711e435846275625e9628f72920fef7f85613b500371159821b7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-braintreemcpserver"
 }

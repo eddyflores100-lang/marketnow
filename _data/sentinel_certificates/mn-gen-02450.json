@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1093115",
+  "certificate_id": "MN-SC-2026-6162972",
   "skill_id": "mn-gen-02450",
   "skill_name": "Clojars-MCP-Server",
-  "issued_at": "2026-12-13T14:11:33.115Z",
-  "expires_at": "2026-12-20T14:11:33.115Z",
+  "issued_at": "2026-12-20T05:56:02.972Z",
+  "expires_at": "2026-12-27T05:56:02.972Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0ab059af2664aa29eac0d8ebc33aae69db41f3c9de7787a4a1ba4a67a5bae161",
+  "signature": "9a5203185bd9fa14a8676752dc111da8430ee47c0f79a4ca6ccba8aab8674a09",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02450"
 }

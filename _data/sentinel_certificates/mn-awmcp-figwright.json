@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1194920",
+  "certificate_id": "MN-SC-2026-6312241",
   "skill_id": "mn-awmcp-figwright",
   "skill_name": "figwright",
-  "issued_at": "2026-12-13T14:13:14.920Z",
-  "expires_at": "2026-12-20T14:13:14.920Z",
+  "issued_at": "2026-12-20T05:58:32.241Z",
+  "expires_at": "2026-12-27T05:58:32.241Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5af2a375484fd0e736d658ce4903dec4640c3149a961f509c5dcb3f663be603c",
+  "signature": "d6cc499c82b07ece347627073fe4da20c01cc1294bc3f512b45161321cd7ddbb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-figwright"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1186556",
+  "certificate_id": "MN-SC-2026-6299023",
   "skill_id": "mn-awmcp-wisepanelmcp",
   "skill_name": "wisepanel-mcp",
-  "issued_at": "2026-12-13T14:13:06.556Z",
-  "expires_at": "2026-12-20T14:13:06.556Z",
+  "issued_at": "2026-12-20T05:58:19.023Z",
+  "expires_at": "2026-12-27T05:58:19.023Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "eb7d8986b14eaf59e132478475ffcf535dcddafe4e99608c7dd6539275d4e5b6",
+  "signature": "6f3ce09aa0bddba028e8ef07defe140cb8c316ebc61087b39ded743e4ab51782",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-wisepanelmcp"
 }

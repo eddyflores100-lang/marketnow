@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1287766",
+  "certificate_id": "MN-SC-2026-6466641",
   "skill_id": "mn-real-roslyncodelensmcp",
   "skill_name": "roslyn-codelens-mcp",
-  "issued_at": "2026-12-13T14:14:47.766Z",
-  "expires_at": "2026-12-20T14:14:47.766Z",
+  "issued_at": "2026-12-20T06:01:06.641Z",
+  "expires_at": "2026-12-27T06:01:06.641Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "33e1139eca13089f0444fc28a8c7af0b8e5d639be6c5f9e4e3abbf5342e7646c",
+  "signature": "26b9928b0e0cf32f2d0040a4efaa966e6063ef681abb6de91b28d8df323335dd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-roslyncodelensmcp"
 }

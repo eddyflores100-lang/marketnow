@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1246471",
+  "certificate_id": "MN-SC-2026-6387727",
   "skill_id": "mn-awmcp-applemailmcp",
   "skill_name": "apple-mail-mcp",
-  "issued_at": "2026-12-13T14:14:06.471Z",
-  "expires_at": "2026-12-20T14:14:06.471Z",
+  "issued_at": "2026-12-20T05:59:47.727Z",
+  "expires_at": "2026-12-27T05:59:47.727Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ac26641d5b389759762dd1fd45f37f8c41a520e3980ccc92a5bb4bdc7df851f6",
+  "signature": "2126bd022bed9e8f139e017289f7882a1e75fa0405900f8e77e40bd67dcad231",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-applemailmcp"
 }

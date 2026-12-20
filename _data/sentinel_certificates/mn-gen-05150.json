@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1113203",
+  "certificate_id": "MN-SC-2026-6191748",
   "skill_id": "mn-gen-05150",
   "skill_name": "mcp-installer",
-  "issued_at": "2026-12-13T14:11:53.203Z",
-  "expires_at": "2026-12-20T14:11:53.203Z",
+  "issued_at": "2026-12-20T05:56:31.748Z",
+  "expires_at": "2026-12-27T05:56:31.748Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b189de2d15daac8d1a6457b695bd25785d9bc3b038f38613a1548ef0170414b9",
+  "signature": "fd3a97986f68295fe246c08a15e1929361c1078cc38c223a12fe6b63ea165d8b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05150"
 }

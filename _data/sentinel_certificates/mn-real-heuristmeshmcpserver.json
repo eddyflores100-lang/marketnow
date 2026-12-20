@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1340677",
+  "certificate_id": "MN-SC-2026-6536691",
   "skill_id": "mn-real-heuristmeshmcpserver",
   "skill_name": "heurist-mesh-mcp-server",
-  "issued_at": "2026-12-13T14:15:40.677Z",
-  "expires_at": "2026-12-20T14:15:40.677Z",
+  "issued_at": "2026-12-20T06:02:16.691Z",
+  "expires_at": "2026-12-27T06:02:16.691Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cb6bbdde44f71982d2f68ca7777e8a600ff0b360147ad121e21c7661f206f789",
+  "signature": "9f52af8ff0559ce7319f3fda812ee7dd9e3ad30b85cd97c20d0104360ab8f0bd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-heuristmeshmcpserver"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1342073",
+  "certificate_id": "MN-SC-2026-6538984",
   "skill_id": "mn-real-mcpbaostockserver",
   "skill_name": "mcp-baostock-server",
-  "issued_at": "2026-12-13T14:15:42.073Z",
-  "expires_at": "2026-12-20T14:15:42.073Z",
+  "issued_at": "2026-12-20T06:02:18.984Z",
+  "expires_at": "2026-12-27T06:02:18.984Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8117b888e3b20e708f9c317210952766a4a1e65519b7fee82ce05f1b91c0032a",
+  "signature": "1c59cf41ca13f24a52c3eb6a44d31fbc669908f8498dc8e718c8807f42a9bb01",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpbaostockserver"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1159836",
+  "certificate_id": "MN-SC-2026-6259359",
   "skill_id": "mn-gen-12643",
   "skill_name": "ticktick-mcp",
-  "issued_at": "2026-12-13T14:12:39.836Z",
-  "expires_at": "2026-12-20T14:12:39.836Z",
+  "issued_at": "2026-12-20T05:57:39.359Z",
+  "expires_at": "2026-12-27T05:57:39.359Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "feb7170132f5b57f3aca8aecb7c3496bef3af7d1d1f64fda24f32395035367c8",
+  "signature": "16600aff86b1dece0f2133880ce09003c0139e99a0f424737d4fbce85ca511ea",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12643"
 }

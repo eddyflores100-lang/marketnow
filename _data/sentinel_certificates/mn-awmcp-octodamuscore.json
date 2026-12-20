@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1181816",
+  "certificate_id": "MN-SC-2026-6292144",
   "skill_id": "mn-awmcp-octodamuscore",
   "skill_name": "octodamus-core",
-  "issued_at": "2026-12-13T14:13:01.816Z",
-  "expires_at": "2026-12-20T14:13:01.816Z",
+  "issued_at": "2026-12-20T05:58:12.144Z",
+  "expires_at": "2026-12-27T05:58:12.144Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e3dd2cdddaa448766ae190f717b9b7b013d250845e9ebdddbea8d27a610a2c99",
+  "signature": "9effde6d9bf822047e14d401fa606825f17f6a6d08c1764558247c04f52b4aa4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-octodamuscore"
 }

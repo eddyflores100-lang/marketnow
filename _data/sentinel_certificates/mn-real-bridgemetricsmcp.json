@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1345939",
+  "certificate_id": "MN-SC-2026-6543401",
   "skill_id": "mn-real-bridgemetricsmcp",
   "skill_name": "bridge-metrics-mcp",
-  "issued_at": "2026-12-13T14:15:45.939Z",
-  "expires_at": "2026-12-20T14:15:45.939Z",
+  "issued_at": "2026-12-20T06:02:23.401Z",
+  "expires_at": "2026-12-27T06:02:23.401Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8b0a667ad39bfb5be6e8644fc369871e5b7c1ff1ef64b30fe2ad70635751ce75",
+  "signature": "416907893f07a3b45a2ca350deef79477694be68c0f403556569253e0f313864",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-bridgemetricsmcp"
 }

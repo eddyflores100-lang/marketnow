@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1193500",
+  "certificate_id": "MN-SC-2026-6309990",
   "skill_id": "mn-awmcp-oorlogsbronnenmcp",
   "skill_name": "oorlogsbronnen-mcp",
-  "issued_at": "2026-12-13T14:13:13.500Z",
-  "expires_at": "2026-12-20T14:13:13.500Z",
+  "issued_at": "2026-12-20T05:58:29.990Z",
+  "expires_at": "2026-12-27T05:58:29.990Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d97f29e17955676c5d61fae165a0ee80fda8c3f14fbaaeb2cc151781fa200edf",
+  "signature": "9123ba938d1974b0dee6f743bf6c14542fe06d6ac1ecdc443dd29949e011c3b8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-oorlogsbronnenmcp"
 }

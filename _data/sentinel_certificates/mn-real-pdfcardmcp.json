@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1326945",
+  "certificate_id": "MN-SC-2026-6515710",
   "skill_id": "mn-real-pdfcardmcp",
   "skill_name": "pdf-card-mcp",
-  "issued_at": "2026-12-13T14:15:26.945Z",
-  "expires_at": "2026-12-20T14:15:26.945Z",
+  "issued_at": "2026-12-20T06:01:55.710Z",
+  "expires_at": "2026-12-27T06:01:55.710Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "df2d493f5871918f1c04a876689e88c7b740beeac8870be17be5d43e585a54e9",
+  "signature": "6e2f01c638eef7df086fe2959bb3a1f11fcb9f6df04be1101e7065f488141ac4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-pdfcardmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1282227",
+  "certificate_id": "MN-SC-2026-6457263",
   "skill_id": "mn-real-flytocore",
   "skill_name": "flyto-core",
-  "issued_at": "2026-12-13T14:14:42.227Z",
-  "expires_at": "2026-12-20T14:14:42.227Z",
+  "issued_at": "2026-12-20T06:00:57.263Z",
+  "expires_at": "2026-12-27T06:00:57.263Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "68976fa092e5b3829cea394e55189f1e2f7c2726d062d49aa3d4e8390440eb12",
+  "signature": "828498a1549b425630d30aa7cab86591fe6d181e689850c173cc5eaea77039e4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-flytocore"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1111362",
+  "certificate_id": "MN-SC-2026-6189265",
   "skill_id": "mn-gen-04788",
   "skill_name": "gws-mcp-server",
-  "issued_at": "2026-12-13T14:11:51.362Z",
-  "expires_at": "2026-12-20T14:11:51.362Z",
+  "issued_at": "2026-12-20T05:56:29.265Z",
+  "expires_at": "2026-12-27T05:56:29.265Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "298287bab4d18a40262b59a621886a8efc01c5abb2a8c9bcf9188cc1b005e096",
+  "signature": "522329454c2bb65b1db79f60698eb5949857afc1358a19440312b53340b3da93",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04788"
 }

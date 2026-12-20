@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1184261",
+  "certificate_id": "MN-SC-2026-6295551",
   "skill_id": "mn-awmcp-openaigptimagemcp",
   "skill_name": "openai-gpt-image-mcp",
-  "issued_at": "2026-12-13T14:13:04.261Z",
-  "expires_at": "2026-12-20T14:13:04.261Z",
+  "issued_at": "2026-12-20T05:58:15.551Z",
+  "expires_at": "2026-12-27T05:58:15.551Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "00b87712e0dee1a562805d2da0c23406683b7ef7dab77dc1ef4144c0d2639614",
+  "signature": "cda10234e023efcfe47b843a4ccc9dcf25a95ce54fd807a43a79549898cd7c01",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-openaigptimagemcp"
 }

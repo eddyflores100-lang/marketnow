@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1291242",
+  "certificate_id": "MN-SC-2026-6472485",
   "skill_id": "mn-real-rulesetmcp",
   "skill_name": "RulesetMCP",
-  "issued_at": "2026-12-13T14:14:51.242Z",
-  "expires_at": "2026-12-20T14:14:51.242Z",
+  "issued_at": "2026-12-20T06:01:12.485Z",
+  "expires_at": "2026-12-27T06:01:12.485Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "98ee8766086457d834812a154c65ebbbcb0bc8a75f8c89759abd271f5620a7a5",
+  "signature": "cba8c9f24695330821dc8afd87001f69ed1a66e2e48b217ae46bd88b7fcb5cb7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-rulesetmcp"
 }

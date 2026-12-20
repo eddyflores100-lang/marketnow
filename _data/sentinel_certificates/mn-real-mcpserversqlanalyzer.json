@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1284677",
+  "certificate_id": "MN-SC-2026-6461419",
   "skill_id": "mn-real-mcpserversqlanalyzer",
   "skill_name": "mcp-server-sql-analyzer",
-  "issued_at": "2026-12-13T14:14:44.677Z",
-  "expires_at": "2026-12-20T14:14:44.677Z",
+  "issued_at": "2026-12-20T06:01:01.419Z",
+  "expires_at": "2026-12-27T06:01:01.419Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "60a70482742d2a235a0e2e58e0e47f3b930ae1b564b2b0bede056fde254a1278",
+  "signature": "89593bdfd4a5a58037d1a4c6d806f4335c6d657659d7dfa6f6f01e1bf48b449f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpserversqlanalyzer"
 }

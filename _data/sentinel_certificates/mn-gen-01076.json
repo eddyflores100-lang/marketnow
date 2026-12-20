@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1084435",
+  "certificate_id": "MN-SC-2026-6150546",
   "skill_id": "mn-gen-01076",
   "skill_name": "attio-mcp-server",
-  "issued_at": "2026-12-13T14:11:24.435Z",
-  "expires_at": "2026-12-20T14:11:24.435Z",
+  "issued_at": "2026-12-20T05:55:50.546Z",
+  "expires_at": "2026-12-27T05:55:50.546Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "615801bdee3a9c1aa67e6424401516bf1149026c4fad176f0b9d22126f58a7c1",
+  "signature": "921cbec397b9d4252d09947b7913ff84cbbf6647ad4f8c98191bbf46bf056a29",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01076"
 }

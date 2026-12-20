@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1160311",
+  "certificate_id": "MN-SC-2026-6260003",
   "skill_id": "mn-gen-12713",
   "skill_name": "agenticpay",
-  "issued_at": "2026-12-13T14:12:40.311Z",
-  "expires_at": "2026-12-20T14:12:40.311Z",
+  "issued_at": "2026-12-20T05:57:40.003Z",
+  "expires_at": "2026-12-27T05:57:40.003Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "30bd9f6d01eee66c1581c9c79013634f3f068caeb47f81a038125a71fc728167",
+  "signature": "0e84f89acd740af412a616070a98cc5eec58a6b74192d18d2ef863a7ddcb9ef2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12713"
 }

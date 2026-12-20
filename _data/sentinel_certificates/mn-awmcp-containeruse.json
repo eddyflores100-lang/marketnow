@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1225451",
+  "certificate_id": "MN-SC-2026-6358007",
   "skill_id": "mn-awmcp-containeruse",
   "skill_name": "container-use",
-  "issued_at": "2026-12-13T14:13:45.451Z",
-  "expires_at": "2026-12-20T14:13:45.451Z",
+  "issued_at": "2026-12-20T05:59:18.007Z",
+  "expires_at": "2026-12-27T05:59:18.007Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "01f284958906b70f19d2ce14df4db0bb75c0a77d79c75345eca61e138a988ae7",
+  "signature": "5149821cb6a709c967f97980136a79ee497a2dc0cb3e9957013b8cb31d193359",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-containeruse"
 }

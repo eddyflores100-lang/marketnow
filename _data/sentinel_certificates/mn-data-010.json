@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1169540",
+  "certificate_id": "MN-SC-2026-6273272",
   "skill_id": "mn-data-010",
   "skill_name": "anonymize-mcp",
-  "issued_at": "2026-12-13T14:12:49.540Z",
-  "expires_at": "2026-12-20T14:12:49.540Z",
+  "issued_at": "2026-12-20T05:57:53.272Z",
+  "expires_at": "2026-12-27T05:57:53.272Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "259d7774de11d9d0cbf565e93fc787b513212c25c48496e191130ba32ed38117",
+  "signature": "0a111b584701237aeaa2c1accaab894a0a28f31855d00888a267f5cef35116ab",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-data-010"
 }

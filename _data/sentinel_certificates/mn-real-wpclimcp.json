@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1272415",
+  "certificate_id": "MN-SC-2026-6437482",
   "skill_id": "mn-real-wpclimcp",
   "skill_name": "wp-cli-mcp",
-  "issued_at": "2026-12-13T14:14:32.415Z",
-  "expires_at": "2026-12-20T14:14:32.415Z",
+  "issued_at": "2026-12-20T06:00:37.482Z",
+  "expires_at": "2026-12-27T06:00:37.482Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c432ef922eb7c234c8c10f2a032ebde0ffa3610e70b956d18905be770d70e68b",
+  "signature": "705081decc6f2e95d9121b2845274d6bc1b9e19270c25c2bb09921c1919d9c7c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-wpclimcp"
 }

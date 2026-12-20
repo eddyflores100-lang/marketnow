@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1244131",
+  "certificate_id": "MN-SC-2026-6384542",
   "skill_id": "mn-awmcp-feishuuserplugin",
   "skill_name": "feishu-user-plugin",
-  "issued_at": "2026-12-13T14:14:04.131Z",
-  "expires_at": "2026-12-20T14:14:04.131Z",
+  "issued_at": "2026-12-20T05:59:44.542Z",
+  "expires_at": "2026-12-27T05:59:44.542Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e89250ab7993bf4e04de695a59933007433408c8d0d3f5db1d7cd1dbd835f19d",
+  "signature": "614987710e6c0746fa892bfd2a3cff4039e1fa87ef5ab1dc38452a94073b7544",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-feishuuserplugin"
 }

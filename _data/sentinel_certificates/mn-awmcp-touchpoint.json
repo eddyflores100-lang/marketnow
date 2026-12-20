@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1236854",
+  "certificate_id": "MN-SC-2026-6374250",
   "skill_id": "mn-awmcp-touchpoint",
   "skill_name": "touchpoint",
-  "issued_at": "2026-12-13T14:13:56.854Z",
-  "expires_at": "2026-12-20T14:13:56.854Z",
+  "issued_at": "2026-12-20T05:59:34.250Z",
+  "expires_at": "2026-12-27T05:59:34.250Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a2351999c61e0cb331a6dba1da74571f9556032aae5a6439656acad4e02af3b0",
+  "signature": "b0b68e833898c71e61a0b8822059a9da4a11686a4d408c37848ac41e1e31eda2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-touchpoint"
 }

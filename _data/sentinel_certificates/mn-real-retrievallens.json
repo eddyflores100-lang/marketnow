@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1299680",
+  "certificate_id": "MN-SC-2026-6480206",
   "skill_id": "mn-real-retrievallens",
   "skill_name": "retrieval-lens",
-  "issued_at": "2026-12-13T14:14:59.680Z",
-  "expires_at": "2026-12-20T14:14:59.680Z",
+  "issued_at": "2026-12-20T06:01:20.206Z",
+  "expires_at": "2026-12-27T06:01:20.206Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a9ac0cc929f0498c5d86ea30e07884005b69b0e5eaa134fa021ec3393d1423a3",
+  "signature": "7cf73435172b999264d980592c2710edc2a334ea7b5f6b9052f4aa738c28fdc7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-retrievallens"
 }

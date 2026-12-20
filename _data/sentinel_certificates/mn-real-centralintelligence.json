@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1373241",
+  "certificate_id": "MN-SC-2026-6590850",
   "skill_id": "mn-real-centralintelligence",
   "skill_name": "central-intelligence",
-  "issued_at": "2026-12-13T14:16:13.241Z",
-  "expires_at": "2026-12-20T14:16:13.241Z",
+  "issued_at": "2026-12-20T06:03:10.850Z",
+  "expires_at": "2026-12-27T06:03:10.850Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dbb802369e41ea00afcc7f975adc6253cb0a40f7491ff92643122e741879129e",
+  "signature": "23ea78dbf317317327ba77f422028b1fbea86efeca3b83343eb643b7e8808c53",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-centralintelligence"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1238652",
+  "certificate_id": "MN-SC-2026-6376732",
   "skill_id": "mn-awmcp-bash",
   "skill_name": "bash",
-  "issued_at": "2026-12-13T14:13:58.652Z",
-  "expires_at": "2026-12-20T14:13:58.652Z",
+  "issued_at": "2026-12-20T05:59:36.732Z",
+  "expires_at": "2026-12-27T05:59:36.732Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9a570a23044a4388bf2b42ceefcb602b5d36d5b05aa5ca03b35390f76a16f9da",
+  "signature": "fad82cb393d59dc3105fd817e0d712b525cc2c3eaba953b4a44254f4bd83d3ce",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-bash"
 }

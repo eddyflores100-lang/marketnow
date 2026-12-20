@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1094567",
+  "certificate_id": "MN-SC-2026-6165344",
   "skill_id": "mn-gen-02657",
   "skill_name": "comfyui-mcp-server",
-  "issued_at": "2026-12-13T14:11:34.567Z",
-  "expires_at": "2026-12-20T14:11:34.567Z",
+  "issued_at": "2026-12-20T05:56:05.344Z",
+  "expires_at": "2026-12-27T05:56:05.344Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fb95b563dfbee1918aa49d14b6b0dd5ef08bb35fd47d4ea5764c2acf37d671a4",
+  "signature": "e20cac6e4cb89477f92c92c006eddae99e6ce6c6efed027d3d15befd2c384036",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02657"
 }

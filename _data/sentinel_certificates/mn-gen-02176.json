@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1091271",
+  "certificate_id": "MN-SC-2026-6160093",
   "skill_id": "mn-gen-02176",
   "skill_name": "mcp-manager",
-  "issued_at": "2026-12-13T14:11:31.271Z",
-  "expires_at": "2026-12-20T14:11:31.271Z",
+  "issued_at": "2026-12-20T05:56:00.093Z",
+  "expires_at": "2026-12-27T05:56:00.093Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "be6d4aec2286f67c8087aeed4a33698cdbd324591388f3029476f0f073480a12",
+  "signature": "4a1cb9701580113296a51af8e5467e39ae70b505ac3c6504a07f3018da26451c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02176"
 }

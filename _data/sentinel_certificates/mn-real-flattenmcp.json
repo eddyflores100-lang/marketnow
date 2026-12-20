@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1301556",
+  "certificate_id": "MN-SC-2026-6482888",
   "skill_id": "mn-real-flattenmcp",
   "skill_name": "flatten-mcp",
-  "issued_at": "2026-12-13T14:15:01.556Z",
-  "expires_at": "2026-12-20T14:15:01.556Z",
+  "issued_at": "2026-12-20T06:01:22.888Z",
+  "expires_at": "2026-12-27T06:01:22.888Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ab7a90c364cffec7143720d20e9ceb14253e6dacfa3b4659235829cb36bb7b60",
+  "signature": "4c748c394fc906495442559372899abc48fcdabbbac45f7ff45713c366638716",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-flattenmcp"
 }

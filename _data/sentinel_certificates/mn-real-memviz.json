@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1386050",
+  "certificate_id": "MN-SC-2026-6610040",
   "skill_id": "mn-real-memviz",
   "skill_name": "memviz",
-  "issued_at": "2026-12-13T14:16:26.050Z",
-  "expires_at": "2026-12-20T14:16:26.050Z",
+  "issued_at": "2026-12-20T06:03:30.040Z",
+  "expires_at": "2026-12-27T06:03:30.040Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "52031c5fe7ca2c1784c97f3f01e4035a5e5b9a98bbcb5886b568048087e5a2ab",
+  "signature": "8d7b781773a1be0a052f7a389adb8a1bb6c6ff6c698aa7992ff8e714bf1e9283",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-memviz"
 }

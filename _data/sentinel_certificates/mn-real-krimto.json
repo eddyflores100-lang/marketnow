@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1381470",
+  "certificate_id": "MN-SC-2026-6603254",
   "skill_id": "mn-real-krimto",
   "skill_name": "krimto",
-  "issued_at": "2026-12-13T14:16:21.470Z",
-  "expires_at": "2026-12-20T14:16:21.470Z",
+  "issued_at": "2026-12-20T06:03:23.254Z",
+  "expires_at": "2026-12-27T06:03:23.254Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bba990fd4e8d0240ab1c686ac7e0ff4cd3c20b38c0c7aca1ecf4dc1574fe173f",
+  "signature": "ad0bc28d36b6029d5b547f718c1154d815ae01f2b37ceea67521c9adb120325c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-krimto"
 }

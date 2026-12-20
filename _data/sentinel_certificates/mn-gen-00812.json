@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1082245",
+  "certificate_id": "MN-SC-2026-6147360",
   "skill_id": "mn-gen-00812",
   "skill_name": "any-chat-completions-mcp",
-  "issued_at": "2026-12-13T14:11:22.245Z",
-  "expires_at": "2026-12-20T14:11:22.245Z",
+  "issued_at": "2026-12-20T05:55:47.360Z",
+  "expires_at": "2026-12-27T05:55:47.360Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "df43d872817218191df40e94617cc5a5d98be964d3c46be190bb3172c986c4b9",
+  "signature": "c3df51efeed28f02aeee52e1910a9ce1a6d936890b626b790a5eda68f0455ace",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00812"
 }

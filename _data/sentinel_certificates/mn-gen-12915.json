@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1162286",
+  "certificate_id": "MN-SC-2026-6263051",
   "skill_id": "mn-gen-12915",
   "skill_name": "ue-mcp",
-  "issued_at": "2026-12-13T14:12:42.286Z",
-  "expires_at": "2026-12-20T14:12:42.286Z",
+  "issued_at": "2026-12-20T05:57:43.051Z",
+  "expires_at": "2026-12-27T05:57:43.051Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "55ee07878b29f295e0f5d7ca898477fee44cc5f79ae705dea7212a5a5ce2f66a",
+  "signature": "31a47f137b9a90d9a1034f79779d97ab39c3309e2b5c6039cb2e9941ecf5ac50",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12915"
 }

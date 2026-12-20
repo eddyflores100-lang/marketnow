@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1288077",
+  "certificate_id": "MN-SC-2026-6467166",
   "skill_id": "mn-real-atestmcpserver",
   "skill_name": "atest-mcp-server",
-  "issued_at": "2026-12-13T14:14:48.077Z",
-  "expires_at": "2026-12-20T14:14:48.077Z",
+  "issued_at": "2026-12-20T06:01:07.166Z",
+  "expires_at": "2026-12-27T06:01:07.166Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "aabeaf3a99fccd6949966f84f07100afb0bbb10d87209b45b8d6f020a661e41c",
+  "signature": "1845d4bf1f0f03305f1afb19d793dee11159ba9460ff80fccf1d593fbaa23513",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-atestmcpserver"
 }

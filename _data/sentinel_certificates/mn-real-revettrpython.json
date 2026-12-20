@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1329555",
+  "certificate_id": "MN-SC-2026-6519989",
   "skill_id": "mn-real-revettrpython",
   "skill_name": "revettr-python",
-  "issued_at": "2026-12-13T14:15:29.555Z",
-  "expires_at": "2026-12-20T14:15:29.555Z",
+  "issued_at": "2026-12-20T06:01:59.989Z",
+  "expires_at": "2026-12-27T06:01:59.989Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "30c86ca4394e9abfebed2f77fab1bbf94664fc2be1560a02d04c47b70388818e",
+  "signature": "a415c082da49b8f67404384069e4a89b7aa5bffebc2d50d8f1706750e6ce6c3b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-revettrpython"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1212990",
+  "certificate_id": "MN-SC-2026-6338970",
   "skill_id": "mn-awmcp-mcpserverawssso",
   "skill_name": "mcp-server-aws-sso",
-  "issued_at": "2026-12-13T14:13:32.990Z",
-  "expires_at": "2026-12-20T14:13:32.990Z",
+  "issued_at": "2026-12-20T05:58:58.970Z",
+  "expires_at": "2026-12-27T05:58:58.970Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b38f6908b980520b9e875a51762590a162b60aa4dc461c059f5eb07148787ff5",
+  "signature": "7c89b8c32bc1ef2f49425684f87ef09fab41bed453936eea2b5fdd2360fab4ed",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpserverawssso"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1101788",
+  "certificate_id": "MN-SC-2026-6175865",
   "skill_id": "mn-gen-03660",
   "skill_name": "rember-mcp",
-  "issued_at": "2026-12-13T14:11:41.788Z",
-  "expires_at": "2026-12-20T14:11:41.788Z",
+  "issued_at": "2026-12-20T05:56:15.865Z",
+  "expires_at": "2026-12-27T05:56:15.865Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1fa3b83bf1e0b3d09c6d07feb7c4d94b527b554ced2da02efc499518aafb586c",
+  "signature": "537d29afb0577400799b2f3cee43a7f28e4dc532e988652ceb2173142a8d6398",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03660"
 }

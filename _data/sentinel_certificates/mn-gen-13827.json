@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1167811",
+  "certificate_id": "MN-SC-2026-6270900",
   "skill_id": "mn-gen-13827",
   "skill_name": "zitadel-mcp",
-  "issued_at": "2026-12-13T14:12:47.811Z",
-  "expires_at": "2026-12-20T14:12:47.811Z",
+  "issued_at": "2026-12-20T05:57:50.900Z",
+  "expires_at": "2026-12-27T05:57:50.900Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "613f24d528f5f9e3b8b1d5fa8929b20f3fd22582965081b3d3a06a8ea7bd58d7",
+  "signature": "5f6564eceb21e34e1eb28eb74b77999890a7f61c686aea535a55c8fa030da23c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13827"
 }

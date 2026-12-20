@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1359157",
+  "certificate_id": "MN-SC-2026-6569192",
   "skill_id": "mn-real-l402kit",
   "skill_name": "l402-kit",
-  "issued_at": "2026-12-13T14:15:59.157Z",
-  "expires_at": "2026-12-20T14:15:59.157Z",
+  "issued_at": "2026-12-20T06:02:49.192Z",
+  "expires_at": "2026-12-27T06:02:49.192Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2536be14ee4dd37c0756d6e7ddf4d8bc2ca11990c152079ce6d75107fafc1254",
+  "signature": "abfb41b23363296578e52870a2de322f9c139015b20dd01250dee9058eaa16a5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-l402kit"
 }

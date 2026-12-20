@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1378179",
+  "certificate_id": "MN-SC-2026-6599127",
   "skill_id": "mn-real-geondagentprotocol",
   "skill_name": "geond-agent-protocol",
-  "issued_at": "2026-12-13T14:16:18.179Z",
-  "expires_at": "2026-12-20T14:16:18.179Z",
+  "issued_at": "2026-12-20T06:03:19.127Z",
+  "expires_at": "2026-12-27T06:03:19.127Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b38353ce2bd028018c824960d97bebc37d9e67a9e59f08a544d35d198e35b8f6",
+  "signature": "fe6c16fea01b7c29cacd86e9d69164ed03d5060249bf1639614b5767cf447775",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-geondagentprotocol"
 }

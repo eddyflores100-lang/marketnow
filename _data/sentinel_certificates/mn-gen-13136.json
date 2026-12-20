@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1163753",
+  "certificate_id": "MN-SC-2026-6264941",
   "skill_id": "mn-gen-13136",
   "skill_name": "veroq-mcp",
-  "issued_at": "2026-12-13T14:12:43.753Z",
-  "expires_at": "2026-12-20T14:12:43.753Z",
+  "issued_at": "2026-12-20T05:57:44.941Z",
+  "expires_at": "2026-12-27T05:57:44.941Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0c7f8dd86e9aa7012232c84b0395c5cdfc25c5999acc7e0ae0ffc0285fc9e63d",
+  "signature": "986c6c79e76056fb5f3394113ad0b621806f0e6222f376c0c3e69863b616313b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13136"
 }

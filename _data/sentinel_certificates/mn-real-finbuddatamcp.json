@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1340079",
+  "certificate_id": "MN-SC-2026-6535752",
   "skill_id": "mn-real-finbuddatamcp",
   "skill_name": "finbud-data-mcp",
-  "issued_at": "2026-12-13T14:15:40.079Z",
-  "expires_at": "2026-12-20T14:15:40.079Z",
+  "issued_at": "2026-12-20T06:02:15.752Z",
+  "expires_at": "2026-12-27T06:02:15.752Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b50a8fed694236f9c61009bac59f72be85283dc8674ca84c6102312b78f1bbfc",
+  "signature": "e576abf1d05b273252c1a337f2c6b11a854b193aa9bede66b733b2b16fcb019a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-finbuddatamcp"
 }

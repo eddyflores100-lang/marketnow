@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1204943",
+  "certificate_id": "MN-SC-2026-6327426",
   "skill_id": "mn-awmcp-firefoxdevtoolsmcp",
   "skill_name": "firefox-devtools-mcp",
-  "issued_at": "2026-12-13T14:13:24.943Z",
-  "expires_at": "2026-12-20T14:13:24.943Z",
+  "issued_at": "2026-12-20T05:58:47.426Z",
+  "expires_at": "2026-12-27T05:58:47.426Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b9c8cc01780aa2a0aac6765587405b90023e68503d1823b82fbdaf82f64d27bb",
+  "signature": "4cfbcf2b18e5b175e8134231962bf5244185aae38f686a4b24eb99cf3c63f77b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-firefoxdevtoolsmcp"
 }

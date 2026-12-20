@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1136273",
+  "certificate_id": "MN-SC-2026-6224200",
   "skill_id": "mn-gen-08198",
   "skill_name": "mcp-video-analyzer",
-  "issued_at": "2026-12-13T14:12:16.273Z",
-  "expires_at": "2026-12-20T14:12:16.273Z",
+  "issued_at": "2026-12-20T05:57:04.200Z",
+  "expires_at": "2026-12-27T05:57:04.200Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8f58423846b8d461fe02126ea2a4cc66ec04009065d7dba2181c5cf766d0541e",
+  "signature": "6dcf84e341cb87dcf05dc5b451b74ee49929ea0cf70cc989d6911622a868f0b0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-08198"
 }

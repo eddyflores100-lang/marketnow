@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1354605",
+  "certificate_id": "MN-SC-2026-6561947",
   "skill_id": "mn-real-mcpbinancefutures",
   "skill_name": "mcp-binance-futures",
-  "issued_at": "2026-12-13T14:15:54.605Z",
-  "expires_at": "2026-12-20T14:15:54.605Z",
+  "issued_at": "2026-12-20T06:02:41.947Z",
+  "expires_at": "2026-12-27T06:02:41.947Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0e849b3b23b9f016165fa44e9a5f6b6c22e336e24efe9fb5fde12955355bf6af",
+  "signature": "8e2a0c66cc9c840f1e80e701f56303f1447a4d78d373bae80ed1deb6f119eeca",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpbinancefutures"
 }

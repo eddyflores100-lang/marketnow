@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1174271",
+  "certificate_id": "MN-SC-2026-6280254",
   "skill_id": "mn-awmcp-sdk",
   "skill_name": "sdk",
-  "issued_at": "2026-12-13T14:12:54.271Z",
-  "expires_at": "2026-12-20T14:12:54.271Z",
+  "issued_at": "2026-12-20T05:58:00.254Z",
+  "expires_at": "2026-12-27T05:58:00.254Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a6e420884dc8a4e4d81340b9b02dc3fb1a5dc40cd1595315314c113370534e8c",
+  "signature": "cc20e59fdd0499176dd924bd99e5857d05d39ba701e09dc5189a35afc0b99fa2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-sdk"
 }

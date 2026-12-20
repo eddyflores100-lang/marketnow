@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1376214",
+  "certificate_id": "MN-SC-2026-6595831",
   "skill_id": "mn-real-decisionnode",
   "skill_name": "DecisionNode",
-  "issued_at": "2026-12-13T14:16:16.214Z",
-  "expires_at": "2026-12-20T14:16:16.214Z",
+  "issued_at": "2026-12-20T06:03:15.831Z",
+  "expires_at": "2026-12-27T06:03:15.831Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "79894a04e1eb55baf4699775190eacc66fd899df41e59bc77c4623df30bb405d",
+  "signature": "dea76b5e7d1c2a326d78505dd4645e2493650af590766299af16b6a06493a242",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-decisionnode"
 }

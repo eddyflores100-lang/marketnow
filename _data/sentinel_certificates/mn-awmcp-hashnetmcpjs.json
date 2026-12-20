@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1178871",
+  "certificate_id": "MN-SC-2026-6287197",
   "skill_id": "mn-awmcp-hashnetmcpjs",
   "skill_name": "hashnet-mcp-js",
-  "issued_at": "2026-12-13T14:12:58.871Z",
-  "expires_at": "2026-12-20T14:12:58.871Z",
+  "issued_at": "2026-12-20T05:58:07.197Z",
+  "expires_at": "2026-12-27T05:58:07.197Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5e5ef717550976922b6df75c9297f09ea5afe8686ec00e52dbba104bb19dd556",
+  "signature": "64d2a6329f08a418deb0b00010e97e359cc6bd7636735de79663112e5ebf4ee3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-hashnetmcpjs"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1219436",
+  "certificate_id": "MN-SC-2026-6348746",
   "skill_id": "mn-awmcp-volthq",
   "skill_name": "volthq",
-  "issued_at": "2026-12-13T14:13:39.436Z",
-  "expires_at": "2026-12-20T14:13:39.436Z",
+  "issued_at": "2026-12-20T05:59:08.746Z",
+  "expires_at": "2026-12-27T05:59:08.746Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5f95998cd51e61db91fd0ccb9192f2ae09c5666318cb4f801702339fd3cd44c6",
+  "signature": "0e83c30cdde282efb68fd9208153ff836f06c45d65563ed60265620c5c754c8a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-volthq"
 }

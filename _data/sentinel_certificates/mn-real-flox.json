@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1338967",
+  "certificate_id": "MN-SC-2026-6534268",
   "skill_id": "mn-real-flox",
   "skill_name": "flox",
-  "issued_at": "2026-12-13T14:15:38.967Z",
-  "expires_at": "2026-12-20T14:15:38.967Z",
+  "issued_at": "2026-12-20T06:02:14.268Z",
+  "expires_at": "2026-12-27T06:02:14.268Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f31a02ec713480018525d54e32ccdeebcac210960cc713eedc5628563eb86718",
+  "signature": "6ab974353fa178d4598fd7f26a5b39c8530b8727130921043e4d9fd200ae3246",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-flox"
 }

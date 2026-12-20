@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1180886",
+  "certificate_id": "MN-SC-2026-6290492",
   "skill_id": "mn-awmcp-universalmcptoolkit",
   "skill_name": "universal-mcp-toolkit",
-  "issued_at": "2026-12-13T14:13:00.886Z",
-  "expires_at": "2026-12-20T14:13:00.886Z",
+  "issued_at": "2026-12-20T05:58:10.492Z",
+  "expires_at": "2026-12-27T05:58:10.492Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "955ded30ad0002c02f6c110b8327798f1669f7f203af463802daf330377c1ff8",
+  "signature": "2b01d9b02b58f19b236570b560efa8a4e5c591b2ede91f651264043cebd79caa",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-universalmcptoolkit"
 }

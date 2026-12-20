@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1360127",
+  "certificate_id": "MN-SC-2026-6570846",
   "skill_id": "mn-real-cityparity",
   "skill_name": "cityparity",
-  "issued_at": "2026-12-13T14:16:00.127Z",
-  "expires_at": "2026-12-20T14:16:00.127Z",
+  "issued_at": "2026-12-20T06:02:50.846Z",
+  "expires_at": "2026-12-27T06:02:50.846Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "37cf53a94e1285409cbb83425fd631d160c56686470d9d0f0ff03bbbae8967e3",
+  "signature": "416723855705b4cb09386e1f0cc92859282294b92a0e4cd7252151bc963cc2a2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cityparity"
 }

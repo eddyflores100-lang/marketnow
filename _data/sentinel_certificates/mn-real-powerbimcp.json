@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1267267",
+  "certificate_id": "MN-SC-2026-6429530",
   "skill_id": "mn-real-powerbimcp",
   "skill_name": "power-bi-mcp",
-  "issued_at": "2026-12-13T14:14:27.267Z",
-  "expires_at": "2026-12-20T14:14:27.267Z",
+  "issued_at": "2026-12-20T06:00:29.530Z",
+  "expires_at": "2026-12-27T06:00:29.530Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bc29c5e6db9acf78e9df96d484d9ff5922978afb842223c69c3c82610d3455ce",
+  "signature": "7a065e62c8eee1af258e1a8c9c193155afb4c35e6502ba029b634eeeb583aef4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-powerbimcp"
 }

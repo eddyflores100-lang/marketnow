@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1326464",
+  "certificate_id": "MN-SC-2026-6514819",
   "skill_id": "mn-real-filestash",
   "skill_name": "filestash",
-  "issued_at": "2026-12-13T14:15:26.464Z",
-  "expires_at": "2026-12-20T14:15:26.464Z",
+  "issued_at": "2026-12-20T06:01:54.819Z",
+  "expires_at": "2026-12-27T06:01:54.819Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ebffa3aab2820265a13d37d775b5dcc973e2f7682fe8769f91082ef195ecf16d",
+  "signature": "e972b9dbf72facc85b2bd26725ea1c8620416d3acf9ce21cc438a225e5878e50",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-filestash"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1324069",
+  "certificate_id": "MN-SC-2026-6511071",
   "skill_id": "mn-real-swissgroceriesmcp",
   "skill_name": "swissgroceries-mcp",
-  "issued_at": "2026-12-13T14:15:24.069Z",
-  "expires_at": "2026-12-20T14:15:24.069Z",
+  "issued_at": "2026-12-20T06:01:51.071Z",
+  "expires_at": "2026-12-27T06:01:51.071Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e78e99054d531909149012cb351cb8674eaa82d4b1db7ba1260ce28e899d24e0",
+  "signature": "2faab10dc2b8447cc85ec01581b6dde4cf1b0132bd8204571e3efd2826a39771",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-swissgroceriesmcp"
 }

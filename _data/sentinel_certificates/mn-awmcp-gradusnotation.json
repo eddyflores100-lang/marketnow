@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1190413",
+  "certificate_id": "MN-SC-2026-6304943",
   "skill_id": "mn-awmcp-gradusnotation",
   "skill_name": "gradusnotation",
-  "issued_at": "2026-12-13T14:13:10.413Z",
-  "expires_at": "2026-12-20T14:13:10.413Z",
+  "issued_at": "2026-12-20T05:58:24.943Z",
+  "expires_at": "2026-12-27T05:58:24.943Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ea7da0bb28c104bd448b3b13522271cf07cde82a3ba8d6414ecba24e8f6f6fad",
+  "signature": "6db980b8601229fa6c5dc99af990f063f5231b8493feb5733ad4d2ad26b9ac48",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-gradusnotation"
 }

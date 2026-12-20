@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1279218",
+  "certificate_id": "MN-SC-2026-6452764",
   "skill_id": "mn-real-codebasecontext",
   "skill_name": "codebase-context",
-  "issued_at": "2026-12-13T14:14:39.218Z",
-  "expires_at": "2026-12-20T14:14:39.218Z",
+  "issued_at": "2026-12-20T06:00:52.764Z",
+  "expires_at": "2026-12-27T06:00:52.764Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c892f4bac8c1ec00e811daafd8c636bd83874974ff8dc5d296f94dbfcd5a89db",
+  "signature": "faf09d8bc195328a3716aaaab03a9b9fde190f4989f19b410dda6fab8395cbfa",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-codebasecontext"
 }

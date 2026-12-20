@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1265966",
+  "certificate_id": "MN-SC-2026-6427225",
   "skill_id": "mn-real-verilexdatamcp",
   "skill_name": "verilexdata-mcp",
-  "issued_at": "2026-12-13T14:14:25.966Z",
-  "expires_at": "2026-12-20T14:14:25.966Z",
+  "issued_at": "2026-12-20T06:00:27.225Z",
+  "expires_at": "2026-12-27T06:00:27.225Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0fbaeefa870cae34c335541755472e0f365fc2a85ab8993eacd82e015e08f4bf",
+  "signature": "4203f38a9b357c0583fe621b376998b4c16c6b27d79202a55e8405f8ff200ef2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-verilexdatamcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1233243",
+  "certificate_id": "MN-SC-2026-6368435",
   "skill_id": "mn-awmcp-persistproc",
   "skill_name": "persistproc",
-  "issued_at": "2026-12-13T14:13:53.243Z",
-  "expires_at": "2026-12-20T14:13:53.243Z",
+  "issued_at": "2026-12-20T05:59:28.435Z",
+  "expires_at": "2026-12-27T05:59:28.435Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ee945e4de6621823bd4709f591dc2a8374d38e9e5dc64eb34da1bfa4898a7b0f",
+  "signature": "c9f1a6a09e4239c9a1c87fbbdd13d263c65d27a49589a4f563392a2bae170fbd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-persistproc"
 }

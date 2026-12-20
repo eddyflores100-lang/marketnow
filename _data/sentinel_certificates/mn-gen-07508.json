@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1129717",
+  "certificate_id": "MN-SC-2026-6215001",
   "skill_id": "mn-gen-07508",
   "skill_name": "searxng_http_mcp",
-  "issued_at": "2026-12-13T14:12:09.717Z",
-  "expires_at": "2026-12-20T14:12:09.717Z",
+  "issued_at": "2026-12-20T05:56:55.001Z",
+  "expires_at": "2026-12-27T05:56:55.001Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0abb5f29d15b86824996253e69002885efb98105b6f9c2c5de9876bac469262d",
+  "signature": "6281640aba29bc49d91782b543163c4771635cc7a0df2606f755080154c90ea4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07508"
 }

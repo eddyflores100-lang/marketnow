@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1306899",
+  "certificate_id": "MN-SC-2026-6491593",
   "skill_id": "mn-real-jsrmcp",
   "skill_name": "jsr-mcp",
-  "issued_at": "2026-12-13T14:15:06.899Z",
-  "expires_at": "2026-12-20T14:15:06.899Z",
+  "issued_at": "2026-12-20T06:01:31.593Z",
+  "expires_at": "2026-12-27T06:01:31.593Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "74ead4038430b7488c708c2b9792ba55bd1871b578426aa1927b3effa2386e6b",
+  "signature": "df0afea0c49aec88cd7ea9a2d482f1862a6fa5b7da507094c4025609ebd39701",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-jsrmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1117410",
+  "certificate_id": "MN-SC-2026-6197851",
   "skill_id": "mn-gen-05683",
   "skill_name": "glean",
-  "issued_at": "2026-12-13T14:11:57.410Z",
-  "expires_at": "2026-12-20T14:11:57.410Z",
+  "issued_at": "2026-12-20T05:56:37.851Z",
+  "expires_at": "2026-12-27T05:56:37.851Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e08d7cc21016ab2d1f061229c8b27de9f34c97911fca1754da62c65d42776931",
+  "signature": "103340d461809ef6fa86eadc0430c8343753284662c589ac9d18055492f98af3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05683"
 }

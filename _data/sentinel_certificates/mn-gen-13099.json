@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1163514",
+  "certificate_id": "MN-SC-2026-6264684",
   "skill_id": "mn-gen-13099",
   "skill_name": "mcpvault",
-  "issued_at": "2026-12-13T14:12:43.514Z",
-  "expires_at": "2026-12-20T14:12:43.514Z",
+  "issued_at": "2026-12-20T05:57:44.684Z",
+  "expires_at": "2026-12-27T05:57:44.684Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2d880299bdc7c7b3bb77bc317dd6a95ebb38005167c8994d211f541d8ba79c7f",
+  "signature": "284a80fe2c06dc4370dd5b699265a8300d0a8563720fa6c9afe256221aef37ab",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13099"
 }

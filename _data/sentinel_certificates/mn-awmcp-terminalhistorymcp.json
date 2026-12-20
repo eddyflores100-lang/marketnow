@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1240019",
+  "certificate_id": "MN-SC-2026-6378624",
   "skill_id": "mn-awmcp-terminalhistorymcp",
   "skill_name": "terminal-history-mcp",
-  "issued_at": "2026-12-13T14:14:00.019Z",
-  "expires_at": "2026-12-20T14:14:00.019Z",
+  "issued_at": "2026-12-20T05:59:38.624Z",
+  "expires_at": "2026-12-27T05:59:38.624Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "db5ebf44b9dc3fd380c8087ebd9036e3f1c4ebfb07f9a5d8e2d9ca39a510391e",
+  "signature": "b998a226141b392173ffcdc16f84083cd04841e08afa3c6915612722fe1111c6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-terminalhistorymcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1224190",
+  "certificate_id": "MN-SC-2026-6355919",
   "skill_id": "mn-awmcp-vmwareavi",
   "skill_name": "VMware-AVI",
-  "issued_at": "2026-12-13T14:13:44.190Z",
-  "expires_at": "2026-12-20T14:13:44.190Z",
+  "issued_at": "2026-12-20T05:59:15.919Z",
+  "expires_at": "2026-12-27T05:59:15.919Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "eeb5c507c65ca4e6a3b627d6cdf398daca60307a28907282fea8911165762f11",
+  "signature": "55229c9110117bc1d1a88b88d88881ffb26e037b6a0d4f11c72a4db40300aa1c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-vmwareavi"
 }

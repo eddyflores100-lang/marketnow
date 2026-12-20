@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1149603",
+  "certificate_id": "MN-SC-2026-6243530",
   "skill_id": "mn-gen-10893",
   "skill_name": "qasphere-mcp",
-  "issued_at": "2026-12-13T14:12:29.603Z",
-  "expires_at": "2026-12-20T14:12:29.603Z",
+  "issued_at": "2026-12-20T05:57:23.530Z",
+  "expires_at": "2026-12-27T05:57:23.530Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6c613a9ddf887f23b01bb63b4f375cf0745ad7e5f338444d34e2e1435118de01",
+  "signature": "ecd6f1f8d4f7957e445fb3d992be6d5f16f750f0715b5fb4fdeff311d3d72fb0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-10893"
 }

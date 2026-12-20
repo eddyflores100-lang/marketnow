@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1134069",
+  "certificate_id": "MN-SC-2026-6221455",
   "skill_id": "mn-gen-07895",
   "skill_name": "adr-mcp-setup",
-  "issued_at": "2026-12-13T14:12:14.069Z",
-  "expires_at": "2026-12-20T14:12:14.069Z",
+  "issued_at": "2026-12-20T05:57:01.455Z",
+  "expires_at": "2026-12-27T05:57:01.455Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8832cc58f561aaabd9c41986233864e57de752777b93a9695fc1789f2b81b91a",
+  "signature": "72e48acd3f1d7abacb06480e91c827e03914e2879ab7084c14a911dfb90613b3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07895"
 }

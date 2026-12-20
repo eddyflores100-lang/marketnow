@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1310212",
+  "certificate_id": "MN-SC-2026-6497066",
   "skill_id": "mn-real-mcpdomaindeliverabil",
   "skill_name": "mcp-domain-deliverability-checker",
-  "issued_at": "2026-12-13T14:15:10.212Z",
-  "expires_at": "2026-12-20T14:15:10.212Z",
+  "issued_at": "2026-12-20T06:01:37.066Z",
+  "expires_at": "2026-12-27T06:01:37.066Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b45f6a872af6fcce5f947f8dda62120bc2ea0470e0ff5df2a27ae2d37c95540f",
+  "signature": "9de22998866c3a86e2de6dd34f48c5fc015ffa8d322869a6481b7b5466339bb9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpdomaindeliverabil"
 }

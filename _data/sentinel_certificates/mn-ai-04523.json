@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1109188",
+  "certificate_id": "MN-SC-2026-6186564",
   "skill_id": "mn-ai-04523",
   "skill_name": "google_workspace_mcp",
-  "issued_at": "2026-12-13T14:11:49.188Z",
-  "expires_at": "2026-12-20T14:11:49.188Z",
+  "issued_at": "2026-12-20T05:56:26.564Z",
+  "expires_at": "2026-12-27T05:56:26.564Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0f62c42d37e22d3d8c4184d448cf6e183e7eecd0416b5ee0f759021558d0e16d",
+  "signature": "9d6948dbd0c18e99f335564b698b0c2bf5f63d9f4011ad2373e5c52e1b5228a9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-04523"
 }

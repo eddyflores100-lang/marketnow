@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1288295",
+  "certificate_id": "MN-SC-2026-6467537",
   "skill_id": "mn-real-loopsense",
   "skill_name": "loopsense",
-  "issued_at": "2026-12-13T14:14:48.295Z",
-  "expires_at": "2026-12-20T14:14:48.295Z",
+  "issued_at": "2026-12-20T06:01:07.537Z",
+  "expires_at": "2026-12-27T06:01:07.537Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "46c9f76c346e4d27c5a806bd2d45d494170da4fcaf3f0cb5c67b69a092527aee",
+  "signature": "fd5b5a9fec05024ac7ec9d22ff78296c2a352f3a9e21260d0014d66914f80d06",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-loopsense"
 }

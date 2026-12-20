@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1230270",
+  "certificate_id": "MN-SC-2026-6364728",
   "skill_id": "mn-awmcp-ejentummcp",
   "skill_name": "ejentum-mcp",
-  "issued_at": "2026-12-13T14:13:50.270Z",
-  "expires_at": "2026-12-20T14:13:50.270Z",
+  "issued_at": "2026-12-20T05:59:24.728Z",
+  "expires_at": "2026-12-27T05:59:24.728Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2ad1caa55107b97aab2d9586d8f65dcb9173fd6109cbca56e3d8e57e6dbe8932",
+  "signature": "47f8a33172cce21a00579df50835db85cdb210a82fdbbcd3af08fe46f9ad5ab7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-ejentummcp"
 }

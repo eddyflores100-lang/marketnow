@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1214628",
+  "certificate_id": "MN-SC-2026-6341152",
   "skill_id": "mn-awmcp-alibabacloudopsmcpse",
   "skill_name": "alibaba-cloud-ops-mcp-server",
-  "issued_at": "2026-12-13T14:13:34.628Z",
-  "expires_at": "2026-12-20T14:13:34.628Z",
+  "issued_at": "2026-12-20T05:59:01.152Z",
+  "expires_at": "2026-12-27T05:59:01.152Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4b85ad0d290c87942a8db15f1c36a4be2b88646db6ca3538f01ba68ff922e056",
+  "signature": "22a0607130c9c8473fdbcedefd699cb3a40c8891046a26dc58ef90ece55195bc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-alibabacloudopsmcpse"
 }

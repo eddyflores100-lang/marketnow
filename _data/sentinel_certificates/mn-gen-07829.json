@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1133647",
+  "certificate_id": "MN-SC-2026-6220819",
   "skill_id": "mn-gen-07829",
   "skill_name": "mcp-text-editor",
-  "issued_at": "2026-12-13T14:12:13.647Z",
-  "expires_at": "2026-12-20T14:12:13.647Z",
+  "issued_at": "2026-12-20T05:57:00.819Z",
+  "expires_at": "2026-12-27T05:57:00.819Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "edda9e76ec583bd5c1a1f0ae08cd35cc9c8364f994ca83eb7839c90f40048458",
+  "signature": "989c940a1df35dbf93522e5ab7737a09575d497931a196c92390e71a33ad4b16",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07829"
 }

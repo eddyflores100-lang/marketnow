@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1169480",
+  "certificate_id": "MN-SC-2026-6273140",
   "skill_id": "mn-data-004",
   "skill_name": "data-aggregator-mcp",
-  "issued_at": "2026-12-13T14:12:49.480Z",
-  "expires_at": "2026-12-20T14:12:49.480Z",
+  "issued_at": "2026-12-20T05:57:53.140Z",
+  "expires_at": "2026-12-27T05:57:53.140Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dc0b98dcf8317093f1f7313b8cd1d51e0bb708945efc221912891d2ae6ecd3f3",
+  "signature": "81dbf77c43bceb6cc4d23ed20fce6e5a7aa47fc2c68eaa120d7c168ea5c3a458",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-data-004"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1106361",
+  "certificate_id": "MN-SC-2026-6182361",
   "skill_id": "mn-gen-04209",
   "skill_name": "freee-mcp",
-  "issued_at": "2026-12-13T14:11:46.361Z",
-  "expires_at": "2026-12-20T14:11:46.361Z",
+  "issued_at": "2026-12-20T05:56:22.361Z",
+  "expires_at": "2026-12-27T05:56:22.361Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -29,14 +29,14 @@
   "artifact": {
     "bound": true,
     "source": "npm",
-    "version": "0.38.7",
-    "shasum": "d0ed25d07814106987384282baaaf5f6627c9e13",
-    "integrity": "sha512-AMobQC6ATbtIw2vFgAnk1VgBWJcyCvGbNQ+vvV3GBmWjaYLMyVlszyBgiSzBwdlGOQVKDj2dsvcQSxOajmQeWg==",
-    "tarball_bytes": 188838,
-    "resolved_at": "2026-11-28T14:27:06.245Z"
+    "version": "0.39.7",
+    "shasum": "97758092ae1b14d22017f4bd89ae37b7a2802a38",
+    "integrity": "sha512-ZlQhK1u2a6koshCwoma8HsrJ3SLOtIyABBBaCnxCOqPqNkCRVltzqdU5thcTR76/3DGVpmNKd99aB3EIx/Zibg==",
+    "tarball_bytes": 194577,
+    "resolved_at": "2026-12-16T01:27:13.228Z"
   },
   "cert_v": 2,
-  "signature": "2b241844db71a98c26613bd39087196a360b8db34a358d33dcd7592e8c75418f",
+  "signature": "dbc3d68dcc9d384b236c53d7f50760c406101809552a8226561ec0e7c5f7f240",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04209"
 }

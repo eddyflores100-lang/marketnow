@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1128364",
+  "certificate_id": "MN-SC-2026-6212808",
   "skill_id": "mn-res-07204",
   "skill_name": "mcp-omnisearch",
-  "issued_at": "2026-12-13T14:12:08.364Z",
-  "expires_at": "2026-12-20T14:12:08.364Z",
+  "issued_at": "2026-12-20T05:56:52.808Z",
+  "expires_at": "2026-12-27T05:56:52.808Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "01f0974ddb9d45800644f3cfb531bfb88d4e3a7f0358d475b69ddf81037cae1d",
+  "signature": "9722115eec752f8895a55d4aef7ce226b620b5b4e06697db4ede01e1116224e1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-res-07204"
 }

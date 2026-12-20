@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1349492",
+  "certificate_id": "MN-SC-2026-6553518",
   "skill_id": "mn-real-duneanalyticsmcp",
   "skill_name": "dune-analytics-mcp",
-  "issued_at": "2026-12-13T14:15:49.492Z",
-  "expires_at": "2026-12-20T14:15:49.492Z",
+  "issued_at": "2026-12-20T06:02:33.518Z",
+  "expires_at": "2026-12-27T06:02:33.518Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ec8e5d140443eb410adb2a7061a8478c7d1bbbb856c65d63e75d4fd34ffe2c5b",
+  "signature": "420a449d5367d7d0ec0ee35f93ec181d7325f5cd2d94d1b0669274c9f986c7cb",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-duneanalyticsmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1317903",
+  "certificate_id": "MN-SC-2026-6501704",
   "skill_id": "mn-real-labelstudiomcpserver",
   "skill_name": "label-studio-mcp-server",
-  "issued_at": "2026-12-13T14:15:17.903Z",
-  "expires_at": "2026-12-20T14:15:17.903Z",
+  "issued_at": "2026-12-20T06:01:41.704Z",
+  "expires_at": "2026-12-27T06:01:41.704Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a43a6b7928eb1c3fed2ea2a3184a9a6ceb9882e45f6a062e1700c3b09217179a",
+  "signature": "c36bba7537830cdd24aaba90600192851b6c7bf88514ddae6320f4abdb0c781c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-labelstudiomcpserver"
 }

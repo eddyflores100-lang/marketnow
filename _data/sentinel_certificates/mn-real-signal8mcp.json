@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1359547",
+  "certificate_id": "MN-SC-2026-6569832",
   "skill_id": "mn-real-signal8mcp",
   "skill_name": "signal8-mcp",
-  "issued_at": "2026-12-13T14:15:59.547Z",
-  "expires_at": "2026-12-20T14:15:59.547Z",
+  "issued_at": "2026-12-20T06:02:49.832Z",
+  "expires_at": "2026-12-27T06:02:49.832Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e856bbd859a75ee3fc240fd54a99407bf1400a312968ea3f1aa810d0a8b86090",
+  "signature": "88fa4ab52977b6fb23990640a86ce8e905460af1fe4345de68e940bc4e84c861",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-signal8mcp"
 }

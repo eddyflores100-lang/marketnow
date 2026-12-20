@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1367187",
+  "certificate_id": "MN-SC-2026-6581397",
   "skill_id": "mn-real-lorcanaoracle",
   "skill_name": "lorcana-oracle",
-  "issued_at": "2026-12-13T14:16:07.187Z",
-  "expires_at": "2026-12-20T14:16:07.187Z",
+  "issued_at": "2026-12-20T06:03:01.397Z",
+  "expires_at": "2026-12-27T06:03:01.397Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8a62191cdd456c6800b412d7b22729bf84986173b7eba2a91ffac5ca2e43fd68",
+  "signature": "997f8e3bb734e2d7bb219f856885f70156ed7e80a4fe17622a2bb146239a7584",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-lorcanaoracle"
 }

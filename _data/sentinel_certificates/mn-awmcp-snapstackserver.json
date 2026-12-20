@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1202288",
+  "certificate_id": "MN-SC-2026-6323506",
   "skill_id": "mn-awmcp-snapstackserver",
   "skill_name": "snapstack-server",
-  "issued_at": "2026-12-13T14:13:22.288Z",
-  "expires_at": "2026-12-20T14:13:22.288Z",
+  "issued_at": "2026-12-20T05:58:43.506Z",
+  "expires_at": "2026-12-27T05:58:43.506Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9dc01858265e9e105c1a95428d5a38d4e45efb2e21c5813c7e063b5540decdf8",
+  "signature": "d39831c91d7230910d47e83496e38c33ffe95915edfdee7dc0c1c8b8fec5c3f6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-snapstackserver"
 }

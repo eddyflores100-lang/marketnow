@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1232967",
+  "certificate_id": "MN-SC-2026-6368078",
   "skill_id": "mn-awmcp-winxcodeagent",
   "skill_name": "winx-code-agent",
-  "issued_at": "2026-12-13T14:13:52.967Z",
-  "expires_at": "2026-12-20T14:13:52.967Z",
+  "issued_at": "2026-12-20T05:59:28.078Z",
+  "expires_at": "2026-12-27T05:59:28.078Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f2657593e5748a22abb53e68eda0f929d008489bb1e74a5d18fa1f31893ebb62",
+  "signature": "fa7975b8bd60f0533c79452a5fa93fe222eed1d2436ad2b1e87a0dd133c355dc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-winxcodeagent"
 }

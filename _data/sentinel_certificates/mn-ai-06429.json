@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1121444",
+  "certificate_id": "MN-SC-2026-6203749",
   "skill_id": "mn-ai-06429",
   "skill_name": "mcp-client-cli",
-  "issued_at": "2026-12-13T14:12:01.444Z",
-  "expires_at": "2026-12-20T14:12:01.444Z",
+  "issued_at": "2026-12-20T05:56:43.749Z",
+  "expires_at": "2026-12-27T05:56:43.749Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7691cbfa0b3cfbaefae4dbaf4982b6c42caa74dac220cb3277cf46a014ed0bfa",
+  "signature": "ad6bde11d77a99ceda1c63f08c9c7fe298c4f9d854f94247383dd962ad101a60",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-06429"
 }

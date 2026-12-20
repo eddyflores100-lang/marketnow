@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1354307",
+  "certificate_id": "MN-SC-2026-6561303",
   "skill_id": "mn-real-megalaunchmcp",
   "skill_name": "megalaunch-mcp",
-  "issued_at": "2026-12-13T14:15:54.307Z",
-  "expires_at": "2026-12-20T14:15:54.307Z",
+  "issued_at": "2026-12-20T06:02:41.303Z",
+  "expires_at": "2026-12-27T06:02:41.303Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2dc23a992e78a91386a0cdb8f7644d2a3efe3d5c166c7dade156c7b126c8726f",
+  "signature": "bd64d4bf26e9795ef4fcd5b135154e54d21b9cbcedea7187e3c16171d9c95822",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-megalaunchmcp"
 }

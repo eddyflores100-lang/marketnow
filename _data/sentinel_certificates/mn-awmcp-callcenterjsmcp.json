@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1244955",
+  "certificate_id": "MN-SC-2026-6385573",
   "skill_id": "mn-awmcp-callcenterjsmcp",
   "skill_name": "callcenter.js-mcp",
-  "issued_at": "2026-12-13T14:14:04.955Z",
-  "expires_at": "2026-12-20T14:14:04.955Z",
+  "issued_at": "2026-12-20T05:59:45.573Z",
+  "expires_at": "2026-12-27T05:59:45.573Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b561cd1425b33d48fa1f53c4a755e815410a364471a86567c8d4b0f961ed1572",
+  "signature": "3ed3bd5c60a864712eaebb245bb8907ae9e6e52dc4a1aefa1d32510aedb55d66",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-callcenterjsmcp"
 }

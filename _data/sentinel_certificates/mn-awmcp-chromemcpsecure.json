@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1209459",
+  "certificate_id": "MN-SC-2026-6333962",
   "skill_id": "mn-awmcp-chromemcpsecure",
   "skill_name": "chrome-mcp-secure",
-  "issued_at": "2026-12-13T14:13:29.459Z",
-  "expires_at": "2026-12-20T14:13:29.459Z",
+  "issued_at": "2026-12-20T05:58:53.962Z",
+  "expires_at": "2026-12-27T05:58:53.962Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4d429a56a1d89d204795efc056d8e80b3b835d90653da521ec599c032e0bb4f7",
+  "signature": "ce7d6a2c7824baf03611b3f932f851cdba31aead250955280b94f1a4fb569fa5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-chromemcpsecure"
 }

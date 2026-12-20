@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1154254",
+  "certificate_id": "MN-SC-2026-6250111",
   "skill_id": "mn-res-11539",
   "skill_name": "gpt-researcher",
-  "issued_at": "2026-12-13T14:12:34.254Z",
-  "expires_at": "2026-12-20T14:12:34.254Z",
+  "issued_at": "2026-12-20T05:57:30.111Z",
+  "expires_at": "2026-12-27T05:57:30.111Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "788cd3b0a239da3031f08dcee67d27777f41db6750bf29c2f02ed23bf886f71d",
+  "signature": "0f79f2ce24574f4f625de33943e0262db8c603fb6bf9d66ea402d8c98be19054",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-res-11539"
 }

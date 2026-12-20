@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1153041",
+  "certificate_id": "MN-SC-2026-6248472",
   "skill_id": "mn-gen-11411",
   "skill_name": "saga-mcp",
-  "issued_at": "2026-12-13T14:12:33.041Z",
-  "expires_at": "2026-12-20T14:12:33.041Z",
+  "issued_at": "2026-12-20T05:57:28.472Z",
+  "expires_at": "2026-12-27T05:57:28.472Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a8659c315b49e0a0913f307eaa651d32dc54bf572489726835ea6a052ce84063",
+  "signature": "e5546e614dd760a627cb59f8831fcd8a9eea1b17ccf06a6759c5adca862e5822",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11411"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1174652",
+  "certificate_id": "MN-SC-2026-6280556",
   "skill_id": "mn-awmcp-alderpostmcp",
   "skill_name": "alderpost-mcp",
-  "issued_at": "2026-12-13T14:12:54.652Z",
-  "expires_at": "2026-12-20T14:12:54.652Z",
+  "issued_at": "2026-12-20T05:58:00.556Z",
+  "expires_at": "2026-12-27T05:58:00.556Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "34aeea70004852d82ebc77a1834d650661714e998d09eaa7ec84de10eca5f7a7",
+  "signature": "306486519e8e105e24b56b4c9b10ffca20aa0deadcaf7e7cc73f45d947559312",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-alderpostmcp"
 }

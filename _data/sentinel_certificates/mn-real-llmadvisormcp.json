@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1317608",
+  "certificate_id": "MN-SC-2026-6501080",
   "skill_id": "mn-real-llmadvisormcp",
   "skill_name": "llm-advisor-mcp",
-  "issued_at": "2026-12-13T14:15:17.608Z",
-  "expires_at": "2026-12-20T14:15:17.608Z",
+  "issued_at": "2026-12-20T06:01:41.080Z",
+  "expires_at": "2026-12-27T06:01:41.080Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "25372adedd583892f922ec06f0a5b0fae88238d042e14fa6e3b3b6720fcf4215",
+  "signature": "5488ebc3903f61edfa9001c9e93180d43ef208d2e70a7305cf07e44782d87b44",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-llmadvisormcp"
 }

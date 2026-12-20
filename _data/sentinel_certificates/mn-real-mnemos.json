@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-1386888",
+  "certificate_id": "MN-SC-2026-6611378",
   "skill_id": "mn-real-mnemos",
   "skill_name": "mnemos",
-  "issued_at": "2026-12-13T14:16:26.888Z",
-  "expires_at": "2026-12-20T14:16:26.888Z",
+  "issued_at": "2026-12-20T06:03:31.378Z",
+  "expires_at": "2026-12-27T06:03:31.378Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "81b7e3af0b3c42ce979721210cf04f4e5cdab2162d615a1bee20ebccf46e1cc5",
+  "signature": "c9244a7671419e4bd66cc388393e72777ac85ed827f4f3f42740e9cd5a02958c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mnemos"
 }
