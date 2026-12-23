@@ -1,54 +1,16 @@
-# MarketNow — Submission Index Repair (M-09)
-# ===========================================
-# Manual recovery for the public submission queue index. Records are durable
-# (one JSON per submission, atomic PUT); the index is derived and can be
-# rebuilt from the tree at any time:
-#   node aep-marketplace/scripts/regen-submission-index.mjs
-#
-# Run this when /api/submissions shows fewer entries than the submissions
-# repo actually contains (lost index race, corrupted index, etc).
-
-name: Submission Index Repair (M-09)
-
+# M-09 recovery is now executed in the data repository with its own
+# short-lived GITHUB_TOKEN. The old cross-repository PAT is not required here.
+name: Submission Index Repair (M-09) — moved
 on:
-  schedule:
-    # cada 6h: auto-heal del índice de la cola (author en cada entry) — repo
-    # público, minutos gratis. El diff-check del script evita commits vacíos.
-    - cron: '0 */6 * * *'
   workflow_dispatch:
-    inputs:
-      dry_run:
-        description: 'Dry run (list what would be written, no commit)'
-        required: false
-        default: 'false'
-        type: boolean
-
 permissions:
   contents: read
-
 jobs:
-  repair:
+  moved:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 1
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v7
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: '20'
-
-      - name: Rebuild submission index from the durable tree
-        env:
-          MN_SUBMIT_TOKEN: ${{ secrets.MN_SUBMIT_TOKEN }}
+      - name: Show active repair workflow
         run: |
-          ARGS=""
-          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
-            ARGS="$ARGS --dry-run"
-          fi
-          if [ -z "$MN_SUBMIT_TOKEN" ]; then
-            echo "::notice::MN_SUBMIT_TOKEN is not configured — running in read-only mode (records are public, the index write will be skipped)."
-            ARGS="$ARGS --dry-run"
-          fi
-          node aep-marketplace/scripts/regen-submission-index.mjs $ARGS
+          echo "::notice::Scheduled M-09 recovery moved to alicelabs-llc/marketnow-submissions. Use https://github.com/alicelabs-llc/marketnow-submissions/actions/workflows/submissions-index-repair.yml"
+          echo "This legacy workflow does not read or write the index."
