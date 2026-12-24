@@ -1,10 +1,10 @@
 {
   "schema": "marketnow-release-manifest/1.0",
-  "release_id": "rel-2026-12-23-114250",
-  "generated_at": "2026-12-23T11:42:50.919Z",
+  "release_id": "rel-2026-12-24-114831",
+  "generated_at": "2026-12-24T11:48:31.694Z",
   "generator": "scripts/release-manifest.mjs",
   "git": {
-    "sha": "76fc3f112adf054c486e6eada8c12754f42d95fb",
+    "sha": "c38951fee90bd65220c73f7decfc6f275b027bc3",
     "branch": "master"
   },
   "deployment": null,
@@ -142,8 +142,8 @@
   "signature": {
     "algorithm": "Ed25519 (RFC 8032)",
     "key_id": "mn-release-001",
-    "value": "aa7314409f13f6dd580255ee6fed7761d0396cf55b1b497ab3974759192313baf341e71e4a91b930dbbc5fc5511ab7d35966e915f5ee54f30d70ba0e0b69f80e",
+    "value": "b8728f0984dc6f9763476b2343672203080aca6fd3f7484e57a8af474eb10a779115c608f1f4fab321a9f79ef61326250a1d690fc107e85ce32fef829ae78c0e",
     "signed_object": "canonical(manifest sin signature)",
-    "canonical_sha256": "32bb85aec255166627101b8d840cc467a0047dfeb715dfe2054aae23992d1ddc"
+    "canonical_sha256": "ef08bd04c1c82b247ca3bf2dbe2c59dd708477ac433c652fb35918a553428478"
   }
 }
