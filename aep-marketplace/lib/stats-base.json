@@ -14,7 +14,7 @@
   },
   "$schema": "https://marketnow.site/api/stats.schema.json",
   "version": "2.1.0",
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "source_of_truth": "Live-computed at request time by /api/skills?_mode=stats from the deployed catalog bundle (skills-lite.json) — see computed_at. Static sections (L2 scans, npm stamp) carry their own generation dates. CI fails if any surface diverges.",
   "discovery": {
     "total_mcp_servers": 71198,
@@ -51,16 +51,16 @@
     "l1_checks": 10,
     "l1_checks_passed": 10,
     "l2_targets": 2882,
-    "l2_sentinel_scanned": 2806,
-    "l2_completion_pct": 97.4,
-    "l2_clean": 862,
-    "l2_flagged_warning": 786,
+    "l2_sentinel_scanned": 2804,
+    "l2_completion_pct": 97.3,
+    "l2_clean": 861,
+    "l2_flagged_warning": 785,
     "l2_flagged_error": 1259,
-    "l2_scan_errors": 76,
+    "l2_scan_errors": 78,
     "l2_own_packages": 14,
     "npm_vulnerabilities_own_packages": 0,
-    "security_checks_performed": 793354,
-    "security_checks_methodology": "793,354 total = 711,980 L1 (10 L1 checks × 71,198 entries) + 81,374 L2 (29 L2 rules × 2,806 tarballs; top 2,882 npm targets, 97.4% completion)",
+    "security_checks_performed": 793296,
+    "security_checks_methodology": "793,296 total = 711,980 L1 (10 L1 checks × 71,198 entries) + 81,316 L2 (29 L2 rules × 2,804 tarballs; top 2,882 npm targets, 97.3% completion)",
     "sentinel_version": "v3.0",
     "sentinel_pipeline_stages": 12,
     "methodology_url": "https://marketnow.site/api/certification.json",
@@ -68,13 +68,13 @@
     "security_checks_breakdown": {
       "l1_index_checks": 711980,
       "l1_formula": "10 L1 checks x 71198 entries",
-      "l2_sentinel_rule_checks": 81374,
-      "l2_formula": "29 L2 rules x 2806 tarballs",
-      "total": 793354
+      "l2_sentinel_rule_checks": 81316,
+      "l2_formula": "29 L2 rules x 2804 tarballs",
+      "total": 793296
     },
     "sentinel_layers": 10,
     "l2_sentinel_rule_count": 29,
-    "l2_revision": "2026-12-23T12:34:21.668Z"
+    "l2_revision": "2026-12-24T12:43:26.804Z"
   },
   "tools": {
     "mcp_server_tools_count": 15,
