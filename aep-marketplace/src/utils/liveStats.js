@@ -54,7 +54,7 @@ export const FALLBACK_STATS = {
     { name: '@marketnow/trust-observability', version: '1.0.3' },
   ],
   utaPackagesCount: 14,
-  utaMonthlyDownloads: 3746,
+  utaMonthlyDownloads: 3766,
   utaConformance: '1.3.5',
   utaVectors: 41,
   utaChecks: 24,
