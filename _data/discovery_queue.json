@@ -1,2125 +1,19 @@
 {
   "schema": "marketnow-discovery-queue/1.0",
-  "generated_at": "2026-12-26T08:54:20.715Z",
+  "generated_at": "2026-12-27T06:18:55.550Z",
   "mode": "queue — review before import",
-  "note": "Candidatos descubiertos (awesome-mcp + GitHub Search + mcpservers.org sitemaps + Smithery registry + npm search, L1.7 pre-filtrado). Glama: bloqueado (render client-side, sin API pública). La importación al catálogo es deliberada (flujo dev): exige actualizar la constelación de conteos (skills-lite, free-skills, stats-base.discovery, catalog-meta, mcp.json, ai-plugin.json, landing) y regenerar certification.json para no recrear el drift F-02. Consumir con scripts/auto-discover-mcp.mjs --import + sync de conteos.",
+  "note": "Candidatos descubiertos (awesome-mcp + GitHub Search, L1.7 pre-filtrado). La importación al catálogo es deliberada (flujo dev): exige actualizar la constelación de conteos (skills-lite, free-skills, stats-base.discovery, catalog-meta, mcp.json, ai-plugin.json, landing) y regenerar certification.json para no recrear el drift F-02. Consumir con scripts/auto-discover-mcp.mjs --import + sync de conteos.",
   "stats": {
-    "discovered_mcpservers_org": 16712,
-    "discovered_smithery": 0,
-    "discovered_npm": 1539,
-    "cross_validated": 9,
-    "already_in_catalog": 4154,
-    "already_in_queue": 588,
-    "enriched_github": 2062,
-    "enrichment_backlog": 9570,
-    "npm_enriched": 312,
-    "smithery_only": 0,
-    "l17_blocked": 0,
-    "queued_new": 0,
-    "queued_total": 2000,
-    "glama": "blocked — client-side rendering, no public API (documented)"
+    "discovered_awesome": 5079,
+    "discovered_github": 778,
+    "already_in_catalog": 4096,
+    "imported": 1561,
+    "replaced": 0,
+    "marked_synthetic": 0,
+    "total_before": 71198,
+    "total_after": 72759
   },
   "entries": [
-    {
-      "repo": "https://www.npmjs.com/package/serverless",
-      "npm": "serverless",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-serverless",
-        "name": "serverless",
-        "slug": "npme-serverless",
-        "description": "[![Serverless Framework AWS Lambda AWS DynamoDB AWS API Gateway](https://github.com/serverless/serverless/assets/2752551/66a8c6a9-bc4a-4116-b139-90c12963337e)](https://serverless.com)",
-        "category": "Version Control",
-        "tags": [
-          "mcp",
-          "npm",
-          "GitHub Actions"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y serverless",
-        "author": "GitHub Actions",
-        "version": "4.43.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y serverless",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-serverless', { ... })",
-          "system_prompt": "# serverless\n\n## Source\nhttps://www.npmjs.com/package/serverless\n\n## Description\n[![Serverless Framework AWS Lambda AWS DynamoDB AWS API Gateway](https://github.com/serverless/serverless/assets/2752551/66a8c6a9-bc4a-4116-b139-90c12963337e)](https://serverless.com)\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/serverless",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 5433739.",
-          "downloads": 5433739,
-          "repo_url": "git+https://github.com/serverless/serverless.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-serverless"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@ckeditor/ckeditor5-core",
-      "npm": "@ckeditor/ckeditor5-core",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-ckeditorckeditor5core",
-        "name": "@ckeditor/ckeditor5-core",
-        "slug": "npme-ckeditor-ckeditor5-core",
-        "description": "The core architecture of CKEditor 5 – the best browser-based rich text editor.",
-        "category": "Browser Automation",
-        "tags": [
-          "mcp",
-          "npm",
-          "ckeditor"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @ckeditor/ckeditor5-core",
-        "author": "ckeditor",
-        "version": "48.5.2",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @ckeditor/ckeditor5-core",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-ckeditor-ckeditor5-core', { ... })",
-          "system_prompt": "# @ckeditor/ckeditor5-core\n\n## Source\nhttps://www.npmjs.com/package/@ckeditor/ckeditor5-core\n\n## Description\nThe core architecture of CKEditor 5 – the best browser-based rich text editor.\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@ckeditor/ckeditor5-core",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 5112852.",
-          "downloads": 5112852,
-          "repo_url": "git+https://github.com/ckeditor/ckeditor5.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-ckeditorckeditor5core"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@date-io/date-fns",
-      "npm": "@date-io/date-fns",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-dateiodatefns",
-        "name": "@date-io/date-fns",
-        "slug": "npme-date-io-date-fns",
-        "description": "Abstraction over common javascript date management libraries",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "date-io"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @date-io/date-fns",
-        "author": "dmtr.kovalenko",
-        "version": "3.2.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @date-io/date-fns",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-date-io-date-fns', { ... })",
-          "system_prompt": "# @date-io/date-fns\n\n## Source\nhttps://www.npmjs.com/package/@date-io/date-fns\n\n## Description\nAbstraction over common javascript date management libraries\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@date-io/date-fns",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 4864324.",
-          "downloads": 4864324,
-          "repo_url": "git+https://github.com/dmtrKovalenko/date-io.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-dateiodatefns"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/fallow",
-      "npm": "fallow",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-fallow",
-        "name": "fallow",
-        "slug": "npme-fallow",
-        "description": "Codebase intelligence for TypeScript and JavaScript: health, complexity, duplication, architecture, styling drift, and unused code from one graph. CLI, LSP, and MCP server. Zero config for over 100 frameworks.",
-        "category": "AI/ML",
-        "tags": [
-          "mcp",
-          "npm",
-          "GitHub Actions"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y fallow",
-        "author": "GitHub Actions",
-        "version": "3.31.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y fallow",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-fallow', { ... })",
-          "system_prompt": "# fallow\n\n## Source\nhttps://www.npmjs.com/package/fallow\n\n## Description\nCodebase intelligence for TypeScript and JavaScript: health, complexity, duplication, architecture, styling drift, and unused code from one graph. CLI, LSP, and MCP server. Zero config for over 100 frameworks.\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/fallow",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 4838995.",
-          "downloads": 4838995,
-          "repo_url": "git+https://github.com/fallow-rs/fallow.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-fallow"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@chat-adapter/shared",
-      "npm": "@chat-adapter/shared",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-chatadaptershared",
-        "name": "@chat-adapter/shared",
-        "slug": "npme-chat-adapter-shared",
-        "description": "Shared utilities for Chat SDK platform adapters",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "chat-adapter"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @chat-adapter/shared",
-        "author": "GitHub Actions",
-        "version": "4.41.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @chat-adapter/shared",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-chat-adapter-shared', { ... })",
-          "system_prompt": "# @chat-adapter/shared\n\n## Source\nhttps://www.npmjs.com/package/@chat-adapter/shared\n\n## Description\nShared utilities for Chat SDK platform adapters\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@chat-adapter/shared",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 4675333.",
-          "downloads": 4675333,
-          "repo_url": "git+https://github.com/vercel/chat.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-chatadaptershared"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@solana-mobile/mobile-wallet-adapter-protocol-web3js",
-      "npm": "@solana-mobile/mobile-wallet-adapter-protocol-web3js",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-solanamobilemobilewall",
-        "name": "@solana-mobile/mobile-wallet-adapter-protocol-web3js",
-        "slug": "npme-solana-mobile-mobile-wallet-adapter-prot",
-        "description": "A convenience wrapper that enables you to call Solana Mobile Stack protocol methods using objects from @solana/web3.js",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "solana-mobile"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @solana-mobile/mobile-wallet-adapter-protocol-web3js",
-        "author": "GitHub Actions",
-        "version": "2.3.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @solana-mobile/mobile-wallet-adapter-protocol-web3js",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-solana-mobile-mobile-wallet-adapter-prot', { ... })",
-          "system_prompt": "# @solana-mobile/mobile-wallet-adapter-protocol-web3js\n\n## Source\nhttps://www.npmjs.com/package/@solana-mobile/mobile-wallet-adapter-protocol-web3js\n\n## Description\nA convenience wrapper that enables you to call Solana Mobile Stack protocol methods using objects from @solana/web3.js\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@solana-mobile/mobile-wallet-adapter-protocol-web3js",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 4604769.",
-          "downloads": 4604769,
-          "repo_url": "git+https://github.com/solana-mobile/mobile-wallet-adapter.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-solanamobilemobilewall"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-openapi-json-3-0",
-      "npm": "@swagger-api/apidom-parser-adapter-openapi-json-3-0",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-swaggerapiapidomparser",
-        "name": "@swagger-api/apidom-parser-adapter-openapi-json-3-0",
-        "slug": "npme-swagger-api-apidom-parser-adapter-openap",
-        "description": "Parser adapter for parsing JSON documents into OpenAPI 3.0.x namespace.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "swagger-api"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @swagger-api/apidom-parser-adapter-openapi-json-3-0",
-        "author": "swagger-api",
-        "version": "1.12.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @swagger-api/apidom-parser-adapter-openapi-json-3-0",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-swagger-api-apidom-parser-adapter-openap', { ... })",
-          "system_prompt": "# @swagger-api/apidom-parser-adapter-openapi-json-3-0\n\n## Source\nhttps://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-openapi-json-3-0\n\n## Description\nParser adapter for parsing JSON documents into OpenAPI 3.0.x namespace.\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-openapi-json-3-0",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 4225275.",
-          "downloads": 4225275,
-          "repo_url": "git+https://github.com/swagger-api/apidom.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-swaggerapiapidomparser"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-api-design-systems-yaml",
-      "npm": "@swagger-api/apidom-parser-adapter-api-design-systems-yaml",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-swaggerapiapidompars2",
-        "name": "@swagger-api/apidom-parser-adapter-api-design-systems-yaml",
-        "slug": "npme-swagger-api-apidom-parser-adapter-api-de",
-        "description": "Parser adapter for parsing YAML documents into API Design Systems namespace.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "swagger-api"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @swagger-api/apidom-parser-adapter-api-design-systems-yaml",
-        "author": "swagger-api",
-        "version": "1.12.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @swagger-api/apidom-parser-adapter-api-design-systems-yaml",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-swagger-api-apidom-parser-adapter-api-de', { ... })",
-          "system_prompt": "# @swagger-api/apidom-parser-adapter-api-design-systems-yaml\n\n## Source\nhttps://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-api-design-systems-yaml\n\n## Description\nParser adapter for parsing YAML documents into API Design Systems namespace.\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-api-design-systems-yaml",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 4224258.",
-          "downloads": 4224258,
-          "repo_url": "git+https://github.com/swagger-api/apidom.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-swaggerapiapidompars2"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-openapi-json-2",
-      "npm": "@swagger-api/apidom-parser-adapter-openapi-json-2",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-swaggerapiapidompars3",
-        "name": "@swagger-api/apidom-parser-adapter-openapi-json-2",
-        "slug": "npme-swagger-api-apidom-parser-adapter-openap",
-        "description": "Parser adapter for parsing JSON documents into OpenAPI 2.0 namespace.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "swagger-api"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @swagger-api/apidom-parser-adapter-openapi-json-2",
-        "author": "swagger-api",
-        "version": "1.12.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @swagger-api/apidom-parser-adapter-openapi-json-2",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-swagger-api-apidom-parser-adapter-openap', { ... })",
-          "system_prompt": "# @swagger-api/apidom-parser-adapter-openapi-json-2\n\n## Source\nhttps://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-openapi-json-2\n\n## Description\nParser adapter for parsing JSON documents into OpenAPI 2.0 namespace.\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-openapi-json-2",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 4190996.",
-          "downloads": 4190996,
-          "repo_url": "git+https://github.com/swagger-api/apidom.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-swaggerapiapidompars3"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-openapi-json-3-1",
-      "npm": "@swagger-api/apidom-parser-adapter-openapi-json-3-1",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-swaggerapiapidompars4",
-        "name": "@swagger-api/apidom-parser-adapter-openapi-json-3-1",
-        "slug": "npme-swagger-api-apidom-parser-adapter-openap",
-        "description": "Parser adapter for parsing JSON documents into OpenAPI 3.1.x namespace.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "swagger-api"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @swagger-api/apidom-parser-adapter-openapi-json-3-1",
-        "author": "swagger-api",
-        "version": "1.12.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @swagger-api/apidom-parser-adapter-openapi-json-3-1",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-swagger-api-apidom-parser-adapter-openap', { ... })",
-          "system_prompt": "# @swagger-api/apidom-parser-adapter-openapi-json-3-1\n\n## Source\nhttps://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-openapi-json-3-1\n\n## Description\nParser adapter for parsing JSON documents into OpenAPI 3.1.x namespace.\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-openapi-json-3-1",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 4183823.",
-          "downloads": 4183823,
-          "repo_url": "git+https://github.com/swagger-api/apidom.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-swaggerapiapidompars4"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@playwright/cli",
-      "npm": "@playwright/cli",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-playwrightcli",
-        "name": "@playwright/cli",
-        "slug": "npme-playwright-cli",
-        "description": "Playwright CLI",
-        "category": "Browser Automation",
-        "tags": [
-          "mcp",
-          "npm",
-          "playwright"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @playwright/cli",
-        "author": "GitHub Actions",
-        "version": "0.1.22",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @playwright/cli",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-playwright-cli', { ... })",
-          "system_prompt": "# @playwright/cli\n\n## Source\nhttps://www.npmjs.com/package/@playwright/cli\n\n## Description\nPlaywright CLI\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@playwright/cli",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 4083075.",
-          "downloads": 4083075,
-          "repo_url": "git+https://github.com/microsoft/playwright-cli.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-playwrightcli"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@chat-adapter/slack",
-      "npm": "@chat-adapter/slack",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-chatadapterslack",
-        "name": "@chat-adapter/slack",
-        "slug": "npme-chat-adapter-slack",
-        "description": "Slack adapter for Chat SDK — webhooks, Block Kit cards, OAuth, slash commands, and AI streaming",
-        "category": "Communication",
-        "tags": [
-          "mcp",
-          "npm",
-          "chat-adapter"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @chat-adapter/slack",
-        "author": "GitHub Actions",
-        "version": "4.41.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @chat-adapter/slack",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-chat-adapter-slack', { ... })",
-          "system_prompt": "# @chat-adapter/slack\n\n## Source\nhttps://www.npmjs.com/package/@chat-adapter/slack\n\n## Description\nSlack adapter for Chat SDK — webhooks, Block Kit cards, OAuth, slash commands, and AI streaming\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@chat-adapter/slack",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 3976515.",
-          "downloads": 3976515,
-          "repo_url": "git+https://github.com/vercel/chat.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-chatadapterslack"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-arazzo-yaml-1",
-      "npm": "@swagger-api/apidom-parser-adapter-arazzo-yaml-1",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-swaggerapiapidompars5",
-        "name": "@swagger-api/apidom-parser-adapter-arazzo-yaml-1",
-        "slug": "npme-swagger-api-apidom-parser-adapter-arazzo",
-        "description": "Parser adapter for parsing YAML documents into Arazzo 1.x.y namespace.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "swagger-api"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @swagger-api/apidom-parser-adapter-arazzo-yaml-1",
-        "author": "swagger-api",
-        "version": "1.12.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @swagger-api/apidom-parser-adapter-arazzo-yaml-1",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-swagger-api-apidom-parser-adapter-arazzo', { ... })",
-          "system_prompt": "# @swagger-api/apidom-parser-adapter-arazzo-yaml-1\n\n## Source\nhttps://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-arazzo-yaml-1\n\n## Description\nParser adapter for parsing YAML documents into Arazzo 1.x.y namespace.\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-arazzo-yaml-1",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 3962998.",
-          "downloads": 3962998,
-          "repo_url": "git+https://github.com/swagger-api/apidom.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-swaggerapiapidompars5"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@sveltejs/adapter-node",
-      "npm": "@sveltejs/adapter-node",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-sveltejsadapternode",
-        "name": "@sveltejs/adapter-node",
-        "slug": "npme-sveltejs-adapter-node",
-        "description": "Adapter for SvelteKit apps that generates a standalone Node server",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "sveltejs"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @sveltejs/adapter-node",
-        "author": "GitHub Actions",
-        "version": "6.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @sveltejs/adapter-node",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-sveltejs-adapter-node', { ... })",
-          "system_prompt": "# @sveltejs/adapter-node\n\n## Source\nhttps://www.npmjs.com/package/@sveltejs/adapter-node\n\n## Description\nAdapter for SvelteKit apps that generates a standalone Node server\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@sveltejs/adapter-node",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 3774925.",
-          "downloads": 3774925,
-          "repo_url": "git+https://github.com/sveltejs/kit.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-sveltejsadapternode"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@sveltejs/adapter-static",
-      "npm": "@sveltejs/adapter-static",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-sveltejsadapterstatic",
-        "name": "@sveltejs/adapter-static",
-        "slug": "npme-sveltejs-adapter-static",
-        "description": "Adapter for SvelteKit apps that prerenders your entire site as a collection of static files",
-        "category": "File System",
-        "tags": [
-          "mcp",
-          "npm",
-          "sveltejs"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @sveltejs/adapter-static",
-        "author": "GitHub Actions",
-        "version": "4.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @sveltejs/adapter-static",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-sveltejs-adapter-static', { ... })",
-          "system_prompt": "# @sveltejs/adapter-static\n\n## Source\nhttps://www.npmjs.com/package/@sveltejs/adapter-static\n\n## Description\nAdapter for SvelteKit apps that prerenders your entire site as a collection of static files\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@sveltejs/adapter-static",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 3510210.",
-          "downloads": 3510210,
-          "repo_url": "git+https://github.com/sveltejs/kit.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-sveltejsadapterstatic"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-asyncapi-json-3",
-      "npm": "@swagger-api/apidom-parser-adapter-asyncapi-json-3",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-swaggerapiapidompars6",
-        "name": "@swagger-api/apidom-parser-adapter-asyncapi-json-3",
-        "slug": "npme-swagger-api-apidom-parser-adapter-asynca",
-        "description": "Parser adapter for parsing JSON documents into AsyncAPI 3.x.y namespace.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "swagger-api"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @swagger-api/apidom-parser-adapter-asyncapi-json-3",
-        "author": "swagger-api",
-        "version": "1.12.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @swagger-api/apidom-parser-adapter-asyncapi-json-3",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-swagger-api-apidom-parser-adapter-asynca', { ... })",
-          "system_prompt": "# @swagger-api/apidom-parser-adapter-asyncapi-json-3\n\n## Source\nhttps://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-asyncapi-json-3\n\n## Description\nParser adapter for parsing JSON documents into AsyncAPI 3.x.y namespace.\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@swagger-api/apidom-parser-adapter-asyncapi-json-3",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 3467553.",
-          "downloads": 3467553,
-          "repo_url": "git+https://github.com/swagger-api/apidom.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-swaggerapiapidompars6"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@cloudflare/workers-oauth-provider",
-      "npm": "@cloudflare/workers-oauth-provider",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-cloudflareworkersoauth",
-        "name": "@cloudflare/workers-oauth-provider",
-        "slug": "npme-cloudflare-workers-oauth-provider",
-        "description": "OAuth provider for Cloudflare Workers",
-        "category": "Security",
-        "tags": [
-          "mcp",
-          "npm",
-          "cloudflare"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @cloudflare/workers-oauth-provider",
-        "author": "GitHub Actions",
-        "version": "1.2.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @cloudflare/workers-oauth-provider",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-cloudflare-workers-oauth-provider', { ... })",
-          "system_prompt": "# @cloudflare/workers-oauth-provider\n\n## Source\nhttps://www.npmjs.com/package/@cloudflare/workers-oauth-provider\n\n## Description\nOAuth provider for Cloudflare Workers\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@cloudflare/workers-oauth-provider",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 3334656.",
-          "downloads": 3334656,
-          "repo_url": "git+https://github.com/cloudflare/workers-oauth-provider.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-cloudflareworkersoauth"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@sveltejs/adapter-auto",
-      "npm": "@sveltejs/adapter-auto",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-sveltejsadapterauto",
-        "name": "@sveltejs/adapter-auto",
-        "slug": "npme-sveltejs-adapter-auto",
-        "description": "Automatically chooses the SvelteKit adapter for your current environment, if possible.",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "sveltejs"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @sveltejs/adapter-auto",
-        "author": "GitHub Actions",
-        "version": "8.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @sveltejs/adapter-auto",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-sveltejs-adapter-auto', { ... })",
-          "system_prompt": "# @sveltejs/adapter-auto\n\n## Source\nhttps://www.npmjs.com/package/@sveltejs/adapter-auto\n\n## Description\nAutomatically chooses the SvelteKit adapter for your current environment, if possible.\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@sveltejs/adapter-auto",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 2620456.",
-          "downloads": 2620456,
-          "repo_url": "git+https://github.com/sveltejs/kit.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-sveltejsadapterauto"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/plasmo",
-      "npm": "plasmo",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-plasmo",
-        "name": "plasmo",
-        "slug": "npme-plasmo",
-        "description": "The Plasmo Framework CLI",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "louisgv"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y plasmo",
-        "author": "louisgv",
-        "version": "0.90.5",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y plasmo",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-plasmo', { ... })",
-          "system_prompt": "# plasmo\n\n## Source\nhttps://www.npmjs.com/package/plasmo\n\n## Description\nThe Plasmo Framework CLI\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/plasmo",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 2488675.",
-          "downloads": 2488675,
-          "repo_url": "git+https://github.com/PlasmoHQ/plasmo.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-plasmo"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/bump-cli",
-      "npm": "bump-cli",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-bumpcli",
-        "name": "bump-cli",
-        "slug": "npme-bump-cli",
-        "description": "The Bump CLI is used to interact with your API documentation hosted on Bump.sh by using the APIs of developers.bump.sh",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "paulrbr"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y bump-cli",
-        "author": "paulrbr",
-        "version": "2.11.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y bump-cli",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-bump-cli', { ... })",
-          "system_prompt": "# bump-cli\n\n## Source\nhttps://www.npmjs.com/package/bump-cli\n\n## Description\nThe Bump CLI is used to interact with your API documentation hosted on Bump.sh by using the APIs of developers.bump.sh\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/bump-cli",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 2060813.",
-          "downloads": 2060813,
-          "repo_url": "git+https://github.com/bump-sh/cli.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-bumpcli"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@vercel/connect",
-      "npm": "@vercel/connect",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-vercelconnect",
-        "name": "@vercel/connect",
-        "slug": "npme-vercel-connect",
-        "description": "SDK for obtaining scoped tokens for third-party services on behalf of apps or users. Authenticates the calling Vercel project via [`@vercel/oidc`](https://www.npmjs.com/package/@vercel/oidc) and exchanges the OIDC token for a Vercel Connect-issued credent",
-        "category": "Security",
-        "tags": [
-          "mcp",
-          "npm",
-          "vercel"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @vercel/connect",
-        "author": "GitHub Actions",
-        "version": "2.3.5",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @vercel/connect",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-vercel-connect', { ... })",
-          "system_prompt": "# @vercel/connect\n\n## Source\nhttps://www.npmjs.com/package/@vercel/connect\n\n## Description\nSDK for obtaining scoped tokens for third-party services on behalf of apps or users. Authenticates the calling Vercel project via [`@vercel/oidc`](https://www.npmjs.com/package/@vercel/oidc) and exchanges the OIDC token for a Vercel Connect-issued credent\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@vercel/connect",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 1983185.",
-          "downloads": 1983185,
-          "repo_url": "git+https://github.com/vercel/vercel.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-vercelconnect"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@metronome/sdk",
-      "npm": "@metronome/sdk",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-metronomesdk",
-        "name": "@metronome/sdk",
-        "slug": "npme-metronome-sdk",
-        "description": "The official TypeScript library for the Metronome API",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "metronome"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @metronome/sdk",
-        "author": "GitHub Actions",
-        "version": "3.10.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @metronome/sdk",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-metronome-sdk', { ... })",
-          "system_prompt": "# @metronome/sdk\n\n## Source\nhttps://www.npmjs.com/package/@metronome/sdk\n\n## Description\nThe official TypeScript library for the Metronome API\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@metronome/sdk",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 1864494.",
-          "downloads": 1864494,
-          "repo_url": "git+https://github.com/Metronome-Industries/metronome-node.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-metronomesdk"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@ionic/core",
-      "npm": "@ionic/core",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-ioniccore",
-        "name": "@ionic/core",
-        "slug": "npme-ionic-core",
-        "description": "Base components for Ionic",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "ionic"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @ionic/core",
-        "author": "GitHub Actions",
-        "version": "9.0.6",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @ionic/core",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-ionic-core', { ... })",
-          "system_prompt": "# @ionic/core\n\n## Source\nhttps://www.npmjs.com/package/@ionic/core\n\n## Description\nBase components for Ionic\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@ionic/core",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 1858361.",
-          "downloads": 1858361,
-          "repo_url": "git+https://github.com/ionic-team/ionic-framework.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-ioniccore"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/single-spa",
-      "npm": "single-spa",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-singlespa",
-        "name": "single-spa",
-        "slug": "npme-single-spa",
-        "description": "The router for easy microfrontends",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "joeldenning"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y single-spa",
-        "author": "joeldenning",
-        "version": "6.0.3",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y single-spa",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-single-spa', { ... })",
-          "system_prompt": "# single-spa\n\n## Source\nhttps://www.npmjs.com/package/single-spa\n\n## Description\nThe router for easy microfrontends\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/single-spa",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 1767190.",
-          "downloads": 1767190,
-          "repo_url": "git+https://github.com/single-spa/single-spa.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-singlespa"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/telnyx",
-      "npm": "telnyx",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-telnyx",
-        "name": "telnyx",
-        "slug": "npme-telnyx",
-        "description": "The official TypeScript library for the Telnyx API",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "GitHub Actions"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y telnyx",
-        "author": "GitHub Actions",
-        "version": "7.24.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y telnyx",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-telnyx', { ... })",
-          "system_prompt": "# telnyx\n\n## Source\nhttps://www.npmjs.com/package/telnyx\n\n## Description\nThe official TypeScript library for the Telnyx API\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/telnyx",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 1297807.",
-          "downloads": 1297807,
-          "repo_url": "git+https://github.com/team-telnyx/telnyx-node.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-telnyx"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@quasar/extras",
-      "npm": "@quasar/extras",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-quasarextras",
-        "name": "@quasar/extras",
-        "slug": "npme-quasar-extras",
-        "description": "Quasar Framework fonts, icons and animations",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "quasar"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @quasar/extras",
-        "author": "rstoenescu",
-        "version": "2.1.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @quasar/extras",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-quasar-extras', { ... })",
-          "system_prompt": "# @quasar/extras\n\n## Source\nhttps://www.npmjs.com/package/@quasar/extras\n\n## Description\nQuasar Framework fonts, icons and animations\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@quasar/extras",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 1229666.",
-          "downloads": 1229666,
-          "repo_url": "git+https://github.com/quasarframework/quasar.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-quasarextras"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@chat-adapter/state-memory",
-      "npm": "@chat-adapter/state-memory",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-chatadapterstatememory",
-        "name": "@chat-adapter/state-memory",
-        "slug": "npme-chat-adapter-state-memory",
-        "description": "In-memory state adapter for Chat SDK — zero-dependency subscriptions, locks, and cache for local development and tests",
-        "category": "AI/ML",
-        "tags": [
-          "mcp",
-          "npm",
-          "chat-adapter"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @chat-adapter/state-memory",
-        "author": "GitHub Actions",
-        "version": "4.41.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @chat-adapter/state-memory",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-chat-adapter-state-memory', { ... })",
-          "system_prompt": "# @chat-adapter/state-memory\n\n## Source\nhttps://www.npmjs.com/package/@chat-adapter/state-memory\n\n## Description\nIn-memory state adapter for Chat SDK — zero-dependency subscriptions, locks, and cache for local development and tests\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@chat-adapter/state-memory",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 1184095.",
-          "downloads": 1184095,
-          "repo_url": "git+https://github.com/vercel/chat.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-chatadapterstatememory"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@sveltejs/adapter-vercel",
-      "npm": "@sveltejs/adapter-vercel",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-sveltejsadaptervercel",
-        "name": "@sveltejs/adapter-vercel",
-        "slug": "npme-sveltejs-adapter-vercel",
-        "description": "A SvelteKit adapter that creates a Vercel app",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "sveltejs"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @sveltejs/adapter-vercel",
-        "author": "GitHub Actions",
-        "version": "7.0.0",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @sveltejs/adapter-vercel",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-sveltejs-adapter-vercel', { ... })",
-          "system_prompt": "# @sveltejs/adapter-vercel\n\n## Source\nhttps://www.npmjs.com/package/@sveltejs/adapter-vercel\n\n## Description\nA SvelteKit adapter that creates a Vercel app\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@sveltejs/adapter-vercel",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 1163247.",
-          "downloads": 1163247,
-          "repo_url": "git+https://github.com/sveltejs/kit.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-sveltejsadaptervercel"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/storybook-solidjs-vite",
-      "npm": "storybook-solidjs-vite",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-storybooksolidjsvite",
-        "name": "storybook-solidjs-vite",
-        "slug": "npme-storybook-solidjs-vite",
-        "description": "SolidJS integration with Storybook",
-        "category": "Developer Tools",
-        "tags": [
-          "mcp",
-          "npm",
-          "GitHub Actions"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y storybook-solidjs-vite",
-        "author": "GitHub Actions",
-        "version": "10.7.2",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y storybook-solidjs-vite",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-storybook-solidjs-vite', { ... })",
-          "system_prompt": "# storybook-solidjs-vite\n\n## Source\nhttps://www.npmjs.com/package/storybook-solidjs-vite\n\n## Description\nSolidJS integration with Storybook\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/storybook-solidjs-vite",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 1116832.",
-          "downloads": 1116832,
-          "repo_url": "git+https://github.com/solidjs-community/storybook.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-storybooksolidjsvite"
-    },
-    {
-      "repo": "https://www.npmjs.com/package/@chat-adapter/telegram",
-      "npm": "@chat-adapter/telegram",
-      "kind": "new",
-      "status": "imported",
-      "queued_at": "2026-10-02T04:11:06.631Z",
-      "skill": {
-        "id": "mn-npme-chatadaptertelegram",
-        "name": "@chat-adapter/telegram",
-        "slug": "npme-chat-adapter-telegram",
-        "description": "Telegram adapter for Chat SDK — Bot API webhooks, inline keyboards, reactions, and streaming",
-        "category": "Communication",
-        "tags": [
-          "mcp",
-          "npm",
-          "chat-adapter"
-        ],
-        "price": 0,
-        "currency": "USD",
-        "payment": "free",
-        "license": "See package",
-        "verified": false,
-        "sentinel_score": 7,
-        "install": "npx -y @chat-adapter/telegram",
-        "author": "GitHub Actions",
-        "version": "4.41.1",
-        "doc": {
-          "setup": {
-            "required_env": [],
-            "install": "npx -y @chat-adapter/telegram",
-            "estimated_cost": "free"
-          },
-          "usage": "agent.call('npme-chat-adapter-telegram', { ... })",
-          "system_prompt": "# @chat-adapter/telegram\n\n## Source\nhttps://www.npmjs.com/package/@chat-adapter/telegram\n\n## Description\nTelegram adapter for Chat SDK — Bot API webhooks, inline keyboards, reactions, and streaming\n"
-        },
-        "capabilities": {
-          "execution_context": "local_runtime",
-          "requires_auth": false,
-          "requires_network": true,
-          "input_types": [
-            "json"
-          ],
-          "output_types": [
-            "json",
-            "text"
-          ]
-        },
-        "sentinel": {
-          "scanned_at": "2026-10-02T04:11:06.625Z",
-          "scan_version": "L1.5+L1.6+L1.7",
-          "warnings": []
-        },
-        "source": {
-          "type": "npm-registry",
-          "url": "https://www.npmjs.com/package/@chat-adapter/telegram",
-          "note": "Indexed from the public npm registry via external directory discovery (npm search). Monthly downloads: 1104609.",
-          "downloads": 1104609,
-          "repo_url": "git+https://github.com/vercel/chat.git"
-        },
-        "l2_eligible": true,
-        "synthetic": false,
-        "discovered_at": "2026-10-02T04:11:06.625Z",
-        "discovered_by": "external-discover-mcp.mjs",
-        "discovered_via": [
-          "npm"
-        ]
-      },
-      "imported_at": "2026-10-02T04:36:04.041Z",
-      "imported_into": "mn-npme-chatadaptertelegram"
-    },
     {
       "repo": "https://www.npmjs.com/package/@chat-adapter/state-redis",
       "npm": "@chat-adapter/state-redis",
@@ -140275,6 +138169,2122 @@
         "l2_eligible": true,
         "synthetic": false,
         "discovered_at": "2026-12-20T05:31:08.520Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/demondevx/praxloop",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-praxloop",
+        "name": "praxloop",
+        "slug": "real-praxloop",
+        "description": "Free hosted MCP server keeping coding agents planning, building, testing, and fixing until done. 22 tools, multi-CLI tasks, and cross-CLI plan review.",
+        "category": "Communication",
+        "tags": [
+          "mcp",
+          "real",
+          "javascript",
+          "demondevx",
+          "antigravity",
+          "chatgpt",
+          "claude-code",
+          "code-review",
+          "codex"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y praxloop",
+        "author": "demondevx",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y praxloop",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-praxloop', { ... })",
+          "system_prompt": "# praxloop\n\n## Source\nhttps://github.com/demondevx/praxloop\n\n## Description\nFree hosted MCP server keeping coding agents planning, building, testing, and fixing until done. 22 tools, multi-CLI tasks, and cross-CLI plan review.\n\n## Stars\n8\n\n## Language\nJavaScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:04.140Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/demondevx/praxloop",
+          "note": "Real MCP server. 8 stars. Language: JavaScript. Last push: 2026-12-25T06:20:45Z. Discovered via auto-discovery.",
+          "stars": 8,
+          "language": "JavaScript",
+          "last_push": "2026-12-25T06:20:45Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:04.140Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/BriceLancaster/sensorium",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-sensorium",
+        "name": "sensorium",
+        "slug": "real-sensorium",
+        "description": "Record a program run, then let coding agents query the trace over MCP. Python, Rust, TypeScript, C.",
+        "category": "Monitoring",
+        "tags": [
+          "mcp",
+          "real",
+          "python",
+          "bricelancaster",
+          "ai-agents",
+          "c",
+          "debugging",
+          "developer-tools",
+          "mcp"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "pip install sensorium || uvx sensorium",
+        "author": "BriceLancaster",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "pip install sensorium || uvx sensorium",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-sensorium', { ... })",
+          "system_prompt": "# sensorium\n\n## Source\nhttps://github.com/BriceLancaster/sensorium\n\n## Description\nRecord a program run, then let coding agents query the trace over MCP. Python, Rust, TypeScript, C.\n\n## Stars\n0\n\n## Language\nPython\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:10.818Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/BriceLancaster/sensorium",
+          "note": "Real MCP server. 0 stars. Language: Python. Last push: 2026-12-27T06:07:31Z. Discovered via auto-discovery.",
+          "stars": 0,
+          "language": "Python",
+          "last_push": "2026-12-27T06:07:31Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:10.818Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/OceanAlt/oceanalt-aml-mcp",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-oceanaltamlmcp",
+        "name": "oceanalt-aml-mcp",
+        "slug": "real-oceanalt-aml-mcp",
+        "description": "AML/compliance screening MCP server for AI agents — a verdict with verifiable evidence before money moves. Free tools, no key. npm: oceanalt-aml-mcp",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "javascript",
+          "oceanalt",
+          "gemini-cli-extension"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y oceanalt-aml-mcp",
+        "author": "OceanAlt",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y oceanalt-aml-mcp",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-oceanalt-aml-mcp', { ... })",
+          "system_prompt": "# oceanalt-aml-mcp\n\n## Source\nhttps://github.com/OceanAlt/oceanalt-aml-mcp\n\n## Description\nAML/compliance screening MCP server for AI agents — a verdict with verifiable evidence before money moves. Free tools, no key. npm: oceanalt-aml-mcp\n\n## Stars\n0\n\n## Language\nJavaScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:19.956Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/OceanAlt/oceanalt-aml-mcp",
+          "note": "Real MCP server. 0 stars. Language: JavaScript. Last push: 2026-11-14T17:02:37Z. Discovered via auto-discovery.",
+          "stars": 0,
+          "language": "JavaScript",
+          "last_push": "2026-11-14T17:02:37Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:19.956Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/reinconsole/rein",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-rein",
+        "name": "rein",
+        "slug": "real-rein",
+        "description": "MCP server from reinconsole/rein",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "reinconsole"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y rein",
+        "author": "reinconsole",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y rein",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-rein', { ... })",
+          "system_prompt": "# rein\n\n## Source\nhttps://github.com/reinconsole/rein\n\n## Description\n(no description)\n\n## Stars\n0\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:21.083Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/reinconsole/rein",
+          "note": "Real MCP server. 0 stars. Language: TypeScript. Last push: 2026-12-25T20:14:43Z. Discovered via auto-discovery.",
+          "stars": 0,
+          "language": "TypeScript",
+          "last_push": "2026-12-25T20:14:43Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:21.083Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/steel-lantern/fluxproof-agent-card",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-fluxproofagentcard",
+        "name": "fluxproof-agent-card",
+        "slug": "real-fluxproof-agent-card",
+        "description": "Public discovery card for the closed-source FluxProof remote MCP server",
+        "category": "Monitoring",
+        "tags": [
+          "mcp",
+          "real",
+          "javascript",
+          "steel-lantern",
+          "ai-agents",
+          "api",
+          "change-detection",
+          "mcp",
+          "mcp-server"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y fluxproof-agent-card",
+        "author": "steel-lantern",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y fluxproof-agent-card",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-fluxproof-agent-card', { ... })",
+          "system_prompt": "# fluxproof-agent-card\n\n## Source\nhttps://github.com/steel-lantern/fluxproof-agent-card\n\n## Description\nPublic discovery card for the closed-source FluxProof remote MCP server\n\n## Stars\n0\n\n## Language\nJavaScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:32.490Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/steel-lantern/fluxproof-agent-card",
+          "note": "Real MCP server. 0 stars. Language: JavaScript. Last push: 2026-12-27T01:50:37Z. Discovered via auto-discovery.",
+          "stars": 0,
+          "language": "JavaScript",
+          "last_push": "2026-12-27T01:50:37Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:32.490Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/solidping/solidping",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-solidping",
+        "name": "solidping",
+        "slug": "real-solidping",
+        "description": "The next step after Uptime Kuma: a REST API, checks from several locations, PostgreSQL, SSO, and an importer that brings your monitors over in one command. Self-hostable, 47 check types, in a single Go binary.",
+        "category": "Data",
+        "tags": [
+          "mcp",
+          "real",
+          "go",
+          "solidping",
+          "alerting",
+          "devops",
+          "distributed-systems",
+          "golang",
+          "health-check"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "AGPL-3.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "go install github.com/solidping/solidping",
+        "author": "solidping",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "go install github.com/solidping/solidping",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-solidping', { ... })",
+          "system_prompt": "# solidping\n\n## Source\nhttps://github.com/solidping/solidping\n\n## Description\nThe next step after Uptime Kuma: a REST API, checks from several locations, PostgreSQL, SSO, and an importer that brings your monitors over in one command. Self-hostable, 47 check types, in a single Go binary.\n\n## Stars\n101\n\n## Language\nGo\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": true,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:32.490Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/solidping/solidping",
+          "note": "Real MCP server. 101 stars. Language: Go. Last push: 2026-12-27T06:05:26Z. Discovered via auto-discovery.",
+          "stars": 101,
+          "language": "Go",
+          "last_push": "2026-12-27T06:05:26Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:32.490Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/SPHIOR/sphior-code",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-sphiorcode",
+        "name": "sphior-code",
+        "slug": "real-sphior-code",
+        "description": "Deterministic code security scanner — 14 languages, CWE/OWASP mapped, runs entirely on your machine.",
+        "category": "Security",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "sphior",
+          "agent-skills",
+          "gemini-cli-extension",
+          "jetbrains-plugin",
+          "mcp",
+          "sast"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y sphior-code",
+        "author": "SPHIOR",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y sphior-code",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-sphior-code', { ... })",
+          "system_prompt": "# sphior-code\n\n## Source\nhttps://github.com/SPHIOR/sphior-code\n\n## Description\nDeterministic code security scanner — 14 languages, CWE/OWASP mapped, runs entirely on your machine.\n\n## Stars\n1\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:41.909Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/SPHIOR/sphior-code",
+          "note": "Real MCP server. 1 stars. Language: TypeScript. Last push: 2026-12-22T02:28:35Z. Discovered via auto-discovery.",
+          "stars": 1,
+          "language": "TypeScript",
+          "last_push": "2026-12-22T02:28:35Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:41.909Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/darkzOGx/youtube-automation-agent",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-youtubeautomationage",
+        "name": "youtube-automation-agent",
+        "slug": "real-youtube-automation-agent",
+        "description": "Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTube SEO. Review scenes, schedule uploads and learn from analytics. Works with Ollama, Gemini and OpenAI. Dashboard, CLI and MCP server.",
+        "category": "Version Control",
+        "tags": [
+          "mcp",
+          "real",
+          "javascript",
+          "darkzogx",
+          "ai-agents",
+          "ai-video-generator",
+          "content-automation",
+          "content-creation",
+          "faceless-youtube"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y youtube-automation-agent",
+        "author": "darkzOGx",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y youtube-automation-agent",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-youtube-automation-agent', { ... })",
+          "system_prompt": "# youtube-automation-agent\n\n## Source\nhttps://github.com/darkzOGx/youtube-automation-agent\n\n## Description\nSelf-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTube SEO. Review scenes, schedule uploads and learn from analytics. Works with Ollama, Gemini and OpenAI. Dashboard, CLI and MCP server.\n\n## Stars\n5851\n\n## Language\nJavaScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:49.914Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/darkzOGx/youtube-automation-agent",
+          "note": "Real MCP server. 5851 stars. Language: JavaScript. Last push: 2026-12-21T19:21:40Z. Discovered via auto-discovery.",
+          "stars": 5851,
+          "language": "JavaScript",
+          "last_push": "2026-12-21T19:21:40Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:49.914Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/DDDMUC/dsh-free-search",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-dshfreesearch",
+        "name": "dsh-free-search",
+        "slug": "real-dsh-free-search",
+        "description": "为DeepSeek Harness提供的免费网络搜索服务商：即使没有API密钥也可使用；同时提供MCP。Free web search provider for DeepSeek Harness:usable even without an API key; also provides MCP.",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "javascript",
+          "dddmuc",
+          "bing",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "duckduckgo"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "NOASSERTION",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y dsh-free-search",
+        "author": "DDDMUC",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y dsh-free-search",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-dsh-free-search', { ... })",
+          "system_prompt": "# dsh-free-search\n\n## Source\nhttps://github.com/DDDMUC/dsh-free-search\n\n## Description\n为DeepSeek Harness提供的免费网络搜索服务商：即使没有API密钥也可使用；同时提供MCP。Free web search provider for DeepSeek Harness:usable even without an API key; also provides MCP.\n\n## Stars\n2633\n\n## Language\nJavaScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": true,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:50.612Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/DDDMUC/dsh-free-search",
+          "note": "Real MCP server. 2633 stars. Language: JavaScript. Last push: 2026-12-26T19:37:19Z. Discovered via auto-discovery.",
+          "stars": 2633,
+          "language": "JavaScript",
+          "last_push": "2026-12-26T19:37:19Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:50.612Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/ZhFahim/anchor",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-anchor",
+        "name": "anchor",
+        "slug": "real-anchor",
+        "description": "Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "dart",
+          "zhfahim",
+          "android",
+          "checklist",
+          "flutter",
+          "google-keep",
+          "google-keep-alternative"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "AGPL-3.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y anchor",
+        "author": "ZhFahim",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y anchor",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-anchor', { ... })",
+          "system_prompt": "# anchor\n\n## Source\nhttps://github.com/ZhFahim/anchor\n\n## Description\nOpen-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.\n\n## Stars\n2037\n\n## Language\nDart\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:51.261Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/ZhFahim/anchor",
+          "note": "Real MCP server. 2037 stars. Language: Dart. Last push: 2026-12-25T08:14:07Z. Discovered via auto-discovery.",
+          "stars": 2037,
+          "language": "Dart",
+          "last_push": "2026-12-25T08:14:07Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:51.261Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-introductiontoquanti",
+        "name": "Introduction-to-Quantitative-Finance",
+        "slug": "real-introduction-to-quantitative-finance",
+        "description": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × finance papers and news, research reports, deals, regulation and quant tutorials, queryable by AI agents via MCP.",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "python",
+          "barca0412",
+          "ai-agents",
+          "arxiv",
+          "finance",
+          "financial-data",
+          "fintech"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "pip install Introduction-to-Quantitative-Finance || uvx Introduction-to-Quantitative-Finance",
+        "author": "Barca0412",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "pip install Introduction-to-Quantitative-Finance || uvx Introduction-to-Quantitative-Finance",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-introduction-to-quantitative-finance', { ... })",
+          "system_prompt": "# Introduction-to-Quantitative-Finance\n\n## Source\nhttps://github.com/Barca0412/Introduction-to-Quantitative-Finance\n\n## Description\nAI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × finance papers and news, research reports, deals, regulation and quant tutorials, queryable by AI agents via MCP.\n\n## Stars\n1944\n\n## Language\nPython\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:51.586Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+          "note": "Real MCP server. 1944 stars. Language: Python. Last push: 2026-12-27T03:54:08Z. Discovered via auto-discovery.",
+          "stars": 1944,
+          "language": "Python",
+          "last_push": "2026-12-27T03:54:08Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:51.586Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/Pomerado/pomerado",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-pomerado",
+        "name": "pomerado",
+        "slug": "real-pomerado",
+        "description": "YC F26. Turn any website into an API / MCP in minutes. Open source core integration minting harness. MIT.",
+        "category": "Browser Automation",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "pomerado",
+          "ai-agents",
+          "api",
+          "browser-automation",
+          "integrations",
+          "mcp"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y pomerado",
+        "author": "Pomerado",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y pomerado",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-pomerado', { ... })",
+          "system_prompt": "# pomerado\n\n## Source\nhttps://github.com/Pomerado/pomerado\n\n## Description\nYC F26. Turn any website into an API / MCP in minutes. Open source core integration minting harness. MIT.\n\n## Stars\n1930\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": true,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:51.586Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/Pomerado/pomerado",
+          "note": "Real MCP server. 1930 stars. Language: TypeScript. Last push: 2026-12-27T05:47:07Z. Discovered via auto-discovery.",
+          "stars": 1930,
+          "language": "TypeScript",
+          "last_push": "2026-12-27T05:47:07Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:51.586Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/Sudhendra/pretrain-index",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-pretrainindex",
+        "name": "pretrain-index",
+        "slug": "real-pretrain-index",
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "sudhendra",
+          "ai-agents",
+          "cloudflare-pages",
+          "foundation-models",
+          "knowledge-base",
+          "llm"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "NOASSERTION",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y pretrain-index",
+        "author": "Sudhendra",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y pretrain-index",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-pretrain-index', { ... })",
+          "system_prompt": "# pretrain-index\n\n## Source\nhttps://github.com/Sudhendra/pretrain-index\n\n## Description\nMarkdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP\n\n## Stars\n1819\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": true,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:51.586Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/Sudhendra/pretrain-index",
+          "note": "Real MCP server. 1819 stars. Language: TypeScript. Last push: 2026-12-26T22:19:32Z. Discovered via auto-discovery.",
+          "stars": 1819,
+          "language": "TypeScript",
+          "last_push": "2026-12-26T22:19:32Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:51.586Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/rohitg00/awesome-claude-code-toolkit",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-awesomeclaudecodetoo",
+        "name": "awesome-claude-code-toolkit",
+        "slug": "real-awesome-claude-code-toolkit",
+        "description": "A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules, 7 templates, 17 MCP configs, 122 companion apps, and 166 ecosystem tools.",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "javascript",
+          "rohitg00",
+          "ai-agents",
+          "awesome-list",
+          "claude",
+          "claude-code",
+          "claude-code-hooks"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y awesome-claude-code-toolkit",
+        "author": "rohitg00",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y awesome-claude-code-toolkit",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-awesome-claude-code-toolkit', { ... })",
+          "system_prompt": "# awesome-claude-code-toolkit\n\n## Source\nhttps://github.com/rohitg00/awesome-claude-code-toolkit\n\n## Description\nA toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules, 7 templates, 17 MCP configs, 122 companion apps, and 166 ecosystem tools.\n\n## Stars\n2940\n\n## Language\nJavaScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:51.916Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
+          "note": "Real MCP server. 2940 stars. Language: JavaScript. Last push: 2026-12-24T10:54:35Z. Discovered via auto-discovery.",
+          "stars": 2940,
+          "language": "JavaScript",
+          "last_push": "2026-12-24T10:54:35Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:51.916Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/chen9965/shift",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-shift",
+        "name": "shift",
+        "slug": "real-shift",
+        "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+        "category": "Version Control",
+        "tags": [
+          "mcp",
+          "real",
+          "javascript",
+          "chen9965",
+          "agent-harness",
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "coding-agent"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y shift",
+        "author": "chen9965",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y shift",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-shift', { ... })",
+          "system_prompt": "# shift\n\n## Source\nhttps://github.com/chen9965/shift\n\n## Description\nOpen-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.\n\n## Stars\n1422\n\n## Language\nJavaScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:52.245Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/chen9965/shift",
+          "note": "Real MCP server. 1422 stars. Language: JavaScript. Last push: 2026-12-27T04:52:21Z. Discovered via auto-discovery.",
+          "stars": 1422,
+          "language": "JavaScript",
+          "last_push": "2026-12-27T04:52:21Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:52.245Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/HiveForensics-AI/knolo-core",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-knolocore",
+        "name": "knolo-core",
+        "slug": "real-knolo-core",
+        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "javascript",
+          "hiveforensics-ai",
+          "agent-skills",
+          "ai-agents",
+          "deterministic-search",
+          "gemini-cli-extension",
+          "knolo"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y knolo-core",
+        "author": "HiveForensics-AI",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y knolo-core",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-knolo-core', { ... })",
+          "system_prompt": "# knolo-core\n\n## Source\nhttps://github.com/HiveForensics-AI/knolo-core\n\n## Description\nThe open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.\n\n## Stars\n1421\n\n## Language\nJavaScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:52.569Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "note": "Real MCP server. 1421 stars. Language: JavaScript. Last push: 2026-12-26T08:36:14Z. Discovered via auto-discovery.",
+          "stars": 1421,
+          "language": "JavaScript",
+          "last_push": "2026-12-26T08:36:14Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:52.569Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-piratecontextprotoco",
+        "name": "piratecontextprotocol",
+        "slug": "real-piratecontextprotocol",
+        "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "python",
+          "thom-heinrich",
+          "agent-to-agent",
+          "ai-agents",
+          "capability-urls",
+          "hypermedia",
+          "llm"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "pip install piratecontextprotocol || uvx piratecontextprotocol",
+        "author": "thom-heinrich",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "pip install piratecontextprotocol || uvx piratecontextprotocol",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-piratecontextprotocol', { ... })",
+          "system_prompt": "# piratecontextprotocol\n\n## Source\nhttps://github.com/thom-heinrich/piratecontextprotocol\n\n## Description\nA link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.\n\n## Stars\n1102\n\n## Language\nPython\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:52.916Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+          "note": "Real MCP server. 1102 stars. Language: Python. Last push: 2026-12-24T15:41:25Z. Discovered via auto-discovery.",
+          "stars": 1102,
+          "language": "Python",
+          "last_push": "2026-12-24T15:41:25Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:52.916Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/tensorpass/aiconnect",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.549Z",
+      "skill": {
+        "id": "mn-real-aiconnect",
+        "name": "aiconnect",
+        "slug": "real-aiconnect",
+        "description": "AI Connect, TensorPass's open source SDK, runs a site's AI chat, a search bar that answers or an AI mode on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account. Visitors connect with the AI Wallet extension or the TensorPass app for iOS and Android. It works with React, Web Components, ",
+        "category": "Browser Automation",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "tensorpass",
+          "ai-chatbot",
+          "ai-sdk",
+          "ai-wallet",
+          "anthropic",
+          "browser-extension"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "Apache-2.0",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y aiconnect",
+        "author": "tensorpass",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y aiconnect",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-aiconnect', { ... })",
+          "system_prompt": "# aiconnect\n\n## Source\nhttps://github.com/tensorpass/aiconnect\n\n## Description\nAI Connect, TensorPass's open source SDK, runs a site's AI chat, a search bar that answers or an AI mode on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account. Visitors connect with the AI Wallet extension or the TensorPass app for iOS and Android. It works with React, Web Components, MCP and the OpenAI, Anthropic and Vercel AI SDKs.\n\n## Stars\n1027\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:52.916Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/tensorpass/aiconnect",
+          "note": "Real MCP server. 1027 stars. Language: TypeScript. Last push: 2026-12-26T17:18:29Z. Discovered via auto-discovery.",
+          "stars": 1027,
+          "language": "TypeScript",
+          "last_push": "2026-12-26T17:18:29Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:52.916Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/clipy-recorder/clipy-mcp",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-clipymcp",
+        "name": "clipy-mcp",
+        "slug": "real-clipy-mcp",
+        "description": "Screen recorder MCP server: let Claude, Codex, Cursor and any MCP client record, search your screen recordings and read transcripts, summaries and key moments.",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "clipy-recorder",
+          "ai-agents",
+          "claude",
+          "claude-code",
+          "codex",
+          "cursor"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y clipy-mcp",
+        "author": "clipy-recorder",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y clipy-mcp",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-clipy-mcp', { ... })",
+          "system_prompt": "# clipy-mcp\n\n## Source\nhttps://github.com/clipy-recorder/clipy-mcp\n\n## Description\nScreen recorder MCP server: let Claude, Codex, Cursor and any MCP client record, search your screen recordings and read transcripts, summaries and key moments.\n\n## Stars\n1027\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:53.252Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/clipy-recorder/clipy-mcp",
+          "note": "Real MCP server. 1027 stars. Language: TypeScript. Last push: 2026-12-27T00:22:09Z. Discovered via auto-discovery.",
+          "stars": 1027,
+          "language": "TypeScript",
+          "last_push": "2026-12-27T00:22:09Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:53.252Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/TargetZero1/paperbat",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-paperbat",
+        "name": "paperbat",
+        "slug": "real-paperbat",
+        "description": "Free, 100% offline Adobe Acrobat alternative in pure Rust. For only 4.6 MB Desktop PDF Studio (Tauri 2 + Leptos WASM), 30-command CLI & 22-tool sandboxed MCP server.",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "targetzero1",
+          "adobe-acrobat",
+          "adobe-acrobat-alternative",
+          "cli",
+          "desktop-app",
+          "hayro"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install paperbat",
+        "author": "TargetZero1",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install paperbat",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-paperbat', { ... })",
+          "system_prompt": "# paperbat\n\n## Source\nhttps://github.com/TargetZero1/paperbat\n\n## Description\nFree, 100% offline Adobe Acrobat alternative in pure Rust. For only 4.6 MB Desktop PDF Studio (Tauri 2 + Leptos WASM), 30-command CLI & 22-tool sandboxed MCP server.\n\n## Stars\n771\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:53.594Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/TargetZero1/paperbat",
+          "note": "Real MCP server. 771 stars. Language: Rust. Last push: 2026-12-27T04:45:58Z. Discovered via auto-discovery.",
+          "stars": 771,
+          "language": "Rust",
+          "last_push": "2026-12-27T04:45:58Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:53.594Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/crawlseo/crawlseo",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-crawlseo",
+        "name": "crawlseo",
+        "slug": "real-crawlseo",
+        "description": "Open-source, self-hosted SEO and AI visibility monitoring: Google Search Console data, Google AI Overviews and AI Mode clicks, a site crawler with structured data, social tag and llms.txt checks, Core Web Vitals, hidden queries, and a read-only MCP server for Claude, Cursor and other MCP clients. MI",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "crawlseo",
+          "aeo",
+          "ai-search",
+          "ai-visibility",
+          "core-web-vitals",
+          "generative-engine-optimization"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y crawlseo",
+        "author": "crawlseo",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y crawlseo",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-crawlseo', { ... })",
+          "system_prompt": "# crawlseo\n\n## Source\nhttps://github.com/crawlseo/crawlseo\n\n## Description\nOpen-source, self-hosted SEO and AI visibility monitoring: Google Search Console data, Google AI Overviews and AI Mode clicks, a site crawler with structured data, social tag and llms.txt checks, Core Web Vitals, hidden queries, and a read-only MCP server for Claude, Cursor and other MCP clients. MIT.\n\n## Stars\n761\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:53.594Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/crawlseo/crawlseo",
+          "note": "Real MCP server. 761 stars. Language: TypeScript. Last push: 2026-12-25T21:16:02Z. Discovered via auto-discovery.",
+          "stars": 761,
+          "language": "TypeScript",
+          "last_push": "2026-12-25T21:16:02Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:53.594Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/ALittlePandaMan/mijia-desktop",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-mijiadesktop",
+        "name": "mijia-desktop",
+        "slug": "real-mijia-desktop",
+        "description": "米家桌面版（Mijia Desktop）是适用于 Windows 10/11 的开源米家客户端。用米家电脑版控制智能家居设备，把常用设备固定为桌面小组件，在米家监控中同屏查看多路摄像头，或通过米家 MCP 接入 AI 助手。An independent Xiaomi Home desktop client for Windows (Mi Home).",
+        "category": "Monitoring",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "alittlepandaman",
+          "camera-monitoring",
+          "desktop-widgets",
+          "home-automation",
+          "mcp-server",
+          "mi-home"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install mijia-desktop",
+        "author": "ALittlePandaMan",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install mijia-desktop",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-mijia-desktop', { ... })",
+          "system_prompt": "# mijia-desktop\n\n## Source\nhttps://github.com/ALittlePandaMan/mijia-desktop\n\n## Description\n米家桌面版（Mijia Desktop）是适用于 Windows 10/11 的开源米家客户端。用米家电脑版控制智能家居设备，把常用设备固定为桌面小组件，在米家监控中同屏查看多路摄像头，或通过米家 MCP 接入 AI 助手。An independent Xiaomi Home desktop client for Windows (Mi Home).\n\n## Stars\n683\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:53.909Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/ALittlePandaMan/mijia-desktop",
+          "note": "Real MCP server. 683 stars. Language: Rust. Last push: 2026-12-25T13:28:46Z. Discovered via auto-discovery.",
+          "stars": 683,
+          "language": "Rust",
+          "last_push": "2026-12-25T13:28:46Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:53.909Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/ZSeven-W/op-studio",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-opstudio",
+        "name": "op-studio",
+        "slug": "real-op-studio",
+        "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "zseven-w",
+          "agent",
+          "agent-team",
+          "ai",
+          "claude",
+          "claude-code"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install op-studio",
+        "author": "ZSeven-W",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install op-studio",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-op-studio', { ... })",
+          "system_prompt": "# op-studio\n\n## Source\nhttps://github.com/ZSeven-W/op-studio\n\n## Description\nOP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.\n\n## Stars\n8095\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:54.238Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/ZSeven-W/op-studio",
+          "note": "Real MCP server. 8095 stars. Language: Rust. Last push: 2026-12-27T05:46:33Z. Discovered via auto-discovery.",
+          "stars": 8095,
+          "language": "Rust",
+          "last_push": "2026-12-27T05:46:33Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:54.238Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/patriciogonzalezvivo/glslViewer",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-glslviewer",
+        "name": "glslViewer",
+        "slug": "real-glslviewer",
+        "description": "GlslViewer is a flexible console-base OpenGL Sandbox to display 2D/3D GLSL shaders without the need of an UI. It's easy to make your own UI on top of it, integrate to any project through it's WASM module, standard POSIX console IN/OUT, OSC or MCP server.",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "c++",
+          "patriciogonzalezvivo",
+          "c",
+          "c-plus-plus",
+          "console",
+          "fragment-shader",
+          "geometry"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "BSD-3-Clause",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y glslViewer",
+        "author": "patriciogonzalezvivo",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y glslViewer",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-glslviewer', { ... })",
+          "system_prompt": "# glslViewer\n\n## Source\nhttps://github.com/patriciogonzalezvivo/glslViewer\n\n## Description\nGlslViewer is a flexible console-base OpenGL Sandbox to display 2D/3D GLSL shaders without the need of an UI. It's easy to make your own UI on top of it, integrate to any project through it's WASM module, standard POSIX console IN/OUT, OSC or MCP server.\n\n## Stars\n5376\n\n## Language\nC++\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:54.238Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/patriciogonzalezvivo/glslViewer",
+          "note": "Real MCP server. 5376 stars. Language: C++. Last push: 2026-12-26T19:25:51Z. Discovered via auto-discovery.",
+          "stars": 5376,
+          "language": "C++",
+          "last_push": "2026-12-26T19:25:51Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:54.238Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/INSANE0777/Awwwards-mcp",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-awwwardsmcp",
+        "name": "Awwwards-mcp",
+        "slug": "real-awwwards-mcp",
+        "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
+        "category": "Search",
+        "tags": [
+          "mcp",
+          "real",
+          "typescript",
+          "insane0777",
+          "ai-agents",
+          "awwwards",
+          "claude-code",
+          "codex",
+          "coding-agent"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "npx -y Awwwards-mcp",
+        "author": "INSANE0777",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "npx -y Awwwards-mcp",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-awwwards-mcp', { ... })",
+          "system_prompt": "# Awwwards-mcp\n\n## Source\nhttps://github.com/INSANE0777/Awwwards-mcp\n\n## Description\nFree, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.\n\n## Stars\n1421\n\n## Language\nTypeScript\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": true,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:54.909Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/INSANE0777/Awwwards-mcp",
+          "note": "Real MCP server. 1421 stars. Language: TypeScript. Last push: 2026-12-24T20:17:23Z. Discovered via auto-discovery.",
+          "stars": 1421,
+          "language": "TypeScript",
+          "last_push": "2026-12-24T20:17:23Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:54.909Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/igorsyrbu/openboard",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-openboard",
+        "name": "openboard",
+        "slug": "real-openboard",
+        "description": "A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.",
+        "category": "Developer Tools",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "igorsyrbu"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "MIT",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install openboard",
+        "author": "igorsyrbu",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install openboard",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-openboard', { ... })",
+          "system_prompt": "# openboard\n\n## Source\nhttps://github.com/igorsyrbu/openboard\n\n## Description\nA modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.\n\n## Stars\n1396\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:54.909Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/igorsyrbu/openboard",
+          "note": "Real MCP server. 1396 stars. Language: Rust. Last push: 2026-12-27T03:54:10Z. Discovered via auto-discovery.",
+          "stars": 1396,
+          "language": "Rust",
+          "last_push": "2026-12-27T03:54:10Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:54.909Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/nugroho-jose/mcp-hub",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-mcphub",
+        "name": "mcp-hub",
+        "slug": "real-mcp-hub",
+        "description": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "nugroho-jose",
+          "agents",
+          "codex",
+          "cursor",
+          "desktop-app",
+          "developer-tools"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "NOASSERTION",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install mcp-hub",
+        "author": "nugroho-jose",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install mcp-hub",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-mcp-hub', { ... })",
+          "system_prompt": "# mcp-hub\n\n## Source\nhttps://github.com/nugroho-jose/mcp-hub\n\n## Description\nMcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.\n\n## Stars\n429\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:55.244Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/nugroho-jose/mcp-hub",
+          "note": "Real MCP server. 429 stars. Language: Rust. Last push: 2026-12-24T14:16:26Z. Discovered via auto-discovery.",
+          "stars": 429,
+          "language": "Rust",
+          "last_push": "2026-12-24T14:16:26Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:55.244Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/crngo/mcp-cli",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-mcpcli",
+        "name": "mcp-cli",
+        "slug": "real-mcp-cli",
+        "description": "Mcp Cli provides a command-line client for interacting with Model Context Protocol servers on Windows, featuring a built-in server inspector and JSON config editing.",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "crngo",
+          "agent-skills",
+          "claude-desktop",
+          "cli",
+          "codex",
+          "cursor"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "NOASSERTION",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install mcp-cli",
+        "author": "crngo",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install mcp-cli",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-mcp-cli', { ... })",
+          "system_prompt": "# mcp-cli\n\n## Source\nhttps://github.com/crngo/mcp-cli\n\n## Description\nMcp Cli provides a command-line client for interacting with Model Context Protocol servers on Windows, featuring a built-in server inspector and JSON config editing.\n\n## Stars\n426\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:55.244Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/crngo/mcp-cli",
+          "note": "Real MCP server. 426 stars. Language: Rust. Last push: 2026-12-24T14:15:16Z. Discovered via auto-discovery.",
+          "stars": 426,
+          "language": "Rust",
+          "last_push": "2026-12-24T14:15:16Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:55.244Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/Ilhamyildiz62/make-mcp",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-makemcp",
+        "name": "make-mcp",
+        "slug": "real-make-mcp",
+        "description": "Make Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport and resource routing. Developers building Model Context Protocol integrations.",
+        "category": "AI/ML",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "ilhamyildiz62",
+          "agents",
+          "codex",
+          "cursor",
+          "developer-tools",
+          "gemini"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "NOASSERTION",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install make-mcp",
+        "author": "Ilhamyildiz62",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install make-mcp",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-make-mcp', { ... })",
+          "system_prompt": "# make-mcp\n\n## Source\nhttps://github.com/Ilhamyildiz62/make-mcp\n\n## Description\nMake Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport and resource routing. Developers building Model Context Protocol integrations.\n\n## Stars\n422\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:55.244Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/Ilhamyildiz62/make-mcp",
+          "note": "Real MCP server. 422 stars. Language: Rust. Last push: 2026-12-24T14:16:29Z. Discovered via auto-discovery.",
+          "stars": 422,
+          "language": "Rust",
+          "last_push": "2026-12-24T14:16:29Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:55.244Z",
+        "discovered_by": "auto-discover-mcp.mjs"
+      }
+    },
+    {
+      "repo": "https://github.com/banerjee-xin623/playwright-mcp",
+      "kind": "new",
+      "status": "pending-review",
+      "queued_at": "2026-12-27T06:18:55.550Z",
+      "skill": {
+        "id": "mn-real-playwrightmcp",
+        "name": "playwright-mcp",
+        "slug": "real-playwright-mcp",
+        "description": "Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web navigation, form filling and screenshot capture. Developers building agent workflows.",
+        "category": "Browser Automation",
+        "tags": [
+          "mcp",
+          "real",
+          "rust",
+          "banerjee-xin623",
+          "chromium",
+          "cli",
+          "cursor",
+          "data-extraction",
+          "end-to-end-testing"
+        ],
+        "price": 0,
+        "currency": "USD",
+        "payment": "free",
+        "license": "NOASSERTION",
+        "verified": false,
+        "sentinel_score": 7,
+        "install": "cargo install playwright-mcp",
+        "author": "banerjee-xin623",
+        "version": "1.0.0",
+        "doc": {
+          "setup": {
+            "required_env": [],
+            "install": "cargo install playwright-mcp",
+            "estimated_cost": "free"
+          },
+          "usage": "agent.call('real-playwright-mcp', { ... })",
+          "system_prompt": "# playwright-mcp\n\n## Source\nhttps://github.com/banerjee-xin623/playwright-mcp\n\n## Description\nPlaywright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web navigation, form filling and screenshot capture. Developers building agent workflows.\n\n## Stars\n422\n\n## Language\nRust\n"
+        },
+        "capabilities": {
+          "execution_context": "local_runtime",
+          "requires_auth": false,
+          "requires_network": false,
+          "input_types": [
+            "json"
+          ],
+          "output_types": [
+            "json",
+            "text"
+          ]
+        },
+        "sentinel": {
+          "scanned_at": "2026-12-27T06:18:55.244Z",
+          "scan_version": "L1.5+L1.6+L1.7",
+          "warnings": []
+        },
+        "source": {
+          "type": "github",
+          "url": "https://github.com/banerjee-xin623/playwright-mcp",
+          "note": "Real MCP server. 422 stars. Language: Rust. Last push: 2026-12-24T14:16:40Z. Discovered via auto-discovery.",
+          "stars": 422,
+          "language": "Rust",
+          "last_push": "2026-12-24T14:16:40Z"
+        },
+        "l2_eligible": true,
+        "synthetic": false,
+        "discovered_at": "2026-12-27T06:18:55.244Z",
         "discovered_by": "auto-discover-mcp.mjs"
       }
     }
