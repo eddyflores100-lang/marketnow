@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6240621",
+  "certificate_id": "MN-SC-2026-4464167",
   "skill_id": "mn-gen-10423",
   "skill_name": "pine",
-  "issued_at": "2026-12-20T05:57:20.621Z",
-  "expires_at": "2026-12-27T05:57:20.621Z",
+  "issued_at": "2026-12-27T06:54:24.167Z",
+  "expires_at": "2027-01-03T06:54:24.167Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b707a4e9481e0f523043a33e731c144e7b5970cc7cdd1bc4d616ee88ccd8102b",
+  "signature": "e3fccea2249161c88243e38ba5d1d4a65da2939bdade7274b3d6b0cba059dfd4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-10423"
 }

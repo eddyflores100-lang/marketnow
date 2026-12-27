@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6363989",
+  "certificate_id": "MN-SC-2026-4545970",
   "skill_id": "mn-awmcp-llmbus",
   "skill_name": "llm-bus",
-  "issued_at": "2026-12-20T05:59:23.989Z",
-  "expires_at": "2026-12-27T05:59:23.989Z",
+  "issued_at": "2026-12-27T06:55:45.970Z",
+  "expires_at": "2027-01-03T06:55:45.970Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2f7c4109e9310dfb611dc809713bec7157c4d82d949a041eac04bb0d0fd1a541",
+  "signature": "b635bf0f136b87381cb927964cd3340eaea4607325dd8197c554958e67415ff3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-llmbus"
 }

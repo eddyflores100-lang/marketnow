@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6271396",
+  "certificate_id": "MN-SC-2026-4485731",
   "skill_id": "mn-edu-00029",
   "skill_name": "interactive-mcp",
-  "issued_at": "2026-12-20T05:57:51.396Z",
-  "expires_at": "2026-12-27T05:57:51.396Z",
+  "issued_at": "2026-12-27T06:54:45.731Z",
+  "expires_at": "2027-01-03T06:54:45.731Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8d9e056fcabb5e903bf5385907bc41bb3f7949c5590b640b4c8773068bb31f6b",
+  "signature": "798f8d7c307eaa4a31343148c00fc36709ec04ae9627b5ae33fd9cb3cb995f49",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-edu-00029"
 }

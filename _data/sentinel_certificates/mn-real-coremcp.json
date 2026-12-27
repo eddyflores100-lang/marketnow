@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6414885",
+  "certificate_id": "MN-SC-2026-4574853",
   "skill_id": "mn-real-coremcp",
   "skill_name": "coremcp",
-  "issued_at": "2026-12-20T06:00:14.885Z",
-  "expires_at": "2026-12-27T06:00:14.885Z",
+  "issued_at": "2026-12-27T06:56:14.853Z",
+  "expires_at": "2027-01-03T06:56:14.853Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c8121bb1790d5b57ad12ee19a1f3666328ea099296a2655e4244b13a1b64700d",
+  "signature": "179b5a9e4a3061c63b38f82420849a82e5b7490d0e448aba193fba60bc90b5ff",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-coremcp"
 }

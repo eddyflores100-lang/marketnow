@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6420803",
+  "certificate_id": "MN-SC-2026-4578124",
   "skill_id": "mn-real-quarkusmcpservers",
   "skill_name": "quarkus-mcp-servers",
-  "issued_at": "2026-12-20T06:00:20.803Z",
-  "expires_at": "2026-12-27T06:00:20.803Z",
+  "issued_at": "2026-12-27T06:56:18.124Z",
+  "expires_at": "2027-01-03T06:56:18.124Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "17c987217881e8ebd41e52641f26458cd4d68d87f1e7af4e252d6b0b74b549db",
+  "signature": "0ce970fe653b9c45d2de096b185c2660e1db48b5c637939dab65257e7503caee",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-quarkusmcpservers"
 }

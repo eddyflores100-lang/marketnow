@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6432906",
+  "certificate_id": "MN-SC-2026-4584609",
   "skill_id": "mn-real-networklyticsmcp",
   "skill_name": "networklytics-mcp",
-  "issued_at": "2026-12-20T06:00:32.906Z",
-  "expires_at": "2026-12-27T06:00:32.906Z",
+  "issued_at": "2026-12-27T06:56:24.609Z",
+  "expires_at": "2027-01-03T06:56:24.609Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a214a09d79989c96f3a019ab632232ab7b6c4eccebf630afda8c7546b992c2c0",
+  "signature": "8710386676eb3b908e21acb7ae5cba5d0c8b5f0647ed317957b3c1a2c6598ec0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-networklyticsmcp"
 }

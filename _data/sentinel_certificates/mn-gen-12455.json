@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6257652",
+  "certificate_id": "MN-SC-2026-4475698",
   "skill_id": "mn-gen-12455",
   "skill_name": "task-orchestrator",
-  "issued_at": "2026-12-20T05:57:37.652Z",
-  "expires_at": "2026-12-27T05:57:37.652Z",
+  "issued_at": "2026-12-27T06:54:35.698Z",
+  "expires_at": "2027-01-03T06:54:35.698Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3ad4566379775fe2ea4cb6c1cb499dd0a05c2d4a929991cbb3c682e4981d969f",
+  "signature": "41d27fbf78fbf0b839ed4466998813e325a8b25745317e9ebb2c52fed3cd9400",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12455"
 }

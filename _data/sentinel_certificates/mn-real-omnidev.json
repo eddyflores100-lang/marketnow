@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6439473",
+  "certificate_id": "MN-SC-2026-4588606",
   "skill_id": "mn-real-omnidev",
   "skill_name": "omni-dev",
-  "issued_at": "2026-12-20T06:00:39.473Z",
-  "expires_at": "2026-12-27T06:00:39.473Z",
+  "issued_at": "2026-12-27T06:56:28.606Z",
+  "expires_at": "2027-01-03T06:56:28.606Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f76d40f9a8aa7fe923243a6a0d47acd895c1b17cde315ca051e646a7736f2e2b",
+  "signature": "828edcd94828150e1065eb66bb0b7b3481d5b4c42f0bf2a2235d21b2206a4ec6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-omnidev"
 }

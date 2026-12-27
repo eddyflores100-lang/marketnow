@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6566027",
+  "certificate_id": "MN-SC-2026-4661636",
   "skill_id": "mn-real-coinmcpserver",
   "skill_name": "coin-mcp-server",
-  "issued_at": "2026-12-20T06:02:46.027Z",
-  "expires_at": "2026-12-27T06:02:46.027Z",
+  "issued_at": "2026-12-27T06:57:41.636Z",
+  "expires_at": "2027-01-03T06:57:41.636Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fa4c9dd422456fb98061196becd976637b9d43a80b910a468cdda5b4112f4040",
+  "signature": "4f04eb1ebb77ef12010202fdc6f935be5157ce9dd3a8b57f735a2e35a053b411",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-coinmcpserver"
 }

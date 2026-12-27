@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6495781",
+  "certificate_id": "MN-SC-2026-4621696",
   "skill_id": "mn-real-graphpilot",
   "skill_name": "graphpilot",
-  "issued_at": "2026-12-20T06:01:35.781Z",
-  "expires_at": "2026-12-27T06:01:35.781Z",
+  "issued_at": "2026-12-27T06:57:01.696Z",
+  "expires_at": "2027-01-03T06:57:01.696Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 6,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0aa0ffb9544de7c28da12a1955b52d73d22f691028532525536528db0bec8848",
+  "signature": "c3898f2c6923ee2676c1ecb14838c3f02f9038d1d8696491b88a7814174b9541",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-graphpilot"
 }

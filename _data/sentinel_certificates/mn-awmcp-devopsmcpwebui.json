@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6342098",
+  "certificate_id": "MN-SC-2026-4532255",
   "skill_id": "mn-awmcp-devopsmcpwebui",
   "skill_name": "devops-mcp-webui",
-  "issued_at": "2026-12-20T05:59:02.098Z",
-  "expires_at": "2026-12-27T05:59:02.098Z",
+  "issued_at": "2026-12-27T06:55:32.255Z",
+  "expires_at": "2027-01-03T06:55:32.255Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "01120883393301b8fd82abfaaae87732e8f305c5da3f6daf8ec5b56cde8b43ad",
+  "signature": "5ccec9e7f43dc4a6f561f41c690e62e6a777c8f9bb276406af5c384701d787e9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-devopsmcpwebui"
 }

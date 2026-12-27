@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6315730",
+  "certificate_id": "MN-SC-2026-4515363",
   "skill_id": "mn-awmcp-onekgpdmcp",
   "skill_name": "onekgpd-mcp",
-  "issued_at": "2026-12-20T05:58:35.731Z",
-  "expires_at": "2026-12-27T05:58:35.731Z",
+  "issued_at": "2026-12-27T06:55:15.363Z",
+  "expires_at": "2027-01-03T06:55:15.363Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "61ec8887eb582d363b956cc5ea29c29fb11fe5dd771236fc2d11ad6c6b20bbc5",
+  "signature": "d96ff63716f0bb24e9e878f49bbe3293d30fe90789094a3e26b3aa0f0163f0e3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-onekgpdmcp"
 }

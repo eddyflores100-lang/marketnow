@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6471182",
+  "certificate_id": "MN-SC-2026-4603533",
   "skill_id": "mn-real-mdma",
   "skill_name": "mdma",
-  "issued_at": "2026-12-20T06:01:11.182Z",
-  "expires_at": "2026-12-27T06:01:11.182Z",
+  "issued_at": "2026-12-27T06:56:43.533Z",
+  "expires_at": "2027-01-03T06:56:43.533Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5992ca9f04a534c8b1d9ee3f8f245151859911049e2126d8902bfe1e2060e394",
+  "signature": "0039ec69272023b71a066850112f91346d6ce7a51e47bab9e3bac3e0b623ab94",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mdma"
 }

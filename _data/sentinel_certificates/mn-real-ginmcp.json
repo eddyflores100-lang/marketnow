@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6452162",
+  "certificate_id": "MN-SC-2026-4592972",
   "skill_id": "mn-real-ginmcp",
   "skill_name": "gin-mcp",
-  "issued_at": "2026-12-20T06:00:52.162Z",
-  "expires_at": "2026-12-27T06:00:52.162Z",
+  "issued_at": "2026-12-27T06:56:32.972Z",
+  "expires_at": "2027-01-03T06:56:32.972Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fa8a5165d42839792d89633186caa28a99aca4f86689cb9fcf5b541af3afa020",
+  "signature": "be7a9ac6558d543767b52f872fc8e832b9414e0c5a48d1eec56b93deca4b178e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-ginmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6200769",
+  "certificate_id": "MN-SC-2026-4437792",
   "skill_id": "mn-gen-06046",
   "skill_name": "Windows-MCP.Net",
-  "issued_at": "2026-12-20T05:56:40.769Z",
-  "expires_at": "2026-12-27T05:56:40.769Z",
+  "issued_at": "2026-12-27T06:53:57.792Z",
+  "expires_at": "2027-01-03T06:53:57.792Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "860b66817ffc3c37dc9c1396b1c81a9e6acf483d8776d95406bb98823686c21e",
+  "signature": "d64548595c7202c9487a7bb342b197ecebec22e4b9e8ed425a4e9efe0d5800f3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06046"
 }

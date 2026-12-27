@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6329668",
+  "certificate_id": "MN-SC-2026-4524586",
   "skill_id": "mn-awmcp-mcpserveryoutubetran",
   "skill_name": "mcp-server-youtube-transcript",
-  "issued_at": "2026-12-20T05:58:49.668Z",
-  "expires_at": "2026-12-27T05:58:49.668Z",
+  "issued_at": "2026-12-27T06:55:24.586Z",
+  "expires_at": "2027-01-03T06:55:24.586Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a17d8211ffe31b8ddcdff352289c3393c9a9afd2ff0b4a635d35643457384928",
+  "signature": "84fda20089c8c929f7b537b66c9a0ca07531439fbebe81cfd75a6b4ef3cabea6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpserveryoutubetran"
 }

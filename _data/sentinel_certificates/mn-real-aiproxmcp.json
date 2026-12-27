@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6520469",
+  "certificate_id": "MN-SC-2026-4635692",
   "skill_id": "mn-real-aiproxmcp",
   "skill_name": "aiprox-mcp",
-  "issued_at": "2026-12-20T06:02:00.469Z",
-  "expires_at": "2026-12-27T06:02:00.469Z",
+  "issued_at": "2026-12-27T06:57:15.692Z",
+  "expires_at": "2027-01-03T06:57:15.692Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fb15528789d53ba8239870e53b8e554a289b3fe5c752a466558cf5be820cbd86",
+  "signature": "0c3bfded76d68edbd44949a43a75dc1353196e11dbc8075c696ea7733c8c1116",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-aiproxmcp"
 }

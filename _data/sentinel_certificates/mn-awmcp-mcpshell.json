@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6373328",
+  "certificate_id": "MN-SC-2026-4552355",
   "skill_id": "mn-awmcp-mcpshell",
   "skill_name": "mcp-shell",
-  "issued_at": "2026-12-20T05:59:33.328Z",
-  "expires_at": "2026-12-27T05:59:33.328Z",
+  "issued_at": "2026-12-27T06:55:52.355Z",
+  "expires_at": "2027-01-03T06:55:52.355Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c5fd5a69cb55ac523c70427024034c9a9b30b49b010830d413e86e9f4faf3040",
+  "signature": "418e19b6f833a22e504dda5904be321a5fe3c708abc9cde86c73c0bf1efb675a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpshell"
 }

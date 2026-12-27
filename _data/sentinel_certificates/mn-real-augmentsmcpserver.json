@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6449776",
+  "certificate_id": "MN-SC-2026-4591602",
   "skill_id": "mn-real-augmentsmcpserver",
   "skill_name": "augments-mcp-server",
-  "issued_at": "2026-12-20T06:00:49.776Z",
-  "expires_at": "2026-12-27T06:00:49.776Z",
+  "issued_at": "2026-12-27T06:56:31.602Z",
+  "expires_at": "2027-01-03T06:56:31.602Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8c986f66c244ee81092b52f6c9846710ed8dbfdb86ad387031014d5dace1a7a7",
+  "signature": "160a30352ad8b27e2725b4ccc3c62ac02a9bbdd7b9784801e2218089374e9384",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-augmentsmcpserver"
 }

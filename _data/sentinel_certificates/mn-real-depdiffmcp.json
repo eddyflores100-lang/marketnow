@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6494567",
+  "certificate_id": "MN-SC-2026-4621049",
   "skill_id": "mn-real-depdiffmcp",
   "skill_name": "dep-diff-mcp",
-  "issued_at": "2026-12-20T06:01:34.567Z",
-  "expires_at": "2026-12-27T06:01:34.567Z",
+  "issued_at": "2026-12-27T06:57:01.049Z",
+  "expires_at": "2027-01-03T06:57:01.049Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7feb2a319fb929f779c33ceca97c40b46e11cba7c51b2468271de2655de5b6cf",
+  "signature": "53408dfa553ea219a04d376a418e84983d13f424f176fb59205d65e006e761a2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-depdiffmcp"
 }

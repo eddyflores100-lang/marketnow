@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6296668",
+  "certificate_id": "MN-SC-2026-4502322",
   "skill_id": "mn-awmcp-mcgravity",
   "skill_name": "mcgravity",
-  "issued_at": "2026-12-20T05:58:16.668Z",
-  "expires_at": "2026-12-27T05:58:16.668Z",
+  "issued_at": "2026-12-27T06:55:02.322Z",
+  "expires_at": "2027-01-03T06:55:02.322Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "953a03686417c7e931d4ddf08577190d338181f2ce0f85dbd8439131c2f8f736",
+  "signature": "46c3178db93685342b31779b902aa0c00bb18b9031ea71ed07f2364235f5564c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcgravity"
 }

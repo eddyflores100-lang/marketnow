@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6345906",
+  "certificate_id": "MN-SC-2026-4534376",
   "skill_id": "mn-awmcp-ocipricingmcp",
   "skill_name": "oci-pricing-mcp",
-  "issued_at": "2026-12-20T05:59:05.906Z",
-  "expires_at": "2026-12-27T05:59:05.906Z",
+  "issued_at": "2026-12-27T06:55:34.376Z",
+  "expires_at": "2027-01-03T06:55:34.376Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bb95ec0ae8c7b450bfcf161b583cf774703e99dfb7e1b59ec37aa5407f6ae001",
+  "signature": "6e94a6a230d4666e80c1b30454c943df5cfd2c800a64ad3710f070ac33c69b37",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-ocipricingmcp"
 }

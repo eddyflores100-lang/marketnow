@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6318672",
+  "certificate_id": "MN-SC-2026-4517196",
   "skill_id": "mn-awmcp-synergyagemcp",
   "skill_name": "synergy-age-mcp",
-  "issued_at": "2026-12-20T05:58:38.672Z",
-  "expires_at": "2026-12-27T05:58:38.672Z",
+  "issued_at": "2026-12-27T06:55:17.196Z",
+  "expires_at": "2027-01-03T06:55:17.196Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "575f6a390032efd973606a645075bbf03fa1b6ef5978142876c84155de116c96",
+  "signature": "a4f6cb8c467ac62a6208e556bdfa3ff466586eec909f765220c2af279fadd885",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-synergyagemcp"
 }

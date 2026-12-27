@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6531767",
+  "certificate_id": "MN-SC-2026-4642651",
   "skill_id": "mn-real-hashlockmcp",
   "skill_name": "hashlock-mcp",
-  "issued_at": "2026-12-20T06:02:11.767Z",
-  "expires_at": "2026-12-27T06:02:11.767Z",
+  "issued_at": "2026-12-27T06:57:22.651Z",
+  "expires_at": "2027-01-03T06:57:22.651Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6fb2f36123bd576b5a08949c60f7c4a07556bc82041277a31d40c9e82cc8f892",
+  "signature": "4b893aeb97ee88acbcb59db1d90b1956362da7b7a834097858c56467aea376f3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-hashlockmcp"
 }

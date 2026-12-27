@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6398817",
+  "certificate_id": "MN-SC-2026-4568075",
   "skill_id": "mn-real-outlookassistant",
   "skill_name": "outlook-assistant",
-  "issued_at": "2026-12-20T05:59:58.817Z",
-  "expires_at": "2026-12-27T05:59:58.817Z",
+  "issued_at": "2026-12-27T06:56:08.075Z",
+  "expires_at": "2027-01-03T06:56:08.075Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d0f82a7b069d82e9a78b455ecdae8aa21ef672cecfa8cbd3f0249c5ed90bcc3e",
+  "signature": "0c5906f2286aef679bcdec39c4bdece666f6e9d8632365ed8f9d5f55047b6068",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-outlookassistant"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6536144",
+  "certificate_id": "MN-SC-2026-4645522",
   "skill_id": "mn-real-cryptoguardclient",
   "skill_name": "CryptoGuardClient",
-  "issued_at": "2026-12-20T06:02:16.144Z",
-  "expires_at": "2026-12-27T06:02:16.144Z",
+  "issued_at": "2026-12-27T06:57:25.522Z",
+  "expires_at": "2027-01-03T06:57:25.522Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "46087d09b1976faa69562549292a490e1db09c75326f754db9cd552aeb9b1085",
+  "signature": "ccfaa2b8cc755d1651cf46ebe27cf34cff0d9f8a718dd6a720ac0a897380cf7d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cryptoguardclient"
 }

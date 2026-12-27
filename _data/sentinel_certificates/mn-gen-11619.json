@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6250606",
+  "certificate_id": "MN-SC-2026-4471486",
   "skill_id": "mn-gen-11619",
   "skill_name": "cc-sensei",
-  "issued_at": "2026-12-20T05:57:30.606Z",
-  "expires_at": "2026-12-27T05:57:30.606Z",
+  "issued_at": "2026-12-27T06:54:31.486Z",
+  "expires_at": "2027-01-03T06:54:31.486Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f1e9bc79797b7a04cfeeb3c5c58a5191add4dfabe8e33de3ce28d968a5a53b2c",
+  "signature": "c022c49ea0ba00f635930a1b4a4c6271aac21422e87c6d5fe53f1e06bbf6794d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11619"
 }

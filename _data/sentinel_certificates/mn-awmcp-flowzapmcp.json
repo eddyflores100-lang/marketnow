@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6313570",
+  "certificate_id": "MN-SC-2026-4514076",
   "skill_id": "mn-awmcp-flowzapmcp",
   "skill_name": "flowzap-mcp",
-  "issued_at": "2026-12-20T05:58:33.570Z",
-  "expires_at": "2026-12-27T05:58:33.570Z",
+  "issued_at": "2026-12-27T06:55:14.076Z",
+  "expires_at": "2027-01-03T06:55:14.076Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "36f0c9f365d3e273b6d0533dfbb4de0335f6d79e14a7641a2d44e436f7d15a44",
+  "signature": "f11018bd03cb7542e5cdf0c3e696264c5817afd8194f541234e296fad87b328f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-flowzapmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6503514",
+  "certificate_id": "MN-SC-2026-4625996",
   "skill_id": "mn-real-codeguardian",
   "skill_name": "code-guardian",
-  "issued_at": "2026-12-20T06:01:43.514Z",
-  "expires_at": "2026-12-27T06:01:43.514Z",
+  "issued_at": "2026-12-27T06:57:05.996Z",
+  "expires_at": "2027-01-03T06:57:05.996Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e40656f3e198fe185de4084dad37d2c5da338b620a5201d6993415dd3858c157",
+  "signature": "155e374c71257a197f4ec4698e2dcb5f4e51184baab0971944c2eb919470fb86",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-codeguardian"
 }

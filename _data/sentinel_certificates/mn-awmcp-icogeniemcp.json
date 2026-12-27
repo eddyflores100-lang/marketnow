@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6301873",
+  "certificate_id": "MN-SC-2026-4506098",
   "skill_id": "mn-awmcp-icogeniemcp",
   "skill_name": "icogenie-mcp",
-  "issued_at": "2026-12-20T05:58:21.873Z",
-  "expires_at": "2026-12-27T05:58:21.873Z",
+  "issued_at": "2026-12-27T06:55:06.098Z",
+  "expires_at": "2027-01-03T06:55:06.098Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a61ab372db19765e0983ae5cc761e2d9d6b636fd9f587eef8aac10155b64590b",
+  "signature": "8d6d47810e18a4de9f9b3db4aae1ad4c581959cd1e6a8d3de1bce03dc4c98ad6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-icogeniemcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6558332",
+  "certificate_id": "MN-SC-2026-4656815",
   "skill_id": "mn-real-trading212mcpserver",
   "skill_name": "trading212-mcp-server",
-  "issued_at": "2026-12-20T06:02:38.332Z",
-  "expires_at": "2026-12-27T06:02:38.332Z",
+  "issued_at": "2026-12-27T06:57:36.815Z",
+  "expires_at": "2027-01-03T06:57:36.815Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cc2f82deb6d4bd76c4aff197a898a3fb0cb19029f6635071f6c6855485153998",
+  "signature": "91e874a598de570f58e7a442d67a7a6f1dc327a99a2bb40dd55140124ed66186",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-trading212mcpserver"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6590722",
+  "certificate_id": "MN-SC-2026-4676507",
   "skill_id": "mn-real-agentrecallmcp",
   "skill_name": "AgentRecall-MCP",
-  "issued_at": "2026-12-20T06:03:10.722Z",
-  "expires_at": "2026-12-27T06:03:10.722Z",
+  "issued_at": "2026-12-27T06:57:56.507Z",
+  "expires_at": "2027-01-03T06:57:56.507Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d74504572b286769dbed3dc3ca4d1f281c5d049664badf189264a17fa6406ee4",
+  "signature": "8f04ff23ca838a4c7cde1b38d0361f6e67c0caf130999368189d352006233a3a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-agentrecallmcp"
 }

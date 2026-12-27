@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6290192",
+  "certificate_id": "MN-SC-2026-4497832",
   "skill_id": "mn-awmcp-mcpgtmsuite",
   "skill_name": "mcp-gtm-suite",
-  "issued_at": "2026-12-20T05:58:10.192Z",
-  "expires_at": "2026-12-27T05:58:10.192Z",
+  "issued_at": "2026-12-27T06:54:57.832Z",
+  "expires_at": "2027-01-03T06:54:57.832Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "62a461dc095c5ac169591b2d13879558156d245ec47fd6cdae8c79c61c901140",
+  "signature": "5584cfc2b7c0c6a6bc747b777b0669a076e1947f01c050dfd5eab3a2a033826b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpgtmsuite"
 }

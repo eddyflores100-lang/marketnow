@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6379511",
+  "certificate_id": "MN-SC-2026-4556477",
   "skill_id": "mn-awmcp-execkit",
   "skill_name": "execkit",
-  "issued_at": "2026-12-20T05:59:39.511Z",
-  "expires_at": "2026-12-27T05:59:39.511Z",
+  "issued_at": "2026-12-27T06:55:56.477Z",
+  "expires_at": "2027-01-03T06:55:56.477Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 3,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f537abc76a4d256f87e99770d22e68104d1fba452ae54db78b37fb8aaed26075",
+  "signature": "f9ce940f08372cc40b7a3493fa2c66570aecb061f8ee3395fdb107a8fae8835b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-execkit"
 }

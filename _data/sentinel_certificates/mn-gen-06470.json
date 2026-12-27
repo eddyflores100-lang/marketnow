@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6204120",
+  "certificate_id": "MN-SC-2026-4439885",
   "skill_id": "mn-gen-06470",
   "skill_name": "mcp-server-code-execution-mode",
-  "issued_at": "2026-12-20T05:56:44.120Z",
-  "expires_at": "2026-12-27T05:56:44.120Z",
+  "issued_at": "2026-12-27T06:53:59.885Z",
+  "expires_at": "2027-01-03T06:53:59.885Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f7cc0dfb8b26d8bee31a255496c3478759c51d42696b4c66cb87383264f568ca",
+  "signature": "c141ca1b02c2acb1a7fa2d5b0443843bad11f30992069ba32a1f4726397b8d01",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06470"
 }

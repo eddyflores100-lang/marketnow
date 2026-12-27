@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6498615",
+  "certificate_id": "MN-SC-2026-4623320",
   "skill_id": "mn-real-warpagentmcp",
   "skill_name": "warp-agent-mcp",
-  "issued_at": "2026-12-20T06:01:38.615Z",
-  "expires_at": "2026-12-27T06:01:38.615Z",
+  "issued_at": "2026-12-27T06:57:03.320Z",
+  "expires_at": "2027-01-03T06:57:03.320Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ca86460fe48bf99e78eb7d442ebffc2747620143b5d051dd0c2e10e2055e5d59",
+  "signature": "b3f928da63fb1439fceaec418a139b10548e47665f68a2bce5ae8b5b3a4290cc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-warpagentmcp"
 }

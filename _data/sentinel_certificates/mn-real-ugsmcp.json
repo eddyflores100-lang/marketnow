@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6507661",
+  "certificate_id": "MN-SC-2026-4628075",
   "skill_id": "mn-real-ugsmcp",
   "skill_name": "ugs-mcp",
-  "issued_at": "2026-12-20T06:01:47.661Z",
-  "expires_at": "2026-12-27T06:01:47.661Z",
+  "issued_at": "2026-12-27T06:57:08.075Z",
+  "expires_at": "2027-01-03T06:57:08.075Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "00c0795fe912d547a4de9d3d82baf01dd1bc338211531e6e983023bbfcc6adb5",
+  "signature": "83d8b81caf503d7dc476c5d36912f7264f07dcca5452bc5f2018270e5961fc15",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-ugsmcp"
 }

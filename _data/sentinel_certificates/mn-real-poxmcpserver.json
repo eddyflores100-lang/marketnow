@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6455082",
+  "certificate_id": "MN-SC-2026-4594818",
   "skill_id": "mn-real-poxmcpserver",
   "skill_name": "pox-mcp-server",
-  "issued_at": "2026-12-20T06:00:55.082Z",
-  "expires_at": "2026-12-27T06:00:55.082Z",
+  "issued_at": "2026-12-27T06:56:34.818Z",
+  "expires_at": "2027-01-03T06:56:34.818Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2bd05b2abae2c61387ef90b3bad1d07f55e4f07dd7664ae06b499eb9cd3bf776",
+  "signature": "94d6112c6cb630ed03bdb8c6af4a96fd770f479af36071bc4d5ac4b0852ed6b2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-poxmcpserver"
 }

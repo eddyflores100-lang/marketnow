@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6320814",
+  "certificate_id": "MN-SC-2026-4518671",
   "skill_id": "mn-awmcp-applehealthmcpserver",
   "skill_name": "apple-health-mcp-server",
-  "issued_at": "2026-12-20T05:58:40.814Z",
-  "expires_at": "2026-12-27T05:58:40.814Z",
+  "issued_at": "2026-12-27T06:55:18.671Z",
+  "expires_at": "2027-01-03T06:55:18.671Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "676744014bee0d98333fd40cedef2e6ee65e0a8160de846b6c0fd020fa943d8a",
+  "signature": "fd52d2faaea8417602067d00ab2e0ba4116d54e0ac8141a4e7e57ec73514f505",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-applehealthmcpserver"
 }

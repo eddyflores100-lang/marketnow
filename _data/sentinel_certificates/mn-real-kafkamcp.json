@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6426367",
+  "certificate_id": "MN-SC-2026-4580863",
   "skill_id": "mn-real-kafkamcp",
   "skill_name": "kafka-mcp",
-  "issued_at": "2026-12-20T06:00:26.367Z",
-  "expires_at": "2026-12-27T06:00:26.367Z",
+  "issued_at": "2026-12-27T06:56:20.863Z",
+  "expires_at": "2027-01-03T06:56:20.863Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3fe7d4c8f4a9b0cb159cfcfba3977a0c538591889268efdce5880573ae5ffaa4",
+  "signature": "9c5c2568d8ac70cd6282af67d76b40626f4abf9c4a7f69b8c4ef98ecb09c9349",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-kafkamcp"
 }

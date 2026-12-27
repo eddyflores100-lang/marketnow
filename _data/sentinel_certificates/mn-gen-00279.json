@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6142902",
+  "certificate_id": "MN-SC-2026-4399248",
   "skill_id": "mn-gen-00279",
   "skill_name": "agentready-mcp",
-  "issued_at": "2026-12-20T05:55:42.902Z",
-  "expires_at": "2026-12-27T05:55:42.902Z",
+  "issued_at": "2026-12-27T06:53:19.248Z",
+  "expires_at": "2027-01-03T06:53:19.248Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a68abc86671cc36f09ac65e1368062e9a7a74384b9b6ece9fae2815fd2cc6ca2",
+  "signature": "da3b38e67dc185c6412ed33403c400024e77f847fe072c325a6bc4f3be58bcff",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00279"
 }

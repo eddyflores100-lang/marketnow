@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6600350",
+  "certificate_id": "MN-SC-2026-4682023",
   "skill_id": "mn-real-3dprintoracle",
   "skill_name": "3dprint-oracle",
-  "issued_at": "2026-12-20T06:03:20.350Z",
-  "expires_at": "2026-12-27T06:03:20.350Z",
+  "issued_at": "2026-12-27T06:58:02.023Z",
+  "expires_at": "2027-01-03T06:58:02.023Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f3358b79703a4df95c9036c4519d58868dcba30dae437a35a006856931eb999a",
+  "signature": "d8bc98c000d68818aa04a28f82994d7e90ee84f7d79523dbbf63b1fb7cf4b82f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-3dprintoracle"
 }

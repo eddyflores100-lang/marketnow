@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6350237",
+  "certificate_id": "MN-SC-2026-4537244",
   "skill_id": "mn-awmcp-portkeyadminmcp",
   "skill_name": "portkey-admin-mcp",
-  "issued_at": "2026-12-20T05:59:10.237Z",
-  "expires_at": "2026-12-27T05:59:10.237Z",
+  "issued_at": "2026-12-27T06:55:37.244Z",
+  "expires_at": "2027-01-03T06:55:37.244Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2d395b0fab3c14857340e5cbb7c83191a6019bd225d432256dffbef51bbda35f",
+  "signature": "5aca504eb14511ca7cf05b0c16025800df23cd3ded13b81ce7c0649d34ba4dd4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-portkeyadminmcp"
 }

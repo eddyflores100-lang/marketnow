@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6503668",
+  "certificate_id": "MN-SC-2026-4626039",
   "skill_id": "mn-real-kagglemcpserver",
   "skill_name": "kaggle-mcp-server",
-  "issued_at": "2026-12-20T06:01:43.668Z",
-  "expires_at": "2026-12-27T06:01:43.668Z",
+  "issued_at": "2026-12-27T06:57:06.039Z",
+  "expires_at": "2027-01-03T06:57:06.039Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4d26568a91a3426f0492cfd526f63408a26a2a18669597953b70c674aeb8c5eb",
+  "signature": "db4e7b8e7a5223f08040681b1b0e624a71d650611706639962e56f424a1e694c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-kagglemcpserver"
 }

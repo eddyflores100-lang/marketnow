@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6490426",
+  "certificate_id": "MN-SC-2026-4618564",
   "skill_id": "mn-real-mcpgatewayscan",
   "skill_name": "mcp-gateway-scan",
-  "issued_at": "2026-12-20T06:01:30.426Z",
-  "expires_at": "2026-12-27T06:01:30.426Z",
+  "issued_at": "2026-12-27T06:56:58.564Z",
+  "expires_at": "2027-01-03T06:56:58.564Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f2f709478d2340f25a701a5da1b9b3df8e0be4e3244ea62baa2640738f841c3a",
+  "signature": "267390dc4db65001820b1f6c0ac5b87d66fd1d5f1f7963909b447d1ebd0c34ea",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpgatewayscan"
 }

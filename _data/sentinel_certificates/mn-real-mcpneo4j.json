@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6418553",
+  "certificate_id": "MN-SC-2026-4576844",
   "skill_id": "mn-real-mcpneo4j",
   "skill_name": "mcp-neo4j",
-  "issued_at": "2026-12-20T06:00:18.553Z",
-  "expires_at": "2026-12-27T06:00:18.553Z",
+  "issued_at": "2026-12-27T06:56:16.844Z",
+  "expires_at": "2027-01-03T06:56:16.844Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ee80f7fa0862b18ac501e464bda2b08178081d1cb3dafc0216e0509629ee0a0f",
+  "signature": "848cb2d2304c9cf092da485b20f3d24a297cc2c7ebe9d1c817d72a748b2fbb90",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpneo4j"
 }

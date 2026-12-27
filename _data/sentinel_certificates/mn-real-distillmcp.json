@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6516341",
+  "certificate_id": "MN-SC-2026-4633489",
   "skill_id": "mn-real-distillmcp",
   "skill_name": "distill-mcp",
-  "issued_at": "2026-12-20T06:01:56.341Z",
-  "expires_at": "2026-12-27T06:01:56.341Z",
+  "issued_at": "2026-12-27T06:57:13.489Z",
+  "expires_at": "2027-01-03T06:57:13.489Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b23b8fd44cca1b1ca6c86727d2d68e591f6d71e995cfa5c34ca9357c3a50aeb3",
+  "signature": "796c64fc8fdcdab366504e6402df814692afffd59d11cfb277724e5ee185f01a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-distillmcp"
 }

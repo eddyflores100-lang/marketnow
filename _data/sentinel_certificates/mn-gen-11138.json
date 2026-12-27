@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6246321",
+  "certificate_id": "MN-SC-2026-4468163",
   "skill_id": "mn-gen-11138",
   "skill_name": "remembra",
-  "issued_at": "2026-12-20T05:57:26.321Z",
-  "expires_at": "2026-12-27T05:57:26.321Z",
+  "issued_at": "2026-12-27T06:54:28.163Z",
+  "expires_at": "2027-01-03T06:54:28.163Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "39301c15b51e0976ed919f21f33fd4d456ca1a276946e7f1070d82b99bd2e676",
+  "signature": "c864243c139d24b43bddb19dcb1ed07a50e3f4a3976cda2b48cdc5901580d958",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11138"
 }

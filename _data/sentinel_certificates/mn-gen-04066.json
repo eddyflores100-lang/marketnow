@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6180663",
+  "certificate_id": "MN-SC-2026-4424558",
   "skill_id": "mn-gen-04066",
   "skill_name": "firefly-mcp",
-  "issued_at": "2026-12-20T05:56:20.663Z",
-  "expires_at": "2026-12-27T05:56:20.663Z",
+  "issued_at": "2026-12-27T06:53:44.558Z",
+  "expires_at": "2027-01-03T06:53:44.558Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f820603fe5066f784f86b61478f3787b9c7cad1465405c2597fd75b0190e1b9b",
+  "signature": "f63d2fe8f96d4beceb2d9272a99c4b53741a8b7b02415a375a787063a8d51453",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04066"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6468662",
+  "certificate_id": "MN-SC-2026-4602218",
   "skill_id": "mn-real-nvimmcp-x2",
   "skill_name": "nvim-mcp",
-  "issued_at": "2026-12-20T06:01:08.662Z",
-  "expires_at": "2026-12-27T06:01:08.662Z",
+  "issued_at": "2026-12-27T06:56:42.218Z",
+  "expires_at": "2027-01-03T06:56:42.218Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "166d5c1f6b83ff6d82d240a9ab722ba19f12ca5277688f545c1b123b447df012",
+  "signature": "b1bbf4ff70d0e9f4e4bfcb3d7830c5001f9780a9f89e380fa136fb786aeb4e70",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-nvimmcp-x2"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6143174",
+  "certificate_id": "MN-SC-2026-4399426",
   "skill_id": "mn-gen-00280",
   "skill_name": "agent-receipts",
-  "issued_at": "2026-12-20T05:55:43.174Z",
-  "expires_at": "2026-12-27T05:55:43.174Z",
+  "issued_at": "2026-12-27T06:53:19.426Z",
+  "expires_at": "2027-01-03T06:53:19.426Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9936def015df69646fc360c5c7844bc14e00d9481fffe7fd65a84063a876b0c0",
+  "signature": "60b1d63a5830543b841172d235bb8b9926e196a0687feffcff1a97fd03bba414",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00280"
 }

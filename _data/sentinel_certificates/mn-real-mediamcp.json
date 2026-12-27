@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6461060",
+  "certificate_id": "MN-SC-2026-4597983",
   "skill_id": "mn-real-mediamcp",
   "skill_name": "media-mcp",
-  "issued_at": "2026-12-20T06:01:01.060Z",
-  "expires_at": "2026-12-27T06:01:01.060Z",
+  "issued_at": "2026-12-27T06:56:37.983Z",
+  "expires_at": "2027-01-03T06:56:37.983Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0e1659a9b2c64c8fd12d61f796c2b3f9ed4915728b196e118f1a1d08d32b523e",
+  "signature": "63287c7f92f40da5f3330531af7a661e55ea58c2fddba7ea94218236103b1125",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mediamcp"
 }

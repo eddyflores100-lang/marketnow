@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6198907",
+  "certificate_id": "MN-SC-2026-4436723",
   "skill_id": "mn-net-05759",
   "skill_name": "linkedapi-mcp",
-  "issued_at": "2026-12-20T05:56:38.907Z",
-  "expires_at": "2026-12-27T05:56:38.907Z",
+  "issued_at": "2026-12-27T06:53:56.723Z",
+  "expires_at": "2027-01-03T06:53:56.723Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d390642b06f0a2c1e25705142498b892d187f8e826c7fe3a23161205d13d710e",
+  "signature": "4da905718d4b753efb7e4ac0ca3641c8742a5641be011248d88ed8687ac3cbd3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-net-05759"
 }

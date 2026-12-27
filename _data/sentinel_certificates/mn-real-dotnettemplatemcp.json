@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6493033",
+  "certificate_id": "MN-SC-2026-4620241",
   "skill_id": "mn-real-dotnettemplatemcp",
   "skill_name": "dotnet-template-mcp",
-  "issued_at": "2026-12-20T06:01:33.033Z",
-  "expires_at": "2026-12-27T06:01:33.033Z",
+  "issued_at": "2026-12-27T06:57:00.241Z",
+  "expires_at": "2027-01-03T06:57:00.241Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "19b4c2870add9704791b588b8ccdf62cebd886c32246612a5e260a3deba037d5",
+  "signature": "6d4ceb5e633120619249d2a537bdb5f0514c4381c36bce0425f3a83ffacb3812",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-dotnettemplatemcp"
 }

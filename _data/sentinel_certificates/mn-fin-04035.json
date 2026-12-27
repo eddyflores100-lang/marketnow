@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6179767",
+  "certificate_id": "MN-SC-2026-4423998",
   "skill_id": "mn-fin-04035",
   "skill_name": "FinanceMCP",
-  "issued_at": "2026-12-20T05:56:19.767Z",
-  "expires_at": "2026-12-27T05:56:19.767Z",
+  "issued_at": "2026-12-27T06:53:43.998Z",
+  "expires_at": "2027-01-03T06:53:43.998Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d798fba6284e3f5edcb4b6f2e4fa17f62e9f0009221c4ecf390b7480b552311a",
+  "signature": "a2fa1b4ead138222d3d998ddae2e58e89d603fb4f29d6711cce2e970565e2a5e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-fin-04035"
 }

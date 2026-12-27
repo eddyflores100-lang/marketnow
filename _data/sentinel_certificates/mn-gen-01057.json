@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6150059",
+  "certificate_id": "MN-SC-2026-4404162",
   "skill_id": "mn-gen-01057",
   "skill_name": "mcp-server-atlassian-bitbucket",
-  "issued_at": "2026-12-20T05:55:50.059Z",
-  "expires_at": "2026-12-27T05:55:50.059Z",
+  "issued_at": "2026-12-27T06:53:24.162Z",
+  "expires_at": "2027-01-03T06:53:24.162Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d70c7fa91ae117dbea9627550a8086eab877669578e3c637de4e86a5b3d9a5ab",
+  "signature": "6853eae51779c5167a6b3141bdce01d7ff357480b6042dfc049ee76b2822152d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01057"
 }

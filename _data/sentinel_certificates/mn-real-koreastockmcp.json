@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6541260",
+  "certificate_id": "MN-SC-2026-4648688",
   "skill_id": "mn-real-koreastockmcp",
   "skill_name": "korea-stock-mcp",
-  "issued_at": "2026-12-20T06:02:21.260Z",
-  "expires_at": "2026-12-27T06:02:21.260Z",
+  "issued_at": "2026-12-27T06:57:28.688Z",
+  "expires_at": "2027-01-03T06:57:28.688Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "326869dcab32697142d9c0509b2ac46303a129f884df9b2e7029d51393f27e38",
+  "signature": "1432e10daf8ef1803ffe772036a4187aadc76afa1778037bc468275bd57e6ae9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-koreastockmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6504177",
+  "certificate_id": "MN-SC-2026-4626281",
   "skill_id": "mn-real-mcpturboquant",
   "skill_name": "mcp-turboquant",
-  "issued_at": "2026-12-20T06:01:44.177Z",
-  "expires_at": "2026-12-27T06:01:44.177Z",
+  "issued_at": "2026-12-27T06:57:06.281Z",
+  "expires_at": "2027-01-03T06:57:06.281Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c02357bebbb4fc23cdcb715f54903122d2f0ff34333efcb8acec3ce7a5b21dc7",
+  "signature": "49ca5c9e1a718b812268ac4005f70df57f5ef880abab136957a57f3c26943db7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpturboquant"
 }

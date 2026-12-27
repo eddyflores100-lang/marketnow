@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6319365",
+  "certificate_id": "MN-SC-2026-4517632",
   "skill_id": "mn-awmcp-omopmcp",
   "skill_name": "omop_mcp",
-  "issued_at": "2026-12-20T05:58:39.365Z",
-  "expires_at": "2026-12-27T05:58:39.365Z",
+  "issued_at": "2026-12-27T06:55:17.632Z",
+  "expires_at": "2027-01-03T06:55:17.632Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9445165ae1485dd2d5c91519adfae2f68a4ba1b83d1c1a50af9dc69db03be960",
+  "signature": "32fe7442310416ef9a2895937fd159aefdbe67da5a21151b62f16aa1c81e6c7e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-omopmcp"
 }

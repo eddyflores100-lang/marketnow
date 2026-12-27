@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6317511",
+  "certificate_id": "MN-SC-2026-4516484",
   "skill_id": "mn-awmcp-mymediaimcpserver",
   "skill_name": "mymedi-ai-mcp-server",
-  "issued_at": "2026-12-20T05:58:37.511Z",
-  "expires_at": "2026-12-27T05:58:37.511Z",
+  "issued_at": "2026-12-27T06:55:16.484Z",
+  "expires_at": "2027-01-03T06:55:16.484Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5ae09e4e7cb122fb0fa216e8b1755b2ee7448dd7a11c871e280e67da685effc8",
+  "signature": "e5ca9e49e3b66821e82848fe3900f0d4358f68a351c97e47a3f9812f12311e07",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mymediaimcpserver"
 }

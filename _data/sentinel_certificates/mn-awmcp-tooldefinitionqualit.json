@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6279380",
+  "certificate_id": "MN-SC-2026-4491043",
   "skill_id": "mn-awmcp-tooldefinitionqualit",
   "skill_name": "tool-definition-quality-score",
-  "issued_at": "2026-12-20T05:57:59.380Z",
-  "expires_at": "2026-12-27T05:57:59.380Z",
+  "issued_at": "2026-12-27T06:54:51.043Z",
+  "expires_at": "2027-01-03T06:54:51.043Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4253480a80dc0cc8465ec93a04df7b425e7bf95c6daa1fceea3d01d8ca76c9c5",
+  "signature": "0dac7e5024d7d58daa605a19fa71bc4bacfc90ef4ac52cff839435925ba3ae11",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-tooldefinitionqualit"
 }

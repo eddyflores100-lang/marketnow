@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6326747",
+  "certificate_id": "MN-SC-2026-4522888",
   "skill_id": "mn-awmcp-mcpserverappleremind",
   "skill_name": "mcp-server-apple-reminders",
-  "issued_at": "2026-12-20T05:58:46.747Z",
-  "expires_at": "2026-12-27T05:58:46.747Z",
+  "issued_at": "2026-12-27T06:55:22.888Z",
+  "expires_at": "2027-01-03T06:55:22.888Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "273d805e273b1a4a9cbff1450ff82aad5a3dc6ea9616921b050c40ebdc535be8",
+  "signature": "e549c8fa9e365014c661e90209e0fd7ce02635b5e38c03ece8069b806bd94946",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpserverappleremind"
 }

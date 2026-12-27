@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6339568",
+  "certificate_id": "MN-SC-2026-4530741",
   "skill_id": "mn-awmcp-agentdeploydashboard",
   "skill_name": "agent-deploy-dashboard-mcp",
-  "issued_at": "2026-12-20T05:58:59.568Z",
-  "expires_at": "2026-12-27T05:58:59.568Z",
+  "issued_at": "2026-12-27T06:55:30.741Z",
+  "expires_at": "2027-01-03T06:55:30.741Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b4074848ab33c59fdf7d64fd82dbc7458c7678c7aba5768d10e92bc8b42de256",
+  "signature": "301a6a58996bc2f05643dca5e41038f450ab70a345fc4c5500055af9bbed8a9d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agentdeploydashboard"
 }

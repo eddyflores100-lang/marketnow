@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6264547",
+  "certificate_id": "MN-SC-2026-4480752",
   "skill_id": "mn-gen-13063",
   "skill_name": "mcp-server-cortex",
-  "issued_at": "2026-12-20T05:57:44.547Z",
-  "expires_at": "2026-12-27T05:57:44.547Z",
+  "issued_at": "2026-12-27T06:54:40.752Z",
+  "expires_at": "2027-01-03T06:54:40.752Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8adb560b79b09efa55752a7ff2e74ad6e9ca38be1560e7243c51e4db748dd7a6",
+  "signature": "1b35ac8ecd9ce4cdf6f62378c82d86afbd560dd61fd70452e729533dbb81f1c8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-13063"
 }

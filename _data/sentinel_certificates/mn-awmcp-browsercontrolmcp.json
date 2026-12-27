@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6326233",
+  "certificate_id": "MN-SC-2026-4522527",
   "skill_id": "mn-awmcp-browsercontrolmcp",
   "skill_name": "browser-control-mcp",
-  "issued_at": "2026-12-20T05:58:46.233Z",
-  "expires_at": "2026-12-27T05:58:46.233Z",
+  "issued_at": "2026-12-27T06:55:22.527Z",
+  "expires_at": "2027-01-03T06:55:22.527Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "102532c273f56586b5324275c8981c6b1d7f485315fff725a98550378b30890e",
+  "signature": "22ec58031ea97ac52cd1ef272c6e9e2167bcec8293a43456a89be8f64d0e3f76",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-browsercontrolmcp"
 }

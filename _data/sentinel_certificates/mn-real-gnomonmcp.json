@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6502423",
+  "certificate_id": "MN-SC-2026-4625371",
   "skill_id": "mn-real-gnomonmcp",
   "skill_name": "gnomon-mcp",
-  "issued_at": "2026-12-20T06:01:42.423Z",
-  "expires_at": "2026-12-27T06:01:42.423Z",
+  "issued_at": "2026-12-27T06:57:05.371Z",
+  "expires_at": "2027-01-03T06:57:05.371Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "7e1aa6abd9a02ee02f29f8ad2c583cc80713b94d7c58baa992769acf855319ed",
+  "signature": "bd728a9f9368f7ec9cb54441adbabc77f5adc8c3b5f92e18f806784392b77278",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-gnomonmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6188513",
+  "certificate_id": "MN-SC-2026-4430055",
   "skill_id": "mn-gen-04669",
   "skill_name": "gorilla-mcp",
-  "issued_at": "2026-12-20T05:56:28.513Z",
-  "expires_at": "2026-12-27T05:56:28.513Z",
+  "issued_at": "2026-12-27T06:53:50.055Z",
+  "expires_at": "2027-01-03T06:53:50.055Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3f9977ab8cbd5f5250ef682a6e6994a54b06f5bdcd790b2a5eb5d1f79f6f688f",
+  "signature": "09c9da26eeadcb0ba775db500c17c0f699ea1fabb64e0767253f18f2c302757b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04669"
 }

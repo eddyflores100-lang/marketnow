@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6223364",
+  "certificate_id": "MN-SC-2026-4453023",
   "skill_id": "mn-gen-08158",
   "skill_name": "mcp-typescribe",
-  "issued_at": "2026-12-20T05:57:03.364Z",
-  "expires_at": "2026-12-27T05:57:03.364Z",
+  "issued_at": "2026-12-27T06:54:13.023Z",
+  "expires_at": "2027-01-03T06:54:13.023Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1a204fbb14ef309b7ba34ac53e73940e4cf66d56e30037b612ec2aa8510130bf",
+  "signature": "d7ac3d3183c10fcba76900c513d5bd4973eb4172885dc4f678b1ae40f70a1189",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-08158"
 }

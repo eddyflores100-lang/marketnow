@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6611848",
+  "certificate_id": "MN-SC-2026-4688838",
   "skill_id": "mn-real-yourmemory",
   "skill_name": "YourMemory",
-  "issued_at": "2026-12-20T06:03:31.848Z",
-  "expires_at": "2026-12-27T06:03:31.848Z",
+  "issued_at": "2026-12-27T06:58:08.838Z",
+  "expires_at": "2027-01-03T06:58:08.838Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "783821d2fc4d4bbab7a1e62fd216b71d20e4a7014e3a9a53d6129281567424d1",
+  "signature": "a31ec658473aa75b2b1c7f317a704d6e4730afde4fc6a08e579e539499edbed5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-yourmemory"
 }

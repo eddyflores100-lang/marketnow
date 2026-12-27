@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6412804",
+  "certificate_id": "MN-SC-2026-4573526",
   "skill_id": "mn-real-quackback",
   "skill_name": "quackback",
-  "issued_at": "2026-12-20T06:00:12.804Z",
-  "expires_at": "2026-12-27T06:00:12.804Z",
+  "issued_at": "2026-12-27T06:56:13.526Z",
+  "expires_at": "2027-01-03T06:56:13.526Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "206f7c3854127d36efbd7a1bf06572aa675b1f2c024fef3309b6b6c82d6a65c0",
+  "signature": "d1f8c2be0ab1df9d9f79c0222fcde61d12f5c8b68b8640522399c689f6d8e627",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-quackback"
 }

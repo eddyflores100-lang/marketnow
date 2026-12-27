@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6159821",
+  "certificate_id": "MN-SC-2026-4410845",
   "skill_id": "mn-gen-02164",
   "skill_name": "claudemap",
-  "issued_at": "2026-12-20T05:55:59.821Z",
-  "expires_at": "2026-12-27T05:55:59.821Z",
+  "issued_at": "2026-12-27T06:53:30.845Z",
+  "expires_at": "2027-01-03T06:53:30.845Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3c1a3ca458815f0045b61fe8ee3ce58ed30332e33a358de95c2a5514b94d6a50",
+  "signature": "a4ee1d6f6ab174955e4048e50fb2eadb238d01d4500b3ace6da296850338c879",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02164"
 }

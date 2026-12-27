@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6522819",
+  "certificate_id": "MN-SC-2026-4637270",
   "skill_id": "mn-real-vatnodemcp",
   "skill_name": "vatnode-mcp",
-  "issued_at": "2026-12-20T06:02:02.819Z",
-  "expires_at": "2026-12-27T06:02:02.819Z",
+  "issued_at": "2026-12-27T06:57:17.270Z",
+  "expires_at": "2027-01-03T06:57:17.270Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8891dad8a2b28c30eb1d91c253b4e0afc8e9ae5303857d519cb2bf9978ca4e4d",
+  "signature": "58d9f601527a3184427035bece4fa0a5db7ef54febbb661079933b91a95b9706",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-vatnodemcp"
 }

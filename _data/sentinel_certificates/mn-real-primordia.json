@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6563056",
+  "certificate_id": "MN-SC-2026-4659631",
   "skill_id": "mn-real-primordia",
   "skill_name": "primordia",
-  "issued_at": "2026-12-20T06:02:43.056Z",
-  "expires_at": "2026-12-27T06:02:43.057Z",
+  "issued_at": "2026-12-27T06:57:39.631Z",
+  "expires_at": "2027-01-03T06:57:39.631Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3e11555733d0ea5d53f543c4896de98303a54fb00f92eca9bc830b0318ed5d22",
+  "signature": "a26ff977566504118d76d69bc4f7652cbf69bf68b1262bc7591f39a961301ac9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-primordia"
 }

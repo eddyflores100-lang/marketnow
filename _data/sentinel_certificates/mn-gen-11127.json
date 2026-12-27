@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6245955",
+  "certificate_id": "MN-SC-2026-4467877",
   "skill_id": "mn-gen-11127",
   "skill_name": "rekindle",
-  "issued_at": "2026-12-20T05:57:25.955Z",
-  "expires_at": "2026-12-27T05:57:25.955Z",
+  "issued_at": "2026-12-27T06:54:27.877Z",
+  "expires_at": "2027-01-03T06:54:27.877Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3787162d05e9aaf624da5b9c4cb213c50a8ffb3aa006a5c17a80558ebfe1d613",
+  "signature": "28bc6ac12a854703812b4f96662c6c08fcdd41f1a2d28338be3d1381f3724d22",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-11127"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6343757",
+  "certificate_id": "MN-SC-2026-4533295",
   "skill_id": "mn-awmcp-azureresourcegraphmc",
   "skill_name": "azure-resource-graph-mcp-server",
-  "issued_at": "2026-12-20T05:59:03.757Z",
-  "expires_at": "2026-12-27T05:59:03.757Z",
+  "issued_at": "2026-12-27T06:55:33.295Z",
+  "expires_at": "2027-01-03T06:55:33.295Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f41178146c799e5d9bd53d25544e7d24310b579f296d75d0fb5f7ece6bc80f06",
+  "signature": "2642bf0a8ecbac46af5ad381d3fbbc6849962b27c463d067639f3436ae389b0c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-azureresourcegraphmc"
 }

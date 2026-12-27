@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6213066",
+  "certificate_id": "MN-SC-2026-4445954",
   "skill_id": "mn-net-07216",
   "skill_name": "mcp-openapi-schema-explorer",
-  "issued_at": "2026-12-20T05:56:53.066Z",
-  "expires_at": "2026-12-27T05:56:53.066Z",
+  "issued_at": "2026-12-27T06:54:05.954Z",
+  "expires_at": "2027-01-03T06:54:05.954Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "216f14b79f8cf30758dc87b28e4f44caf7a3dec3a82e855167cd2e432a9aebde",
+  "signature": "0c6edae6a3e102f7963d17e2368612a97c9eff32c3394bf6903bf688da3be9c2",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-net-07216"
 }

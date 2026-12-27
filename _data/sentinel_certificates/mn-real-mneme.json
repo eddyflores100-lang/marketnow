@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6606254",
+  "certificate_id": "MN-SC-2026-4685715",
   "skill_id": "mn-real-mneme",
   "skill_name": "mneme",
-  "issued_at": "2026-12-20T06:03:26.254Z",
-  "expires_at": "2026-12-27T06:03:26.254Z",
+  "issued_at": "2026-12-27T06:58:05.715Z",
+  "expires_at": "2027-01-03T06:58:05.715Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "acb35a1d1afbd68f46855cbfa45cec1f9c2a53259b5ba5e856a06528adeb0608",
+  "signature": "6d2747b502e236409f1ca79567df540fc865c16e8213e0020949d7ddf234ad7c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mneme"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6438685",
+  "certificate_id": "MN-SC-2026-4588203",
   "skill_id": "mn-real-agentgate",
   "skill_name": "agent-gate",
-  "issued_at": "2026-12-20T06:00:38.685Z",
-  "expires_at": "2026-12-27T06:00:38.685Z",
+  "issued_at": "2026-12-27T06:56:28.203Z",
+  "expires_at": "2027-01-03T06:56:28.203Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fb66e4c3638a57356e11f9174b85bbb8cc43a871a85c4907db971198784161c3",
+  "signature": "94c72a3c2d1c3a3f3df2707bf127e82bbd7a1cb8f0802cccbc85bbff1e8b0027",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-agentgate"
 }

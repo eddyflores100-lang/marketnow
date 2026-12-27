@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6188878",
+  "certificate_id": "MN-SC-2026-4430336",
   "skill_id": "mn-gen-04752",
   "skill_name": "growi-mcp-server",
-  "issued_at": "2026-12-20T05:56:28.878Z",
-  "expires_at": "2026-12-27T05:56:28.878Z",
+  "issued_at": "2026-12-27T06:53:50.336Z",
+  "expires_at": "2027-01-03T06:53:50.336Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8b042dc6ce77bfd68f44f07288418e8050d524ca14046d3592dc8dbcf853e4ff",
+  "signature": "3e2bfc74a3204ac72669bb4cf812db6bd53ca14567cd24cc1e82fa792f9be321",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04752"
 }

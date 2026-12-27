@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6158566",
+  "certificate_id": "MN-SC-2026-4410000",
   "skill_id": "mn-gen-01951",
   "skill_name": "lara-mcp",
-  "issued_at": "2026-12-20T05:55:58.566Z",
-  "expires_at": "2026-12-27T05:55:58.566Z",
+  "issued_at": "2026-12-27T06:53:30.000Z",
+  "expires_at": "2027-01-03T06:53:30.000Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0cd1730baabd779bdcd18fca98be826e3dec1a2e016673fa4b02085bbffeb2f1",
+  "signature": "c31f668ea3099498749b556463a3c46c4cb46f01fc617d994baf1ce453fade38",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01951"
 }

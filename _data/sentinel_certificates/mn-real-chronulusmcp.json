@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6500548",
+  "certificate_id": "MN-SC-2026-4624309",
   "skill_id": "mn-real-chronulusmcp",
   "skill_name": "chronulus-mcp",
-  "issued_at": "2026-12-20T06:01:40.548Z",
-  "expires_at": "2026-12-27T06:01:40.548Z",
+  "issued_at": "2026-12-27T06:57:04.309Z",
+  "expires_at": "2027-01-03T06:57:04.310Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e04e67ae29c232982dd13cb7a17b33346ac97f84a07c678df8ce4c11322a96ff",
+  "signature": "a39a67c8c3a15d518c537a5e975089b27153de1d76d2416181af72f68322d588",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-chronulusmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6414398",
+  "certificate_id": "MN-SC-2026-4574573",
   "skill_id": "mn-real-mcpservertidb",
   "skill_name": "mcp-server-tidb",
-  "issued_at": "2026-12-20T06:00:14.398Z",
-  "expires_at": "2026-12-27T06:00:14.398Z",
+  "issued_at": "2026-12-27T06:56:14.573Z",
+  "expires_at": "2027-01-03T06:56:14.573Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "66e36311662894996772b5c743893cdbe5a4a62cee6d7a89cd8ca91dd8cc4b94",
+  "signature": "543c5b4fd2a31aa270fc32a97b9caa2c96db2cd7507baee0be7f670ee7384613",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpservertidb"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6358130",
+  "certificate_id": "MN-SC-2026-4542020",
   "skill_id": "mn-awmcp-outsourcemcp",
   "skill_name": "outsource-mcp",
-  "issued_at": "2026-12-20T05:59:18.130Z",
-  "expires_at": "2026-12-27T05:59:18.130Z",
+  "issued_at": "2026-12-27T06:55:42.020Z",
+  "expires_at": "2027-01-03T06:55:42.020Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d29fbddeda42eae2ecfe4a2691b518f0df6beaa22c9daed48f6fc8dba1e1336e",
+  "signature": "8a9dada6129825092ee1fd9cb3a6d653afa189a9b9179983c75dd10e55f6297e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-outsourcemcp"
 }

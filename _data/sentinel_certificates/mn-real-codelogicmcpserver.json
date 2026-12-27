@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6452882",
+  "certificate_id": "MN-SC-2026-4593466",
   "skill_id": "mn-real-codelogicmcpserver",
   "skill_name": "codelogic-mcp-server",
-  "issued_at": "2026-12-20T06:00:52.882Z",
-  "expires_at": "2026-12-27T06:00:52.882Z",
+  "issued_at": "2026-12-27T06:56:33.466Z",
+  "expires_at": "2027-01-03T06:56:33.466Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b4c60a876708cc06f76e11417cc100d02ccdcea6e85b99b31354cd3c87103d17",
+  "signature": "10d43c10e11e5070199d8ae9a99cdfbe31ee2e5a21fdbd3a10706da4f1753d20",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-codelogicmcpserver"
 }

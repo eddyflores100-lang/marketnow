@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6319765",
+  "certificate_id": "MN-SC-2026-4517958",
   "skill_id": "mn-awmcp-opdstarnhimcp",
   "skill_name": "opdstar-nhi-mcp",
-  "issued_at": "2026-12-20T05:58:39.765Z",
-  "expires_at": "2026-12-27T05:58:39.765Z",
+  "issued_at": "2026-12-27T06:55:17.958Z",
+  "expires_at": "2027-01-03T06:55:17.958Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ea1702565bbd38031ca4da64167824ecb3f67b2798ff84d6205fbbce9a04786d",
+  "signature": "1651c6a5eb4e458eb6dc59717a4aeefaa708244a11953d4fe6c4a7335473aa69",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-opdstarnhimcp"
 }

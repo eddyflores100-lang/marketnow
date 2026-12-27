@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6371670",
+  "certificate_id": "MN-SC-2026-4551371",
   "skill_id": "mn-awmcp-termmcpdeepseek",
   "skill_name": "term_mcp_deepseek",
-  "issued_at": "2026-12-20T05:59:31.670Z",
-  "expires_at": "2026-12-27T05:59:31.670Z",
+  "issued_at": "2026-12-27T06:55:51.371Z",
+  "expires_at": "2027-01-03T06:55:51.371Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c3af591de6cf42d64170c466ac8b7dca1a8cb8a13d403a5883b85e23a3941d82",
+  "signature": "e4e6160dfb69322a2ccb5b5219c61c21431047764cd853864c1f733f7bb250d6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-termmcpdeepseek"
 }

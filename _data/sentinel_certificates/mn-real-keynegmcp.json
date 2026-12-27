@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6430866",
+  "certificate_id": "MN-SC-2026-4583504",
   "skill_id": "mn-real-keynegmcp",
   "skill_name": "keyneg-mcp",
-  "issued_at": "2026-12-20T06:00:30.866Z",
-  "expires_at": "2026-12-27T06:00:30.866Z",
+  "issued_at": "2026-12-27T06:56:23.504Z",
+  "expires_at": "2027-01-03T06:56:23.504Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "36214a61827dfb138b348987604e71d52bdd3eaf4a410bb7acbb4412186535e5",
+  "signature": "c4b38e6fbc1c6a8e43c5df4b54762d45215aa4f48f0b3eeb205ed50ae8baab33",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-keynegmcp"
 }

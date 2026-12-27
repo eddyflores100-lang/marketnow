@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6457006",
+  "certificate_id": "MN-SC-2026-4595852",
   "skill_id": "mn-real-mcpserverflipt",
   "skill_name": "mcp-server-flipt",
-  "issued_at": "2026-12-20T06:00:57.006Z",
-  "expires_at": "2026-12-27T06:00:57.006Z",
+  "issued_at": "2026-12-27T06:56:35.852Z",
+  "expires_at": "2027-01-03T06:56:35.852Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9645bc981e43bd8643fba99e17f41485167033d8274f8c0888834157cdf188c4",
+  "signature": "f71a6e4b9bb32705d84f2e74c4d569d0f3ec2023f44a05c586176da559413671",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpserverflipt"
 }

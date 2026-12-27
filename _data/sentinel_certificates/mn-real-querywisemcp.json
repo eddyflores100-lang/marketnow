@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6418043",
+  "certificate_id": "MN-SC-2026-4576575",
   "skill_id": "mn-real-querywisemcp",
   "skill_name": "querywise-mcp",
-  "issued_at": "2026-12-20T06:00:18.043Z",
-  "expires_at": "2026-12-27T06:00:18.043Z",
+  "issued_at": "2026-12-27T06:56:16.575Z",
+  "expires_at": "2027-01-03T06:56:16.575Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8ad49532b599b96bd3b43eb67b5e352afdc7b506147e238eeeb54b5df3735215",
+  "signature": "9870e787cf81cc3dbbb70d11a014916da6ea574ef5d26f9070d7a688f1490b4e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-querywisemcp"
 }

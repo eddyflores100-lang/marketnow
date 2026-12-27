@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6262471",
+  "certificate_id": "MN-SC-2026-4478892",
   "skill_id": "mn-gen-12888",
   "skill_name": "twitter-mcp",
-  "issued_at": "2026-12-20T05:57:42.471Z",
-  "expires_at": "2026-12-27T05:57:42.471Z",
+  "issued_at": "2026-12-27T06:54:38.892Z",
+  "expires_at": "2027-01-03T06:54:38.892Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "00ab3a56a005259f4b0e3f415dac4b5f54a6a6628d595f92b0ef813ee99c6bf2",
+  "signature": "afcad11a88a52d3a4fef14efbf8552532767425e18ea1c8bf1e317215f6e095e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12888"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6289672",
+  "certificate_id": "MN-SC-2026-4497517",
   "skill_id": "mn-awmcp-claudeskillsmcp",
   "skill_name": "claude-skills-mcp",
-  "issued_at": "2026-12-20T05:58:09.672Z",
-  "expires_at": "2026-12-27T05:58:09.672Z",
+  "issued_at": "2026-12-27T06:54:57.517Z",
+  "expires_at": "2027-01-03T06:54:57.517Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "554764871fa0fc9d7950ee4ee277e2da808969d6c9225c0e88ee573ef95f2b2e",
+  "signature": "971c7acb60333c0742ae65321b21687026d50dc9e6993666e50e0ede1e8751e6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-claudeskillsmcp"
 }

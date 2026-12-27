@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6174262",
+  "certificate_id": "MN-SC-2026-4419821",
   "skill_id": "mn-gen-03515",
   "skill_name": "driflyte-mcp-server",
-  "issued_at": "2026-12-20T05:56:14.262Z",
-  "expires_at": "2026-12-27T05:56:14.262Z",
+  "issued_at": "2026-12-27T06:53:39.821Z",
+  "expires_at": "2027-01-03T06:53:39.821Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "43f8a84996b698f4da3ee0dc456309800fbd149908f291f50b2a7ab79c74af55",
+  "signature": "ac609b405f9dc776076c84dd7f4f062aedf1e7be4037d5b2639cd91d2f1a0c36",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-03515"
 }

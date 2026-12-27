@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6356247",
+  "certificate_id": "MN-SC-2026-4540915",
   "skill_id": "mn-awmcp-vmwarensx",
   "skill_name": "VMware-NSX",
-  "issued_at": "2026-12-20T05:59:16.247Z",
-  "expires_at": "2026-12-27T05:59:16.247Z",
+  "issued_at": "2026-12-27T06:55:40.915Z",
+  "expires_at": "2027-01-03T06:55:40.915Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d6305dbe6a67221843ab9809bbfa07c359688e08479b0d20033959b0450c380d",
+  "signature": "550578d9abb9434972869442f09125b00085d9b48a10ec4bd9cbf8556cd91374",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-vmwarensx"
 }

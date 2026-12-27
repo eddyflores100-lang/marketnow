@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6349853",
+  "certificate_id": "MN-SC-2026-4537023",
   "skill_id": "mn-awmcp-portainermcp",
   "skill_name": "portainer-mcp",
-  "issued_at": "2026-12-20T05:59:09.853Z",
-  "expires_at": "2026-12-27T05:59:09.853Z",
+  "issued_at": "2026-12-27T06:55:37.023Z",
+  "expires_at": "2027-01-03T06:55:37.023Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d6a100a70c2c67bd59971676f80a6c54b9d2386311547b3f548741ff6924622e",
+  "signature": "1c228e0b41ec252b64da530bf8f825031539b3ac8db6a7bfa08110ed14c62783",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-portainermcp"
 }

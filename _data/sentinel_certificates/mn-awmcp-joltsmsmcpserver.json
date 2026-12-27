@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6389508",
+  "certificate_id": "MN-SC-2026-4563494",
   "skill_id": "mn-awmcp-joltsmsmcpserver",
   "skill_name": "joltsms-mcp-server",
-  "issued_at": "2026-12-20T05:59:49.508Z",
-  "expires_at": "2026-12-27T05:59:49.508Z",
+  "issued_at": "2026-12-27T06:56:03.494Z",
+  "expires_at": "2027-01-03T06:56:03.494Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9419d13d720a02de0c2fe3b11d1a1e3b9fa79f6ab451e7cd93caae515ef973aa",
+  "signature": "b16463813a912e8e94ed08139ac920a33d8af4913cf6f57a685e32e80a8551ee",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-joltsmsmcpserver"
 }

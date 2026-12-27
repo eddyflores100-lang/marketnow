@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6189784",
+  "certificate_id": "MN-SC-2026-4430974",
   "skill_id": "mn-gen-04812",
   "skill_name": "hackmd-mcp",
-  "issued_at": "2026-12-20T05:56:29.784Z",
-  "expires_at": "2026-12-27T05:56:29.784Z",
+  "issued_at": "2026-12-27T06:53:50.974Z",
+  "expires_at": "2027-01-03T06:53:50.974Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "22733d93794b487ca3d20dd8c896e335dd48050ecd1ffd7e351987811de4db9f",
+  "signature": "9f77e506ba4ad11e181050a9d1b7623afc5d062362c388210fd817395e033dbf",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04812"
 }

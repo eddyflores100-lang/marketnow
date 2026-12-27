@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6379390",
+  "certificate_id": "MN-SC-2026-4556420",
   "skill_id": "mn-awmcp-servonaut",
   "skill_name": "servonaut",
-  "issued_at": "2026-12-20T05:59:39.390Z",
-  "expires_at": "2026-12-27T05:59:39.390Z",
+  "issued_at": "2026-12-27T06:55:56.420Z",
+  "expires_at": "2027-01-03T06:55:56.420Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "435dd35f15ea4f9892b4e80e2be240249307e7de00288a81403d879d0a5d514c",
+  "signature": "39b140ecde42b8a62787b91fb0912feeace2af12bcc1e6d2166b2b1a578c6e1a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-servonaut"
 }

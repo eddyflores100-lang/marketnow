@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6428559",
+  "certificate_id": "MN-SC-2026-4582113",
   "skill_id": "mn-real-mcpsuperset",
   "skill_name": "mcp-superset",
-  "issued_at": "2026-12-20T06:00:28.559Z",
-  "expires_at": "2026-12-27T06:00:28.559Z",
+  "issued_at": "2026-12-27T06:56:22.113Z",
+  "expires_at": "2027-01-03T06:56:22.113Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "61a2adf2ddc3da5f954a13762a204317fbed7418b760f73eb7af4a6cf7e62510",
+  "signature": "0890b679a6eb763786dbbf303796585390dc1c78cd204179776c04984d4678b0",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpsuperset"
 }

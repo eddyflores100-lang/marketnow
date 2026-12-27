@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6244905",
+  "certificate_id": "MN-SC-2026-4467189",
   "skill_id": "mn-ai-11087",
   "skill_name": "reclaim-mcp-server",
-  "issued_at": "2026-12-20T05:57:24.905Z",
-  "expires_at": "2026-12-27T05:57:24.905Z",
+  "issued_at": "2026-12-27T06:54:27.189Z",
+  "expires_at": "2027-01-03T06:54:27.189Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ff46e9e2f18b18a8d0e912bcc3ec9405a5e5368cef7b968c5e6d570394783357",
+  "signature": "9c5868dcc6ac3c608071bfd7e22707640b020fe801a27c7398b11b05e4287e5b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-11087"
 }

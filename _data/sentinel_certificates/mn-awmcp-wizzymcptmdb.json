@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6305865",
+  "certificate_id": "MN-SC-2026-4508589",
   "skill_id": "mn-awmcp-wizzymcptmdb",
   "skill_name": "wizzy-mcp-tmdb",
-  "issued_at": "2026-12-20T05:58:25.865Z",
-  "expires_at": "2026-12-27T05:58:25.865Z",
+  "issued_at": "2026-12-27T06:55:08.589Z",
+  "expires_at": "2027-01-03T06:55:08.589Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e69d772488e4360af90ed7e43f98c96fda8d75943bf2ed0d1a85e9ac3e3a0234",
+  "signature": "fb5137f34e8a6f2f6bbbde0c7df574cb59fc9d70325c23c6692da7eb96f5946a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-wizzymcptmdb"
 }

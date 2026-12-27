@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6211282",
+  "certificate_id": "MN-SC-2026-4444815",
   "skill_id": "mn-dat-07107",
   "skill_name": "mssql_mcp_server",
-  "issued_at": "2026-12-20T05:56:51.282Z",
-  "expires_at": "2026-12-27T05:56:51.282Z",
+  "issued_at": "2026-12-27T06:54:04.815Z",
+  "expires_at": "2027-01-03T06:54:04.815Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5a63f4eca48bae5bb1c73761ff9984050ea2959c28ecffb38caf1b929669aef9",
+  "signature": "a2a29820f536a1444f28a303ff6c4a492e419907e00745704874495029e93804",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-dat-07107"
 }

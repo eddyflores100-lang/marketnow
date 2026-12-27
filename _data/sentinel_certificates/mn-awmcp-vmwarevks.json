@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6356746",
+  "certificate_id": "MN-SC-2026-4541174",
   "skill_id": "mn-awmcp-vmwarevks",
   "skill_name": "VMware-VKS",
-  "issued_at": "2026-12-20T05:59:16.746Z",
-  "expires_at": "2026-12-27T05:59:16.746Z",
+  "issued_at": "2026-12-27T06:55:41.174Z",
+  "expires_at": "2027-01-03T06:55:41.174Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "aa6fea5b13caeac1b3a61ccc3066fa00da0409a3650ae9268fd14ea6ed04a594",
+  "signature": "7fa425c815f5cf9015ad40eb2a6031544b49fd29cb5d035ea1020553b94d7a56",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-vmwarevks"
 }

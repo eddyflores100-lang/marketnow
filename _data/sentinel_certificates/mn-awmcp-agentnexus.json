@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6361234",
+  "certificate_id": "MN-SC-2026-4544152",
   "skill_id": "mn-awmcp-agentnexus",
   "skill_name": "agent-nexus",
-  "issued_at": "2026-12-20T05:59:21.234Z",
-  "expires_at": "2026-12-27T05:59:21.234Z",
+  "issued_at": "2026-12-27T06:55:44.152Z",
+  "expires_at": "2027-01-03T06:55:44.152Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "df294ab6a923420fd5c4166059f6d2f3cb9f28f52ad823b29608ccf660858252",
+  "signature": "007a1923ce0dd9a54523be5d5e98cd825770fefc37fe9da46d00689f3d32d814",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agentnexus"
 }

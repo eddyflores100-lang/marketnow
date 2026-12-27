@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6429146",
+  "certificate_id": "MN-SC-2026-4582432",
   "skill_id": "mn-real-permisapimcp",
   "skill_name": "permisapi-mcp",
-  "issued_at": "2026-12-20T06:00:29.146Z",
-  "expires_at": "2026-12-27T06:00:29.146Z",
+  "issued_at": "2026-12-27T06:56:22.432Z",
+  "expires_at": "2027-01-03T06:56:22.432Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6c020728fdbc684e0586c5956bf7bedded8598f8a6368e7f00060ccb9b458dd0",
+  "signature": "09f8a950ce01a4cab29251853fab201de344b9123cad566db716697895960151",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-permisapimcp"
 }

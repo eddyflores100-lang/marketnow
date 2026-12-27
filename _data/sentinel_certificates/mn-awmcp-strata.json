@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6373592",
+  "certificate_id": "MN-SC-2026-4552507",
   "skill_id": "mn-awmcp-strata",
   "skill_name": "Strata",
-  "issued_at": "2026-12-20T05:59:33.592Z",
-  "expires_at": "2026-12-27T05:59:33.592Z",
+  "issued_at": "2026-12-27T06:55:52.507Z",
+  "expires_at": "2027-01-03T06:55:52.507Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bc4de0470db1a0fe0f0245cf45a40c15f0a7e4dc63c2775cfa42c3134ee3b267",
+  "signature": "776c3710e7d2edea88f8a973ea354d807e8b612056f774460be6984d49a845b1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-strata"
 }

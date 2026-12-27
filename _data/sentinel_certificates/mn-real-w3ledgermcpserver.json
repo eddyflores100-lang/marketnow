@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6574025",
+  "certificate_id": "MN-SC-2026-4666519",
   "skill_id": "mn-real-w3ledgermcpserver",
   "skill_name": "w3ledger-mcp-server",
-  "issued_at": "2026-12-20T06:02:54.025Z",
-  "expires_at": "2026-12-27T06:02:54.025Z",
+  "issued_at": "2026-12-27T06:57:46.519Z",
+  "expires_at": "2027-01-03T06:57:46.519Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3ac11f2efa096567ee24e80839a6171a10e2133aa24bb9dae7383ce621ebcfef",
+  "signature": "19cbf32ec16c5ad8e30d3da9a0d965f8ea7ec7f133c3fca3ae1ce89e6664021e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-w3ledgermcpserver"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6214464",
+  "certificate_id": "MN-SC-2026-4446808",
   "skill_id": "mn-gen-07454",
   "skill_name": "rust-docs-mcp-server",
-  "issued_at": "2026-12-20T05:56:54.464Z",
-  "expires_at": "2026-12-27T05:56:54.464Z",
+  "issued_at": "2026-12-27T06:54:06.808Z",
+  "expires_at": "2027-01-03T06:54:06.808Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "90817219ebcd68413f87905a581d70d15723d412db95292f1abf8747545d1317",
+  "signature": "2c68644fc0bd5eb8727329bb28d6e0f116bc9a146dcc86698c6f0abc828837e6",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-07454"
 }

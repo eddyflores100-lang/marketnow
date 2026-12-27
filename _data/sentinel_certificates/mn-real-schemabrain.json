@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6413894",
+  "certificate_id": "MN-SC-2026-4574133",
   "skill_id": "mn-real-schemabrain",
   "skill_name": "schemabrain",
-  "issued_at": "2026-12-20T06:00:13.894Z",
-  "expires_at": "2026-12-27T06:00:13.894Z",
+  "issued_at": "2026-12-27T06:56:14.133Z",
+  "expires_at": "2027-01-03T06:56:14.133Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "89a99566b492638860cf17daae6c869d00a0d028413074e959d86bf8c573b0be",
+  "signature": "653a18a987a01dd0d65b5c5c7b0bc763df5b65b3b2bc44fe3e5263c3114505fa",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-schemabrain"
 }

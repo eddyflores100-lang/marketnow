@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6169001",
+  "certificate_id": "MN-SC-2026-4416458",
   "skill_id": "mn-gen-02962",
   "skill_name": "android-mcp-server",
-  "issued_at": "2026-12-20T05:56:09.001Z",
-  "expires_at": "2026-12-27T05:56:09.001Z",
+  "issued_at": "2026-12-27T06:53:36.458Z",
+  "expires_at": "2027-01-03T06:53:36.458Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6e5f40247fd69052710611c79a0c1ee50b9686ad5ae44218844cfdc4f483f04c",
+  "signature": "d3219841d1aa4214842a32030b91c8fc5d4ab4983e6a128d53e531667c3e0462",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02962"
 }

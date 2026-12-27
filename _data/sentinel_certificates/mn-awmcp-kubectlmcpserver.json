@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6351220",
+  "certificate_id": "MN-SC-2026-4537900",
   "skill_id": "mn-awmcp-kubectlmcpserver",
   "skill_name": "kubectl-mcp-server",
-  "issued_at": "2026-12-20T05:59:11.220Z",
-  "expires_at": "2026-12-27T05:59:11.220Z",
+  "issued_at": "2026-12-27T06:55:37.900Z",
+  "expires_at": "2027-01-03T06:55:37.900Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 7,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "cabb36860cfc3f7c6fc50c9a9f4f565d993a9002f9920ff8c43f6fa6b4a871fb",
+  "signature": "1d2189ca373f9225df63970807b6b433bfcf7818c6d24882aa97613873ee7c05",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-kubectlmcpserver"
 }

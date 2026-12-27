@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6159169",
+  "certificate_id": "MN-SC-2026-4410432",
   "skill_id": "mn-ai-02048",
   "skill_name": "openmcp",
-  "issued_at": "2026-12-20T05:55:59.169Z",
-  "expires_at": "2026-12-27T05:55:59.169Z",
+  "issued_at": "2026-12-27T06:53:30.432Z",
+  "expires_at": "2027-01-03T06:53:30.432Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3e77e0e05328bcaef279aa0226f2e247ab5caf7c113a18c41e80609ab79f08f5",
+  "signature": "0465d60488cb1ca4032e246597bcbe987120b5eb46af05bca65b655b72569aa9",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-02048"
 }

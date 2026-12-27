@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6309292",
+  "certificate_id": "MN-SC-2026-4511168",
   "skill_id": "mn-awmcp-build123dmcp",
   "skill_name": "build123d-mcp",
-  "issued_at": "2026-12-20T05:58:29.292Z",
-  "expires_at": "2026-12-27T05:58:29.292Z",
+  "issued_at": "2026-12-27T06:55:11.168Z",
+  "expires_at": "2027-01-03T06:55:11.168Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d2eb72354d97e89ad0b40f774a90b230763c647254f398186e0ec5d7e1b9edbe",
+  "signature": "77c6e1f03d4c0561f57765dd1ab48ab4d3602d3b6159b9c93fa19400c0a44a8b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-build123dmcp"
 }

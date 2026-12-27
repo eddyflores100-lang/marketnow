@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6299760",
+  "certificate_id": "MN-SC-2026-4504438",
   "skill_id": "mn-awmcp-liquid",
   "skill_name": "liquid",
-  "issued_at": "2026-12-20T05:58:19.760Z",
-  "expires_at": "2026-12-27T05:58:19.760Z",
+  "issued_at": "2026-12-27T06:55:04.438Z",
+  "expires_at": "2027-01-03T06:55:04.438Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "bbd44a2685f52536adeaded4f422de172457e49d9154337327328a37554bbde7",
+  "signature": "2e67c60583c77d9ba2032066c4039365ac67f26e7678a7253c4f734fc0b664d7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-liquid"
 }

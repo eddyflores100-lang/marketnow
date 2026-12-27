@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6612543",
+  "certificate_id": "MN-SC-2026-4689126",
   "skill_id": "mn-real-statelessagent",
   "skill_name": "statelessagent",
-  "issued_at": "2026-12-20T06:03:32.543Z",
-  "expires_at": "2026-12-27T06:03:32.543Z",
+  "issued_at": "2026-12-27T06:58:09.126Z",
+  "expires_at": "2027-01-03T06:58:09.126Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "904385d8ed8bc15ce01e748c682a58c64cab50a2c89cdc436db8aec6f00e089f",
+  "signature": "7528458c419ec5a590ab552e52a9fcaa309829b963c5162e955ecc9fb92b7b1f",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-statelessagent"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6147094",
+  "certificate_id": "MN-SC-2026-4402171",
   "skill_id": "mn-gen-00736",
   "skill_name": "amazon-seller-mcp",
-  "issued_at": "2026-12-20T05:55:47.094Z",
-  "expires_at": "2026-12-27T05:55:47.094Z",
+  "issued_at": "2026-12-27T06:53:22.171Z",
+  "expires_at": "2027-01-03T06:53:22.171Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "4ab465de99dfa355a4e510d7245e60b4d39354d468b987f9f11505526a4cb39a",
+  "signature": "963b9562f005aba425e04f25ca03668afb19fd95071c5bcf341eb89c2d8f8df1",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00736"
 }

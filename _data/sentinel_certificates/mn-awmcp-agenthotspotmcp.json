@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6282244",
+  "certificate_id": "MN-SC-2026-4492783",
   "skill_id": "mn-awmcp-agenthotspotmcp",
   "skill_name": "agenthotspot-mcp",
-  "issued_at": "2026-12-20T05:58:02.244Z",
-  "expires_at": "2026-12-27T05:58:02.244Z",
+  "issued_at": "2026-12-27T06:54:52.783Z",
+  "expires_at": "2027-01-03T06:54:52.783Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6dbb140b2940f8f4773be16fd75492846334a3a523742e09c74dde53dc28fd28",
+  "signature": "7d3ad9d15107fb10d8e080c521ac216bd51597e9f02e069ad0888be66c1f565e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-agenthotspotmcp"
 }

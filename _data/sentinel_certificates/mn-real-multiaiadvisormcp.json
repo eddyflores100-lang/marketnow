@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6492813",
+  "certificate_id": "MN-SC-2026-4620065",
   "skill_id": "mn-real-multiaiadvisormcp",
   "skill_name": "multi-ai-advisor-mcp",
-  "issued_at": "2026-12-20T06:01:32.813Z",
-  "expires_at": "2026-12-27T06:01:32.813Z",
+  "issued_at": "2026-12-27T06:57:00.065Z",
+  "expires_at": "2027-01-03T06:57:00.065Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "b9ef00f134f1fe2469423d7933bc75142a83b80dfdd30f9823235248d8008f3b",
+  "signature": "6975c38c86f54b3f5a7574e0534bc387d3514e18d436a928c87c108d03fd9b5b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-multiaiadvisormcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6259866",
+  "certificate_id": "MN-SC-2026-4477202",
   "skill_id": "mn-gen-12655",
   "skill_name": "mcp-time",
-  "issued_at": "2026-12-20T05:57:39.866Z",
-  "expires_at": "2026-12-27T05:57:39.866Z",
+  "issued_at": "2026-12-27T06:54:37.202Z",
+  "expires_at": "2027-01-03T06:54:37.202Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "131f159437d650d3f4470a3b450ee5aad445d2713cf155cd411512ffc91919db",
+  "signature": "2eebaeaa489ae2cb80ec339de5b5821dad39097468e19a6fde76d4daf22c2fdf",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-12655"
 }

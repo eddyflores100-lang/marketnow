@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6609609",
+  "certificate_id": "MN-SC-2026-4687608",
   "skill_id": "mn-real-penfieldmcp",
   "skill_name": "penfield-mcp",
-  "issued_at": "2026-12-20T06:03:29.609Z",
-  "expires_at": "2026-12-27T06:03:29.609Z",
+  "issued_at": "2026-12-27T06:58:07.608Z",
+  "expires_at": "2027-01-03T06:58:07.608Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9bef20d191db7170d8d6e440838d6463ea7ad03cbafd3b3139ccf212115bfef3",
+  "signature": "f2c8957343d9ff0ca604ab6fb197536fdc3856dc676cdd99f885c42697a51595",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-penfieldmcp"
 }

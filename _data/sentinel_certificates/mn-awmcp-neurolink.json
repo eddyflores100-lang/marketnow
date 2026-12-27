@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6289164",
+  "certificate_id": "MN-SC-2026-4497208",
   "skill_id": "mn-awmcp-neurolink",
   "skill_name": "neurolink",
-  "issued_at": "2026-12-20T05:58:09.164Z",
-  "expires_at": "2026-12-27T05:58:09.164Z",
+  "issued_at": "2026-12-27T06:54:57.208Z",
+  "expires_at": "2027-01-03T06:54:57.208Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "61a8cae97c066903e1e4abf4ad03e7ce2bb4a04ea51063cccf0c4c3dc6797ec2",
+  "signature": "51855faf8daf00b77834b5b261378b5116c95e0df09bde653129cbed43391a50",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-neurolink"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6425665",
+  "certificate_id": "MN-SC-2026-4580438",
   "skill_id": "mn-real-simplesnowflakemcp",
   "skill_name": "simple_snowflake_mcp",
-  "issued_at": "2026-12-20T06:00:25.665Z",
-  "expires_at": "2026-12-27T06:00:25.665Z",
+  "issued_at": "2026-12-27T06:56:20.438Z",
+  "expires_at": "2027-01-03T06:56:20.438Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "401a36405ddaa1e25c2580092202b842e313f779345b64c7a3f7cc5e1de18900",
+  "signature": "a9ce3ef10d8e585168bf0ab8c711dd5a3cb9ffa518ae9f1f6a55d079571d9a9e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-simplesnowflakemcp"
 }

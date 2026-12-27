@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6325286",
+  "certificate_id": "MN-SC-2026-4521475",
   "skill_id": "mn-awmcp-pageboltmcp",
   "skill_name": "pagebolt-mcp",
-  "issued_at": "2026-12-20T05:58:45.286Z",
-  "expires_at": "2026-12-27T05:58:45.286Z",
+  "issued_at": "2026-12-27T06:55:21.475Z",
+  "expires_at": "2027-01-03T06:55:21.475Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "956dcddeddf46096b1c54c0bde8282d1a194246e2cd236850168eefcf74a8fd6",
+  "signature": "3550e5b1a296de715cfa87e52535200062253dd7904295dd83665f70f7fc667c",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-pageboltmcp"
 }

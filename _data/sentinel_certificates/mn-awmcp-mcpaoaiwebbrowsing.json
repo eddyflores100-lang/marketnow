@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6330034",
+  "certificate_id": "MN-SC-2026-4524809",
   "skill_id": "mn-awmcp-mcpaoaiwebbrowsing",
   "skill_name": "mcp-aoai-web-browsing",
-  "issued_at": "2026-12-20T05:58:50.034Z",
-  "expires_at": "2026-12-27T05:58:50.034Z",
+  "issued_at": "2026-12-27T06:55:24.809Z",
+  "expires_at": "2027-01-03T06:55:24.809Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6f24906d0b35b2fa5a1b55f7e618fc27a3757497649b0654a2eb44236740fa92",
+  "signature": "82b9dc5faff9fe5c42a5650be4be7f0beafcf667cdda278ce1228cf80489f2d7",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-mcpaoaiwebbrowsing"
 }

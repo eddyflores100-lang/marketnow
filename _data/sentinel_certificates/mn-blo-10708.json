@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6242218",
+  "certificate_id": "MN-SC-2026-4465243",
   "skill_id": "mn-blo-10708",
   "skill_name": "prometheus-mcp-server",
-  "issued_at": "2026-12-20T05:57:22.218Z",
-  "expires_at": "2026-12-27T05:57:22.218Z",
+  "issued_at": "2026-12-27T06:54:25.243Z",
+  "expires_at": "2027-01-03T06:54:25.243Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "19149104a2209f77884c44a6fc052a1480c935cbba62ce72f601feaacbaafed5",
+  "signature": "bc5734fcf900262eb167bba9df0a09141dd938d4caa90f92ee855c979c365791",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-blo-10708"
 }

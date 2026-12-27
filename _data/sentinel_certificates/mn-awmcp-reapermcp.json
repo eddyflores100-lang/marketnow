@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6311458",
+  "certificate_id": "MN-SC-2026-4512505",
   "skill_id": "mn-awmcp-reapermcp",
   "skill_name": "reaper-mcp",
-  "issued_at": "2026-12-20T05:58:31.458Z",
-  "expires_at": "2026-12-27T05:58:31.458Z",
+  "issued_at": "2026-12-27T06:55:12.505Z",
+  "expires_at": "2027-01-03T06:55:12.505Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2d07c09f58729de6b20996ec650d23c03cd04e046ba25a0694c5368011f37308",
+  "signature": "a2f56bb62a9d20a8ed2444747315a46acc06a4a1b83ab62e97dce7e0d92d96b5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-reapermcp"
 }

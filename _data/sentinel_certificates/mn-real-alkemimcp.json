@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6427350",
+  "certificate_id": "MN-SC-2026-4581514",
   "skill_id": "mn-real-alkemimcp",
   "skill_name": "alkemi-mcp",
-  "issued_at": "2026-12-20T06:00:27.350Z",
-  "expires_at": "2026-12-27T06:00:27.350Z",
+  "issued_at": "2026-12-27T06:56:21.514Z",
+  "expires_at": "2027-01-03T06:56:21.514Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ab49f4367358650c1c2c550137089b45da59265fc9d9c51fa347116d02f1eb50",
+  "signature": "5c2ef397b45a8df270541ef6341fe4d95093079342890506cc108809a5abff61",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-alkemimcp"
 }

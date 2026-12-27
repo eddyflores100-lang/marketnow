@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6159692",
+  "certificate_id": "MN-SC-2026-4410776",
   "skill_id": "mn-gen-02099",
   "skill_name": "claude-debugs-for-you",
-  "issued_at": "2026-12-20T05:55:59.692Z",
-  "expires_at": "2026-12-27T05:55:59.692Z",
+  "issued_at": "2026-12-27T06:53:30.776Z",
+  "expires_at": "2027-01-03T06:53:30.776Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "82a302d011058b742e3147f13a987db63af1674359469d042cfd752b586dcda1",
+  "signature": "511af7d4e5e431035e34adf9d8d19adb8af9613ac15adb9660c45dd03e1a1c18",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-02099"
 }

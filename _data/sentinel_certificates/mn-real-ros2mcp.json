@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6490646",
+  "certificate_id": "MN-SC-2026-4618740",
   "skill_id": "mn-real-ros2mcp",
   "skill_name": "ros2_mcp",
-  "issued_at": "2026-12-20T06:01:30.646Z",
-  "expires_at": "2026-12-27T06:01:30.646Z",
+  "issued_at": "2026-12-27T06:56:58.740Z",
+  "expires_at": "2027-01-03T06:56:58.740Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "877227c63eebc24b899e5dd90c6895dd5ddd1fb6ea8baffd7ff9d703abfc2207",
+  "signature": "e376ca0feb8d9aef281e484eb597e4e117561a6cf00022763e86ec3f00ee3882",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-ros2mcp"
 }

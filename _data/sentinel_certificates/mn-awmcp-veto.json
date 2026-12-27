@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6368937",
+  "certificate_id": "MN-SC-2026-4549407",
   "skill_id": "mn-awmcp-veto",
   "skill_name": "veto",
-  "issued_at": "2026-12-20T05:59:28.937Z",
-  "expires_at": "2026-12-27T05:59:28.937Z",
+  "issued_at": "2026-12-27T06:55:49.407Z",
+  "expires_at": "2027-01-03T06:55:49.407Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "dd0bf34f6c4b91a05918cbb20d39c99e3ee0f95a35c6dc6201f8decf601946e2",
+  "signature": "b4d45d0e3934b4ffade2be1f7c9abd55ccfae40e4a4af572babd4473c79239f8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-veto"
 }

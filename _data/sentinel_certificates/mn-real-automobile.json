@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6493943",
+  "certificate_id": "MN-SC-2026-4620756",
   "skill_id": "mn-real-automobile",
   "skill_name": "auto-mobile",
-  "issued_at": "2026-12-20T06:01:33.943Z",
-  "expires_at": "2026-12-27T06:01:33.943Z",
+  "issued_at": "2026-12-27T06:57:00.756Z",
+  "expires_at": "2027-01-03T06:57:00.756Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e7707900790a56ee4b78ff5549946512397865136881538922e1132eb75f1f42",
+  "signature": "690b65e5efd5596442ba02c4d74e890f494807f9e3cc254f861feea960d3adfe",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-automobile"
 }

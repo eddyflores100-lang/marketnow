@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6154240",
+  "certificate_id": "MN-SC-2026-4406982",
   "skill_id": "mn-gen-01487",
   "skill_name": "boldsign-mcp",
-  "issued_at": "2026-12-20T05:55:54.240Z",
-  "expires_at": "2026-12-27T05:55:54.240Z",
+  "issued_at": "2026-12-27T06:53:26.982Z",
+  "expires_at": "2027-01-03T06:53:26.982Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3eb3de1b691f5e26f39592d8b830168b946b692e9239b9bc760064185b405f8a",
+  "signature": "1f95d7aab7fa53b5291f22fa282f0432c2458e7698c520d3ef5c6dee07c1d69b",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01487"
 }

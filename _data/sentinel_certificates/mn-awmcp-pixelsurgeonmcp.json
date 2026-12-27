@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6307021",
+  "certificate_id": "MN-SC-2026-4509609",
   "skill_id": "mn-awmcp-pixelsurgeonmcp",
   "skill_name": "pixel-surgeon-mcp",
-  "issued_at": "2026-12-20T05:58:27.021Z",
-  "expires_at": "2026-12-27T05:58:27.021Z",
+  "issued_at": "2026-12-27T06:55:09.609Z",
+  "expires_at": "2027-01-03T06:55:09.609Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "02a88096fcf5a433d600f433a9b6d77113972797ca7e2d709b467d80f093ab7e",
+  "signature": "6cbfbdc7df470c3f571bc537e88513b5ace07ef99c65584019bac41ea7f5e3ab",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-pixelsurgeonmcp"
 }

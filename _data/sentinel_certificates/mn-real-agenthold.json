@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6597088",
+  "certificate_id": "MN-SC-2026-4680156",
   "skill_id": "mn-real-agenthold",
   "skill_name": "agenthold",
-  "issued_at": "2026-12-20T06:03:17.088Z",
-  "expires_at": "2026-12-27T06:03:17.088Z",
+  "issued_at": "2026-12-27T06:58:00.156Z",
+  "expires_at": "2027-01-03T06:58:00.156Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3c3891e25d22bb27e3304456b8a1e5a740f1b1d10bdde553b45bca52d0342dfc",
+  "signature": "1ced25a9e4cb659964a9f1f301313c3b48a0664dc0049d9d053492b2534d140d",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-agenthold"
 }

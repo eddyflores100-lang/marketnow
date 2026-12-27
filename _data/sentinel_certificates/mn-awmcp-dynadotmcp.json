@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6347474",
+  "certificate_id": "MN-SC-2026-4535345",
   "skill_id": "mn-awmcp-dynadotmcp",
   "skill_name": "dynadot-mcp",
-  "issued_at": "2026-12-20T05:59:07.474Z",
-  "expires_at": "2026-12-27T05:59:07.474Z",
+  "issued_at": "2026-12-27T06:55:35.345Z",
+  "expires_at": "2027-01-03T06:55:35.345Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fbebe6521761dea1db86ec10eff83c54b5b9d32f5225c059579800e4997fbce2",
+  "signature": "d7528000400f56a03eed708bc35ed04c71a1cbc3e8c340d1f689a20a55e5ba03",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-dynadotmcp"
 }

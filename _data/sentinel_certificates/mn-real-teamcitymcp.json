@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6454343",
+  "certificate_id": "MN-SC-2026-4594364",
   "skill_id": "mn-real-teamcitymcp",
   "skill_name": "teamcity-mcp",
-  "issued_at": "2026-12-20T06:00:54.343Z",
-  "expires_at": "2026-12-27T06:00:54.343Z",
+  "issued_at": "2026-12-27T06:56:34.364Z",
+  "expires_at": "2027-01-03T06:56:34.364Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9a434195151d6c8060c0b8e5c6759004c1c719d301d03dc2f1e5ccafa71f23ff",
+  "signature": "f38cc4c9eada54edded12518aa9c2f130e65910974533858277afa862a039ba3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-teamcitymcp"
 }

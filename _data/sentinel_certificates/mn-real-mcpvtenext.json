@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6428901",
+  "certificate_id": "MN-SC-2026-4582322",
   "skill_id": "mn-real-mcpvtenext",
   "skill_name": "mcp-vtenext",
-  "issued_at": "2026-12-20T06:00:28.901Z",
-  "expires_at": "2026-12-27T06:00:28.901Z",
+  "issued_at": "2026-12-27T06:56:22.322Z",
+  "expires_at": "2027-01-03T06:56:22.322Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "03c06fac2dd55a9bbc80e1f217cccf1099f673ac075b6d22e73f3ef4991527d7",
+  "signature": "a26cfbd03915d270d01830b5d9d1e52ffde0c4cf8648ff9751383fa24ecfdab3",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpvtenext"
 }

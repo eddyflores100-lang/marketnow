@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6158290",
+  "certificate_id": "MN-SC-2026-4409740",
   "skill_id": "mn-gen-01921",
   "skill_name": "ciphertrust-manager-mcp-server",
-  "issued_at": "2026-12-20T05:55:58.290Z",
-  "expires_at": "2026-12-27T05:55:58.290Z",
+  "issued_at": "2026-12-27T06:53:29.740Z",
+  "expires_at": "2027-01-03T06:53:29.740Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0f24f50247cf6f12651aab7e4c3f7c140ac559d221dbf89840ace2dc128522b4",
+  "signature": "54132218c7ddaf32376b2a3db1e8a221c4b80a0c154d6f8eeac500f8d1688ad5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-01921"
 }

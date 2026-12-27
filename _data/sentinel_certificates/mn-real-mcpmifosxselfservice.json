@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6563951",
+  "certificate_id": "MN-SC-2026-4660121",
   "skill_id": "mn-real-mcpmifosxselfservice",
   "skill_name": "mcp-mifosx-self-service",
-  "issued_at": "2026-12-20T06:02:43.951Z",
-  "expires_at": "2026-12-27T06:02:43.951Z",
+  "issued_at": "2026-12-27T06:57:40.121Z",
+  "expires_at": "2027-01-03T06:57:40.121Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "887e1b77b735014516e66378a49dbce4b9419bc1c1080c3a418f581d330f1133",
+  "signature": "9e4bdde148489c95d3e1fd261484e74887f379fa20e31afe6d6b89902016f189",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mcpmifosxselfservice"
 }

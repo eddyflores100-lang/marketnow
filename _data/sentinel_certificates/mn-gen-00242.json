@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6142525",
+  "certificate_id": "MN-SC-2026-4398946",
   "skill_id": "mn-gen-00242",
   "skill_name": "agent-discovery-mcp",
-  "issued_at": "2026-12-20T05:55:42.525Z",
-  "expires_at": "2026-12-27T05:55:42.525Z",
+  "issued_at": "2026-12-27T06:53:18.946Z",
+  "expires_at": "2027-01-03T06:53:18.946Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "00a7156d6f823c1a160027353a0e3a61713becaa38681093aae678ae071f498b",
+  "signature": "70043c678a10e3df7abc9173ecb8991a7577c388d34a24870970409279d67ed4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00242"
 }

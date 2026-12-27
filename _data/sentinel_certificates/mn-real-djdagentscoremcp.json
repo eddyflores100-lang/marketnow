@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6541700",
+  "certificate_id": "MN-SC-2026-4648920",
   "skill_id": "mn-real-djdagentscoremcp",
   "skill_name": "djd-agent-score-mcp",
-  "issued_at": "2026-12-20T06:02:21.700Z",
-  "expires_at": "2026-12-27T06:02:21.700Z",
+  "issued_at": "2026-12-27T06:57:28.920Z",
+  "expires_at": "2027-01-03T06:57:28.920Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5f85b4efca4fed7ee14457e42ca38cfa3d8f1ac91bd3eeef506607ab9b1b2aad",
+  "signature": "6a3f0338db1fd0e36ce39a51e61aa9a5072b30fd40bafcb8579fd2add0ce01fd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-djdagentscoremcp"
 }

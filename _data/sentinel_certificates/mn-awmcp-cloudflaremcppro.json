@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6344396",
+  "certificate_id": "MN-SC-2026-4533734",
   "skill_id": "mn-awmcp-cloudflaremcppro",
   "skill_name": "cloudflare-mcp-pro",
-  "issued_at": "2026-12-20T05:59:04.396Z",
-  "expires_at": "2026-12-27T05:59:04.396Z",
+  "issued_at": "2026-12-27T06:55:33.734Z",
+  "expires_at": "2027-01-03T06:55:33.734Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9f0df0e918d9c8e64856138a42dd7da921add29dc0652ba8aac4c84e2a736430",
+  "signature": "52bf7df9c00bfe6017feede11ce02e23abb7d7ca2c18a653110be7f2fc3c8466",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-cloudflaremcppro"
 }

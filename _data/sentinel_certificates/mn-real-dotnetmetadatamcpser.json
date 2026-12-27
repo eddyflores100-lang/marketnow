@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6487293",
+  "certificate_id": "MN-SC-2026-4617136",
   "skill_id": "mn-real-dotnetmetadatamcpser",
   "skill_name": "DotNetMetadataMcpServer",
-  "issued_at": "2026-12-20T06:01:27.293Z",
-  "expires_at": "2026-12-27T06:01:27.293Z",
+  "issued_at": "2026-12-27T06:56:57.136Z",
+  "expires_at": "2027-01-03T06:56:57.136Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9045f639a1f35046fcdd89bdcdd66cef335f1e2af4a42cc53d701789eacbc97c",
+  "signature": "58656b3f3ba13b4fec089e7fd2b24a9a62185c1566dd22c581fe15744f065d8e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-dotnetmetadatamcpser"
 }

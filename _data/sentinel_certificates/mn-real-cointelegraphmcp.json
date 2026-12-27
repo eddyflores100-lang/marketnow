@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6544400",
+  "certificate_id": "MN-SC-2026-4651462",
   "skill_id": "mn-real-cointelegraphmcp",
   "skill_name": "cointelegraph-mcp",
-  "issued_at": "2026-12-20T06:02:24.400Z",
-  "expires_at": "2026-12-27T06:02:24.400Z",
+  "issued_at": "2026-12-27T06:57:31.462Z",
+  "expires_at": "2027-01-03T06:57:31.462Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1def37c261197b987d63931626862d3cf522c00da5a92f72a050aca579102b1f",
+  "signature": "890a16c902328327ff86f70131b84375635faabd5ca09ca90cb012967fc218da",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-cointelegraphmcp"
 }

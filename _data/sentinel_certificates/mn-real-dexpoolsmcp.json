@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6553219",
+  "certificate_id": "MN-SC-2026-4653881",
   "skill_id": "mn-real-dexpoolsmcp",
   "skill_name": "dex-pools-mcp",
-  "issued_at": "2026-12-20T06:02:33.219Z",
-  "expires_at": "2026-12-27T06:02:33.219Z",
+  "issued_at": "2026-12-27T06:57:33.881Z",
+  "expires_at": "2027-01-03T06:57:33.881Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3a8d1450051440a46a71d6532f38be1510509611ba0857c84cce4cacc9350be0",
+  "signature": "960a5e9e6c26774e6991b7fcf8807ae60b434b4d4a3658e394ba9edd69c9658e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-dexpoolsmcp"
 }

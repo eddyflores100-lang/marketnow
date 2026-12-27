@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6303332",
+  "certificate_id": "MN-SC-2026-4506983",
   "skill_id": "mn-awmcp-thirimcp",
   "skill_name": "thiri-mcp",
-  "issued_at": "2026-12-20T05:58:23.332Z",
-  "expires_at": "2026-12-27T05:58:23.332Z",
+  "issued_at": "2026-12-27T06:55:06.983Z",
+  "expires_at": "2027-01-03T06:55:06.983Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "e0f3332c536938772e8cb0499d46b44bcf2cc22d09f58dca80c3a24d7475da2b",
+  "signature": "0ecdf0d903f9a01c6efc99866fe3c063f8d6abcda255f2c13307b73bc0c30316",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-thirimcp"
 }

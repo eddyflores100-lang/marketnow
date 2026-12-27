@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6595084",
+  "certificate_id": "MN-SC-2026-4679017",
   "skill_id": "mn-real-iaipersonalmemoryeng",
   "skill_name": "iai-personal-memory-engine",
-  "issued_at": "2026-12-20T06:03:15.084Z",
-  "expires_at": "2026-12-27T06:03:15.084Z",
+  "issued_at": "2026-12-27T06:57:59.017Z",
+  "expires_at": "2027-01-03T06:57:59.017Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "d03754fefee2efde40172f99f08209311000f3fc84cc4bc771fb2ce44b8aa6d2",
+  "signature": "76b136a9d0744ca247580bc06dd16e204e412502f771be8d9c438c621051ebcd",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-iaipersonalmemoryeng"
 }

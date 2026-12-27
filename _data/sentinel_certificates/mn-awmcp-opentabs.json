@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6292411",
+  "certificate_id": "MN-SC-2026-4499285",
   "skill_id": "mn-awmcp-opentabs",
   "skill_name": "opentabs",
-  "issued_at": "2026-12-20T05:58:12.411Z",
-  "expires_at": "2026-12-27T05:58:12.411Z",
+  "issued_at": "2026-12-27T06:54:59.285Z",
+  "expires_at": "2027-01-03T06:54:59.285Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5714368779c8bfccd43945d83e50dec251c24fe167fe1b48e0c5cec4713e6592",
+  "signature": "aab2ca16688eccdf3377e487bf48feae52752b1736edc2d3760db3c5fe5a1060",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-opentabs"
 }

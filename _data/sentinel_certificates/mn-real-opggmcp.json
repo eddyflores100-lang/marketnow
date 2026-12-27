@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6585289",
+  "certificate_id": "MN-SC-2026-4673414",
   "skill_id": "mn-real-opggmcp",
   "skill_name": "opgg-mcp",
-  "issued_at": "2026-12-20T06:03:05.289Z",
-  "expires_at": "2026-12-27T06:03:05.289Z",
+  "issued_at": "2026-12-27T06:57:53.414Z",
+  "expires_at": "2027-01-03T06:57:53.414Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "2da6d996053db07b87dd8c302d56d9919e238dad3c934c667fc843e6438cb78b",
+  "signature": "1bec380c059d1818f6d761188e5c51e4ac46c5ea3e436ea2c9b0fb399a5658d5",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-opggmcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6190381",
+  "certificate_id": "MN-SC-2026-4431396",
   "skill_id": "mn-gen-04926",
   "skill_name": "hn-server",
-  "issued_at": "2026-12-20T05:56:30.381Z",
-  "expires_at": "2026-12-27T05:56:30.381Z",
+  "issued_at": "2026-12-27T06:53:51.396Z",
+  "expires_at": "2027-01-03T06:53:51.396Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "6e08f71ecbfc902a656a1c52a8d2a8f38e98408594e198423ae448703f9f8475",
+  "signature": "b2908a1d1e145862b026f9684922055ee1a97991a52c321919dab5bd695d6343",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-04926"
 }

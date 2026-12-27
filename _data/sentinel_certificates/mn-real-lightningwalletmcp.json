@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6558982",
+  "certificate_id": "MN-SC-2026-4657179",
   "skill_id": "mn-real-lightningwalletmcp",
   "skill_name": "lightning-wallet-mcp",
-  "issued_at": "2026-12-20T06:02:38.982Z",
-  "expires_at": "2026-12-27T06:02:38.982Z",
+  "issued_at": "2026-12-27T06:57:37.179Z",
+  "expires_at": "2027-01-03T06:57:37.179Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fa57989a407e81575bc3c24a9ab0736d8f0598e871765a7fd77d26487a6b2122",
+  "signature": "66c0f3fe597abe9917c3f243ad1546d5713dea9cb50845814f4cd993eac04f07",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-lightningwalletmcp"
 }

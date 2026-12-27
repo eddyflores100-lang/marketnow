@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6528163",
+  "certificate_id": "MN-SC-2026-4640554",
   "skill_id": "mn-real-heliummcp",
   "skill_name": "helium-mcp",
-  "issued_at": "2026-12-20T06:02:08.163Z",
-  "expires_at": "2026-12-27T06:02:08.163Z",
+  "issued_at": "2026-12-27T06:57:20.554Z",
+  "expires_at": "2027-01-03T06:57:20.554Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "af068540cb01cf6a2c59257948f77c39626cabfd7463516ec86771a375cabbad",
+  "signature": "679016b9014d2db7a157da0d276d62cc5e423007470f1f152d4b51c3b1f6bd90",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-heliummcp"
 }

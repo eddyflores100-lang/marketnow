@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6289303",
+  "certificate_id": "MN-SC-2026-4497259",
   "skill_id": "mn-awmcp-katzilla",
   "skill_name": "katzilla",
-  "issued_at": "2026-12-20T05:58:09.303Z",
-  "expires_at": "2026-12-27T05:58:09.303Z",
+  "issued_at": "2026-12-27T06:54:57.259Z",
+  "expires_at": "2027-01-03T06:54:57.259Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0f6a661ecb48d9dca6c5d482b2e47845b7b89af8194fdc6550fe592df924be3a",
+  "signature": "99f68eae80b552f3696dd102bd482d4a24483e6f68885efe5133e992c029030e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-katzilla"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6606742",
+  "certificate_id": "MN-SC-2026-4686028",
   "skill_id": "mn-real-nebulamind",
   "skill_name": "NebulaMind",
-  "issued_at": "2026-12-20T06:03:26.742Z",
-  "expires_at": "2026-12-27T06:03:26.742Z",
+  "issued_at": "2026-12-27T06:58:06.028Z",
+  "expires_at": "2027-01-03T06:58:06.028Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9d2b179834ed6054c2cff392ab2360a0916b7dcee28625d6eb18b8decb12ecb2",
+  "signature": "04ffb4caae39a192c7451658bf88c11134e87be6b556624bb4e583e925fc990e",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-nebulamind"
 }

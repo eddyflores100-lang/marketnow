@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6195539",
+  "certificate_id": "MN-SC-2026-4434583",
   "skill_id": "mn-gen-05359",
   "skill_name": "jupiter-mcp",
-  "issued_at": "2026-12-20T05:56:35.539Z",
-  "expires_at": "2026-12-27T05:56:35.539Z",
+  "issued_at": "2026-12-27T06:53:54.583Z",
+  "expires_at": "2027-01-03T06:53:54.583Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "12ae3f08ee4b1ac610b3ec29e3e22c25a938508dce82b2f86fc09e12dedb3a6c",
+  "signature": "6020b3136b4fee2f79a2e0a0b3ab3f8e1d0cab76b43cc922cdebb9f365ac7dd4",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-05359"
 }

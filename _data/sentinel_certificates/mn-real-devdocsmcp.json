@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6468437",
+  "certificate_id": "MN-SC-2026-4602072",
   "skill_id": "mn-real-devdocsmcp",
   "skill_name": "DevDocs-MCP",
-  "issued_at": "2026-12-20T06:01:08.437Z",
-  "expires_at": "2026-12-27T06:01:08.437Z",
+  "issued_at": "2026-12-27T06:56:42.072Z",
+  "expires_at": "2027-01-03T06:56:42.072Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "600341abb23894678c1ddf96a890f90c2e408075dc618649242755e6de8cedee",
+  "signature": "79d449407ade01ad5809a680dfe58f6d3490c8ad6ae58d0e0f294a170e083145",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-devdocsmcp"
 }

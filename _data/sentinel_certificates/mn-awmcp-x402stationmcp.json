@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6294471",
+  "certificate_id": "MN-SC-2026-4500791",
   "skill_id": "mn-awmcp-x402stationmcp",
   "skill_name": "x402station-mcp",
-  "issued_at": "2026-12-20T05:58:14.471Z",
-  "expires_at": "2026-12-27T05:58:14.471Z",
+  "issued_at": "2026-12-27T06:55:00.791Z",
+  "expires_at": "2027-01-03T06:55:00.791Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fc35d51a5ad0b247609af7e8f8e992623766ee729ea653bdb76e3dd74324f5b8",
+  "signature": "1e5956048eff60a285796513600ab8cb1193564daa0a321d62433c80f6192504",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-x402stationmcp"
 }

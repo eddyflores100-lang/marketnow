@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6436751",
+  "certificate_id": "MN-SC-2026-4586825",
   "skill_id": "mn-real-aidevanalytics",
   "skill_name": "ai-dev-analytics",
-  "issued_at": "2026-12-20T06:00:36.751Z",
-  "expires_at": "2026-12-27T06:00:36.751Z",
+  "issued_at": "2026-12-27T06:56:26.825Z",
+  "expires_at": "2027-01-03T06:56:26.825Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "8bc4275eb73aa0f0c577c6635f9694adfcc9dd8b0d7cf31d19b912a07d9b1dc0",
+  "signature": "a3d431d6f784cca3939dfeb509426f3596d6dc55bfd0999021ed3391b0964fcf",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-aidevanalytics"
 }

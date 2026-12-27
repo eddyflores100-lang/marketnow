@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6463019",
+  "certificate_id": "MN-SC-2026-4599126",
   "skill_id": "mn-real-lightcms",
   "skill_name": "lightcms",
-  "issued_at": "2026-12-20T06:01:03.019Z",
-  "expires_at": "2026-12-27T06:01:03.019Z",
+  "issued_at": "2026-12-27T06:56:39.126Z",
+  "expires_at": "2027-01-03T06:56:39.126Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "68d553203e0c8c2105f69209f0d77dc25a731d405134570c83360e09e03670f5",
+  "signature": "48a9d85cf309c46ab820a38507a37aeb4319390908a1c4619b72e6ef3c87b860",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-lightcms"
 }

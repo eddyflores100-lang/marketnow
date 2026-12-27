@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6532049",
+  "certificate_id": "MN-SC-2026-4642813",
   "skill_id": "mn-real-agentwalletmcp",
   "skill_name": "agentwallet-mcp",
-  "issued_at": "2026-12-20T06:02:12.049Z",
-  "expires_at": "2026-12-27T06:02:12.049Z",
+  "issued_at": "2026-12-27T06:57:22.813Z",
+  "expires_at": "2027-01-03T06:57:22.813Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "52dabd56c506c09a309a84014618ba1b198ce68d7aedec3746f690b747d93545",
+  "signature": "3cd48623e4a66e21c763d1c7ebdec8b16179903c8a869ce4fb8cb16e19567253",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-agentwalletmcp"
 }

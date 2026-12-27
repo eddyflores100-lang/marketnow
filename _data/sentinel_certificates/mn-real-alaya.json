@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6611998",
+  "certificate_id": "MN-SC-2026-4688890",
   "skill_id": "mn-real-alaya",
   "skill_name": "alaya",
-  "issued_at": "2026-12-20T06:03:31.998Z",
-  "expires_at": "2026-12-27T06:03:31.998Z",
+  "issued_at": "2026-12-27T06:58:08.890Z",
+  "expires_at": "2027-01-03T06:58:08.890Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "f6f4b8d53495f7f6fe8d0df5d5760f82a49b1a9bb810641280a4a047f6ad0478",
+  "signature": "bcc1e3086ebcd682e4ed3f98a678803e27348bae40d42f173e280b669154c93a",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-alaya"
 }

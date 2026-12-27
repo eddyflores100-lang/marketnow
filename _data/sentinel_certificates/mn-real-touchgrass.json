@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6512402",
+  "certificate_id": "MN-SC-2026-4631176",
   "skill_id": "mn-real-touchgrass",
   "skill_name": "touch-grass",
-  "issued_at": "2026-12-20T06:01:52.402Z",
-  "expires_at": "2026-12-27T06:01:52.402Z",
+  "issued_at": "2026-12-27T06:57:11.176Z",
+  "expires_at": "2027-01-03T06:57:11.176Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "ae362d4f5fe04b0f3479f04e1e8835bbccfe4989a995bb8909e17c980d726eaa",
+  "signature": "2072f7fae0773de8135d468d23b08154bc59eea1ffca4b2d6f9e7dd98af17f17",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-touchgrass"
 }

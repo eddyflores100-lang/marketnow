@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6304628",
+  "certificate_id": "MN-SC-2026-4507874",
   "skill_id": "mn-awmcp-discogsmcpserver",
   "skill_name": "discogs-mcp-server",
-  "issued_at": "2026-12-20T05:58:24.628Z",
-  "expires_at": "2026-12-27T05:58:24.628Z",
+  "issued_at": "2026-12-27T06:55:07.874Z",
+  "expires_at": "2027-01-03T06:55:07.874Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5c52921bf460bf5de1d36d5d7cf188bd7da7cea2133889a32098343ebffe05b3",
+  "signature": "c1e6a1c45bf8eecd8d256421e8dd0c0011a3d31f6d2373deb640158d55ea9965",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-discogsmcpserver"
 }

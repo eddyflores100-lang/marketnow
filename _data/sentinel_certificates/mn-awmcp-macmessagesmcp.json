@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6382227",
+  "certificate_id": "MN-SC-2026-4558143",
   "skill_id": "mn-awmcp-macmessagesmcp",
   "skill_name": "mac_messages_mcp",
-  "issued_at": "2026-12-20T05:59:42.227Z",
-  "expires_at": "2026-12-27T05:59:42.227Z",
+  "issued_at": "2026-12-27T06:55:58.143Z",
+  "expires_at": "2027-01-03T06:55:58.143Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a16172a60d4c8bc899201afd4fea261de8aa9f0fa4f23e28b03c122ea9967033",
+  "signature": "e6b426ed48646b98a13fa2f4bf12c4ffd62192570dc869e42bb23a43f4f1d3af",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-macmessagesmcp"
 }

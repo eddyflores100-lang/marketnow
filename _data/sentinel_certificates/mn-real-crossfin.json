@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6526041",
+  "certificate_id": "MN-SC-2026-4639250",
   "skill_id": "mn-real-crossfin",
   "skill_name": "crossfin",
-  "issued_at": "2026-12-20T06:02:06.041Z",
-  "expires_at": "2026-12-27T06:02:06.041Z",
+  "issued_at": "2026-12-27T06:57:19.250Z",
+  "expires_at": "2027-01-03T06:57:19.250Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5d1b326421de6af595708ed3ed8385e6c8a003f608b1f735755686190701a3fe",
+  "signature": "ac3c3305da499c2ac66602447890e70d0658a01f9b0075aff6f30c2370d97d69",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-crossfin"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6145918",
+  "certificate_id": "MN-SC-2026-4401347",
   "skill_id": "mn-ai-00589",
   "skill_name": "aibolit-mcp-server",
-  "issued_at": "2026-12-20T05:55:45.918Z",
-  "expires_at": "2026-12-27T05:55:45.918Z",
+  "issued_at": "2026-12-27T06:53:21.347Z",
+  "expires_at": "2027-01-03T06:53:21.347Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "1831541f4105323c7477ad18a4d0fda0931fa83997a2a3a64f81be5336797312",
+  "signature": "9ff0dbfea6e2be556694f12a25eb3a17947ceed12394a5cf04a0d4d7ca5147cf",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-ai-00589"
 }

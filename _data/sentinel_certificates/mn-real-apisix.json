@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6448803",
+  "certificate_id": "MN-SC-2026-4591035",
   "skill_id": "mn-real-apisix",
   "skill_name": "apisix",
-  "issued_at": "2026-12-20T06:00:48.803Z",
-  "expires_at": "2026-12-27T06:00:48.803Z",
+  "issued_at": "2026-12-27T06:56:31.035Z",
+  "expires_at": "2027-01-03T06:56:31.035Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "3e85e4a9a2dede72da49d637adf1a85e6f34ebf1bcec0301e32c3c4f1cdafac9",
+  "signature": "78604e513f2d2e1b9c0ddf92f890b0729a9acf1088e692897b3a00c8ab5ca514",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-apisix"
 }

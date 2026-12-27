@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6362008",
+  "certificate_id": "MN-SC-2026-4544712",
   "skill_id": "mn-awmcp-netopsmcp",
   "skill_name": "netops-mcp",
-  "issued_at": "2026-12-20T05:59:22.008Z",
-  "expires_at": "2026-12-27T05:59:22.008Z",
+  "issued_at": "2026-12-27T06:55:44.712Z",
+  "expires_at": "2027-01-03T06:55:44.712Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0d3ca6601df0f77d5e48fe45c599226f210e1e760b9285a5910cd3a2be7cbeaf",
+  "signature": "3c6c9865e38f1ad387b5f25e8398ef227affa51d1db5e55ebc9e4d34e454d541",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-netopsmcp"
 }

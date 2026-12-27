@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6143470",
+  "certificate_id": "MN-SC-2026-4399609",
   "skill_id": "mn-gen-00292",
   "skill_name": "agent-skill-loader",
-  "issued_at": "2026-12-20T05:55:43.470Z",
-  "expires_at": "2026-12-27T05:55:43.470Z",
+  "issued_at": "2026-12-27T06:53:19.609Z",
+  "expires_at": "2027-01-03T06:53:19.609Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "0f208bd2b2f0440f19c65a1af080542e34d67c98e831ab45c59b41a770a50a9a",
+  "signature": "676a7affd50937097bac6c3f9324c1726f9acf699917582b2bfd4d89c6c0cf76",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-00292"
 }

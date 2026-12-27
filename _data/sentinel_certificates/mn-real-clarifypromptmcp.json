@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6468319",
+  "certificate_id": "MN-SC-2026-4602010",
   "skill_id": "mn-real-clarifypromptmcp",
   "skill_name": "clarifyprompt-mcp",
-  "issued_at": "2026-12-20T06:01:08.319Z",
-  "expires_at": "2026-12-27T06:01:08.319Z",
+  "issued_at": "2026-12-27T06:56:42.010Z",
+  "expires_at": "2027-01-03T06:56:42.010Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "541104218d02123cb8112a66f41a173077ce9dfaba10869b12f4b9730184875b",
+  "signature": "4976b127792cf9e27551e7daa06bbc6e3f30bb0014ef638a9097f32ab43b1759",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-clarifypromptmcp"
 }

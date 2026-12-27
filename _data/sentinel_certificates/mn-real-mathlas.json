@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6499961",
+  "certificate_id": "MN-SC-2026-4624030",
   "skill_id": "mn-real-mathlas",
   "skill_name": "mathlas",
-  "issued_at": "2026-12-20T06:01:39.961Z",
-  "expires_at": "2026-12-27T06:01:39.961Z",
+  "issued_at": "2026-12-27T06:57:04.030Z",
+  "expires_at": "2027-01-03T06:57:04.030Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "c6182da7bdcded7dec6bdc6ebb6be03247a2e28211d19881a1778045b52f4b51",
+  "signature": "69c1badb1accebc6f48f61eff3c8a8850a08410b60fed64715b8d0c2ac4fe829",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-mathlas"
 }

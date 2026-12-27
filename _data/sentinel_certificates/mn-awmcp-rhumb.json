@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6294999",
+  "certificate_id": "MN-SC-2026-4501245",
   "skill_id": "mn-awmcp-rhumb",
   "skill_name": "rhumb",
-  "issued_at": "2026-12-20T05:58:14.999Z",
-  "expires_at": "2026-12-27T05:58:14.999Z",
+  "issued_at": "2026-12-27T06:55:01.245Z",
+  "expires_at": "2027-01-03T06:55:01.245Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 5,
   "max_score": 10,
@@ -33,7 +33,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a54b4c618218ba8b0774a86c121590cfa290b748473f3858660af84dd788ed50",
+  "signature": "ba2c31a9c7e10508c74924f29e3a626a6ffb7d7ed9312e5de2288d3ef05e9be8",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-rhumb"
 }

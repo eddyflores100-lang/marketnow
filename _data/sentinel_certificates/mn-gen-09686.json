@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6234693",
+  "certificate_id": "MN-SC-2026-4460238",
   "skill_id": "mn-gen-09686",
   "skill_name": "mcp-opennutrition",
-  "issued_at": "2026-12-20T05:57:14.693Z",
-  "expires_at": "2026-12-27T05:57:14.693Z",
+  "issued_at": "2026-12-27T06:54:20.238Z",
+  "expires_at": "2027-01-03T06:54:20.238Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 8,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5d262b2f986cff590fc8d1928f847221bb0c3c4d78446d8dd92bb22fe5dcdd26",
+  "signature": "8d38e7de962bf6907b58dde5c82d19ee69de75d087c71a5ec3cec6f56f6a0879",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-09686"
 }

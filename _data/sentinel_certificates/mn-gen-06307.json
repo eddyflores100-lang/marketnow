@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6203058",
+  "certificate_id": "MN-SC-2026-4439221",
   "skill_id": "mn-gen-06307",
   "skill_name": "brave-search-mcp",
-  "issued_at": "2026-12-20T05:56:43.058Z",
-  "expires_at": "2026-12-27T05:56:43.058Z",
+  "issued_at": "2026-12-27T06:53:59.221Z",
+  "expires_at": "2027-01-03T06:53:59.221Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "a6c955858c936972c46ad39ec475dc5f9d5a631e004838cbf2f44a70a3ce8b09",
+  "signature": "2db0d95c8fd965e4a82de345b6b20d2be8ebf70bf31e73d1185f4ce8e2876429",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-gen-06307"
 }

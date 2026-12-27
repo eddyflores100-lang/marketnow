@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6386991",
+  "certificate_id": "MN-SC-2026-4561440",
   "skill_id": "mn-awmcp-resendemailmcp",
   "skill_name": "resend-email-mcp",
-  "issued_at": "2026-12-20T05:59:46.991Z",
-  "expires_at": "2026-12-27T05:59:46.991Z",
+  "issued_at": "2026-12-27T06:56:01.440Z",
+  "expires_at": "2027-01-03T06:56:01.440Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "fe4777e7a9210d8fb72b607d48d179f54b97288a4dcb3932f2b892f3bde41917",
+  "signature": "6c24fe01e66cbec1eb13654f38bbb73239603cb709a7566108ced6cd2183ccef",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-awmcp-resendemailmcp"
 }

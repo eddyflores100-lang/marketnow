@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6404458",
+  "certificate_id": "MN-SC-2026-4571592",
   "skill_id": "mn-real-imessagemcp",
   "skill_name": "imessage-mcp",
-  "issued_at": "2026-12-20T06:00:04.458Z",
-  "expires_at": "2026-12-27T06:00:04.458Z",
+  "issued_at": "2026-12-27T06:56:11.592Z",
+  "expires_at": "2027-01-03T06:56:11.592Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "9e905541f1ac579d3b53cb7d91613613d36f6f3fe2087dae9f3ce13297c09db0",
+  "signature": "68df80f69b1f205bf372f6004565d0f00a844246079b752280bfd1f27e853b85",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-imessagemcp"
 }

@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6479457",
+  "certificate_id": "MN-SC-2026-4608191",
   "skill_id": "mn-real-sharplensmcp",
   "skill_name": "sharplens-mcp",
-  "issued_at": "2026-12-20T06:01:19.457Z",
-  "expires_at": "2026-12-27T06:01:19.457Z",
+  "issued_at": "2026-12-27T06:56:48.191Z",
+  "expires_at": "2027-01-03T06:56:48.191Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "5f01355d4a309dfaa0635f95952f231a0ecd0f17a1b5592882dcd5db45a96499",
+  "signature": "b3ac6c91ae6d55de347bc0872825055ee51474d3097aa222eedbbf376f6e4481",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-real-sharplensmcp"
 }

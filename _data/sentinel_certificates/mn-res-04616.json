@@ -1,9 +1,9 @@
 {
-  "certificate_id": "MN-SC-2026-6187885",
+  "certificate_id": "MN-SC-2026-4429715",
   "skill_id": "mn-res-04616",
   "skill_name": "google-calendar-mcp",
-  "issued_at": "2026-12-20T05:56:27.885Z",
-  "expires_at": "2026-12-27T05:56:27.885Z",
+  "issued_at": "2026-12-27T06:53:49.715Z",
+  "expires_at": "2027-01-03T06:53:49.715Z",
   "auditor": "Sentinel L1.5 + L1.6 + L2",
   "overall_score": 9,
   "max_score": 10,
@@ -32,7 +32,7 @@
     "reason": "artifact hash not resolved at signing time (no L2 scan row for this skill)"
   },
   "cert_v": 2,
-  "signature": "544d66fc571914cbe5475e70a165e8a22ef582d7f5ee2b30d6d3448ccccb3f16",
+  "signature": "46088bec520412340d2b977b470a91e2bb71d3345ed617d5e576f85280e3dcbc",
   "signature_algorithm": "SHA-256",
   "verification_url": "https://marketnow.site/api/audit-skill?certificate=1&skillId=mn-res-04616"
 }
