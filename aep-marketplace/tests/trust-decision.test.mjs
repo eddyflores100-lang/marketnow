@@ -85,3 +85,24 @@ test('real candidate has valid signature but cannot authorize a production trust
  assert.equal(registryFresh(a,k,Date.parse(a.next_update)+1,{allowPreview:true}),false);
  assert.equal((await enforceTrustDecision(result,payload,{crl:a,registryKey:k,now:t,lookup})).valid,false);
 });
+
+test('independent release key verifies only the immutable preview transition',async()=>{
+ const {readFileSync}=await import('node:fs');
+ const {verifyPreviewTransition}=await import('../lib/anchor-transition.mjs');
+ const root=new URL('../public/uta/revocations/',import.meta.url);
+ const b=file=>readFileSync(new URL(file,root));
+ const parse=file=>JSON.parse(b(file));
+ const doc=parse('transition-preview.json');
+ const opts={releaseKey:JSON.parse(readFileSync(new URL('../../_data/releases/release-public-key.json',import.meta.url))),previousKey:parse('history/mn-revoc-002/registry-key.json'),nextKey:REGISTRY_KEY,previousCRLBytes:b('history/mn-revoc-002/crl.json'),previousKeyBytes:b('history/mn-revoc-002/registry-key.json'),currentCRL:CRL,now:Date.parse(doc.statement.issued_at)+1000};
+ assert.equal(verifyPreviewTransition(doc,opts),true);
+ for(const changes of [{production_authorized:true},{scope:'production'},{old_key_continuity_signature:true},{old_anchor:{key_id:'wrong'}},{new_anchor:{key_id:'wrong'}},{new_crl_signed_payload_sha256:'0'.repeat(64)},{expires_at:'2030-01-01T00:00:00Z'}]){
+  assert.equal(verifyPreviewTransition({...doc,statement:{...doc.statement,...changes}},opts),false);
+ }
+ assert.equal(verifyPreviewTransition({...doc,signature:{...doc.signature,value:'00'.repeat(64)}},opts),false);
+ assert.equal(verifyPreviewTransition(doc,{...opts,now:Date.parse(doc.statement.expires_at)+1}),false);
+ assert.equal(verifyPreviewTransition(doc,{...opts,previousCRLBytes:Buffer.from('altered')}),false);
+ assert.equal(verifyPreviewTransition(doc,{...opts,previousKeyBytes:Buffer.from('altered')}),false);
+ assert.equal(verifyPreviewTransition(doc,{...opts,nextKey:{...opts.nextKey,rotation_status:undefined}}),false);
+ assert.equal(verifyPreviewTransition(doc,{...opts,releaseKey:{...opts.releaseKey,public_key_pem:'invalid'}}),false);
+ assert.equal(registryFresh(CRL,REGISTRY_KEY,opts.now),false);
+});

@@ -33,6 +33,7 @@ import { readFileSync, existsSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { registryFresh } from '../lib/trust-decision.mjs';
+import { verifyPreviewTransition } from '../lib/anchor-transition.mjs';
 import { CRL, REGISTRY_KEY } from '../lib/revocations-data.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url))); // aep-marketplace/
@@ -162,9 +163,20 @@ try {
 try {
   if (!registryFresh(CRL, REGISTRY_KEY, Date.now(), {allowPreview:true})) log('✗','CRL-FRESH','Signed revocation registry invalid or expired; authentic renewal required before release');
   else log('✓','CRL-FRESH','Signed revocation registry cryptographically verified and current');
-  if (REGISTRY_KEY.rotation_status === 'preview-only' || CRL.registry_key?.rotation_status === 'preview-only')
-    log('✗','CRL-ROTATION-TRUST','Preview-only key rotation; independent trust-anchor transition and production authorization required before release');
-  else log('✓','CRL-ROTATION-TRUST','No preview-only key rotation present');
+  if (REGISTRY_KEY.rotation_status === 'preview-only' || CRL.registry_key?.rotation_status === 'preview-only') {
+    try {
+      const root = 'public/uta/revocations/';
+      const hist = root + 'history/mn-revoc-002/';
+      const proof = verifyPreviewTransition(j(root+'transition-preview.json'), {
+        releaseKey:j('../_data/releases/release-public-key.json'),previousKey:j(hist+'registry-key.json'),
+        nextKey:REGISTRY_KEY,previousCRLBytes:readFileSync(join(ROOT,hist+'crl.json')),
+        previousKeyBytes:readFileSync(join(ROOT,hist+'registry-key.json')),currentCRL:CRL
+      });
+      if (proof) log('✓','CRL-PREVIEW-PROOF','Independent release-key signature binds preview anchor transition, history, scope, and expiry');
+      else log('✗','CRL-PREVIEW-PROOF','Invalid preview transition evidence');
+    } catch(e) {log('✗','CRL-PREVIEW-PROOF',e.message)}
+    log('✗','CRL-ROTATION-TRUST','Preview-only key rotation; clients must independently adopt the anchor and production authorization remains required');
+  } else log('✓','CRL-ROTATION-TRUST','No preview-only key rotation present');
 } catch(e) { log('✗','CRL-FRESH',e.message); }
 
 // ── Gate 6: dumps prohibidos de F-06 no pueden volver ──────────────────────
