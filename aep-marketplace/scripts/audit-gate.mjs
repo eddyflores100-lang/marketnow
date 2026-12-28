@@ -160,8 +160,11 @@ try {
 
 // A stale registry is an actual release blocker, not evidence of good standing.
 try {
-  if (!registryFresh(CRL, REGISTRY_KEY)) log('✗','CRL-FRESH','Signed revocation registry invalid or expired; authentic renewal required before release');
+  if (!registryFresh(CRL, REGISTRY_KEY, Date.now(), {allowPreview:true})) log('✗','CRL-FRESH','Signed revocation registry invalid or expired; authentic renewal required before release');
   else log('✓','CRL-FRESH','Signed revocation registry cryptographically verified and current');
+  if (REGISTRY_KEY.rotation_status === 'preview-only' || CRL.registry_key?.rotation_status === 'preview-only')
+    log('✗','CRL-ROTATION-TRUST','Preview-only key rotation; independent trust-anchor transition and production authorization required before release');
+  else log('✓','CRL-ROTATION-TRUST','No preview-only key rotation present');
 } catch(e) { log('✗','CRL-FRESH',e.message); }
 
 // ── Gate 6: dumps prohibidos de F-06 no pueden volver ──────────────────────

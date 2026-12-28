@@ -63,3 +63,25 @@ test('public issuance creates unsigned preview only',async()=>{
  assert.equal(x.returned.issuance_mode,'UNSIGNED_PREVIEW');
  assert.deepEqual(x.returned.credentials['atc-v3'].signatures,[]);
 });
+
+test('real candidate has valid signature but cannot authorize a production trust decision',async()=>{
+ const {readFileSync}=await import('node:fs');
+ const root=new URL('../public/uta/revocations/',import.meta.url);
+ const read=(file)=>JSON.parse(readFileSync(new URL(file,root),'utf8'));
+ const a=read('crl.json'), k=read('registry-key.json');
+ const old=read('history/mn-revoc-002/crl.json'), oldKey=read('history/mn-revoc-002/registry-key.json');
+ const t=Date.parse(a.this_update)+1000, hist=Date.parse(old.this_update)+1000;
+ assert.deepEqual(CRL,a);assert.deepEqual(REGISTRY_KEY,k);
+ assert.equal(registryFresh(old,oldKey,hist),true);
+ assert.equal(registryFresh(old,oldKey,t),false);
+ assert.deepEqual(a.entries,old.entries);
+ assert.deepEqual(a.ca_key_status,old.ca_key_status);
+ assert.equal(registryFresh(a,k,t,{allowPreview:true}),true);
+ assert.equal(registryFresh(a,k,t),false);
+ assert.equal(registryFresh(a,oldKey,t,{allowPreview:true}),false);
+ assert.equal(registryFresh(a,{...k,rotation_status:undefined},t,{allowPreview:true}),false);
+ assert.equal(registryFresh({...a,registry_key:{...a.registry_key,rotation_status:undefined}},k,t,{allowPreview:true}),false);
+ assert.equal(registryFresh({...a,entries:a.entries.slice(1)},k,t,{allowPreview:true}),false);
+ assert.equal(registryFresh(a,k,Date.parse(a.next_update)+1,{allowPreview:true}),false);
+ assert.equal((await enforceTrustDecision(result,payload,{crl:a,registryKey:k,now:t,lookup})).valid,false);
+});

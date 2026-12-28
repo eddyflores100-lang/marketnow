@@ -7,10 +7,15 @@ function jcs(value) {
   return '{' + Object.keys(value).sort().map(k => JSON.stringify(k) + ':' + jcs(value[k])).join(',') + '}';
 }
 
-export function registryFresh(crl, registryKey, now = Date.now()) {
+export function registryFresh(crl, registryKey, now = Date.now(), { allowPreview = false } = {}) {
   try {
     const { signature, ...payload } = crl;
     const start = Date.parse(payload.this_update), end = Date.parse(payload.next_update);
+    const keyStage = registryKey.rotation_status, signedStage = payload.registry_key?.rotation_status;
+    // A new self-signed anchor is not a trusted transition. Even if a caller
+    // strips the external preview marker, the signed payload retains it.
+    if (keyStage !== signedStage || (keyStage && keyStage !== 'preview-only')) return false;
+    if (keyStage === 'preview-only' && !allowPreview) return false;
     if (payload.format !== 'MNR-CRL-1.0' || !Number.isFinite(start) || !Number.isFinite(end)
         || start > now || end <= now || start >= end
         || payload.registry_key?.key_id !== registryKey.key_id
