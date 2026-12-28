@@ -1,0 +1,26 @@
+{
+  "format": "MNR-ANCHOR-TRANSITION-PREVIEW-1.0",
+  "issuer": "AliceLabs LLC / MarketNow",
+  "source_commit": "15858660a71edc3d0b82e5529a4d6e4c1466cf72",
+  "scope": "preview-only",
+  "production_authorized": false,
+  "old_anchor": {
+    "key_id": "mn-revoc-002",
+    "spki_sha256": "bd42948678b346f52eda7b739b035753e03a7d6ebd1532cb85f6669a83650afd"
+  },
+  "new_anchor": {
+    "key_id": "mn-revoc-003",
+    "spki_sha256": "e2ac3b7324fa7b1170677a67c245733a11478aa3f8cccba042eb5b3548ddd14c"
+  },
+  "new_crl_signed_payload_sha256": "9bc4eadfaf717b6a84f558668e78b06bfd34d83e67a7ba12a8ca5ffef4c7fe41",
+  "old_crl_sha256": "5fbcd5a376971787149cb7a28857258d440fee87662eaac270d2c8c73b945a67",
+  "historical_anchor_sha256": "bd8bc70239dbaf15c92639972d6c67431d67880088ab857b2a4bb2cf6afb0cff",
+  "release_authority": {
+    "key_id": "mn-release-001",
+    "spki_sha256": "fa427aba978b0ff2a06d978a4b7b91942670c12208bee02d0ce5c2b7356eac20"
+  },
+  "old_key_continuity_signature": false,
+  "issued_at": "2026-12-28T19:09:04.439Z",
+  "expires_at": "2027-01-04T19:01:47.425Z",
+  "notice": "Owner-approved test evidence only. Does not authorize production or automatically establish trust in old-key-pinned clients."
+}
