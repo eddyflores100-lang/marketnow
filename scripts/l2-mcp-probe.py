@@ -20,7 +20,7 @@
 # The probe runs INSIDE the Docker container (or alongside it) and
 # communicates with the MCP server via its stdin/stdout.
 #
-# Usage: python3 scripts/l2-mcp-probe.py --command "node dist/index.js" --timeout 30
+# Usage: python3 scripts/l2-mcp-probe.py --sandbox-image mcp-audit-target --container-name mcp-audit-probe-1-1 --runtime runsc --timeout 30
 #
 # Output: /tmp/l2_output/probe_results.json
 
@@ -31,6 +31,7 @@ import os
 import time
 import signal
 import argparse
+import re
 from datetime import datetime
 
 # Adversarial inputs — one per category
@@ -150,6 +151,31 @@ def send_jsonrpc(proc, method, params=None, msg_id=None, timeout=5):
     return {"error": "timeout", "method": method, "msg_id": msg_id}
 
 
+def sandbox_command(image, container_name, runtime):
+    """Only a locally built image, no host command or untrusted Docker options."""
+    if image != "mcp-audit-target":
+        raise ValueError("unexpected audit image")
+    if not re.fullmatch(r"mcp-audit-probe-[0-9]+-[0-9]+", container_name):
+        raise ValueError("invalid audit container name")
+    argv = [
+        "docker", "run", "--rm", "-i", "--pull", "never", "--name", container_name,
+        "--network", "none", "--read-only", "--cap-drop", "ALL",
+        "--security-opt", "no-new-privileges", "--memory", "256m",
+        "--memory-swap", "0", "--cpus", "0.5", "--pids-limit", "64",
+        "--tmpfs", "/tmp:rw,size=64m", "--user", "1000:1000",
+    ]
+    if runtime == "runsc":
+        argv += ["--runtime", "runsc"]
+    elif runtime == "seccomp":
+        profile = "/tmp/l2_output/seccomp-l25.json"
+        if not os.path.isfile(profile):
+            raise ValueError("sandbox seccomp profile unavailable")
+        argv += ["--security-opt", "seccomp=" + profile]
+    else:
+        raise ValueError("unsupported audit runtime")
+    return argv + [image]
+
+
 def run_probe(command, timeout=30):
     """Run the full MCP probe against the server."""
     results = {
@@ -170,7 +196,7 @@ def run_probe(command, timeout=30):
     try:
         proc = subprocess.Popen(
             command,
-            shell=True,
+            shell=False,
             stdin=subprocess.PIPE,
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
@@ -342,13 +368,21 @@ def run_probe(command, timeout=30):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="L2 MCP Active Probe")
-    parser.add_argument("--command", required=True, help="Command to start the MCP server")
+    parser.add_argument("--sandbox-image", required=True, choices=["mcp-audit-target"])
+    parser.add_argument("--container-name", required=True)
+    parser.add_argument("--runtime", required=True, choices=["runsc", "seccomp"])
     parser.add_argument("--timeout", type=int, default=30, help="Total timeout in seconds")
     parser.add_argument("--output", default="/tmp/l2_output/probe_results.json", help="Output file")
 
     args = parser.parse_args()
 
-    results = run_probe(args.command, args.timeout)
+    try:
+        command = sandbox_command(args.sandbox_image, args.container_name, args.runtime)
+    except ValueError as exc:
+        results = {"error": str(exc), "summary": {"tools_discovered": 0, "tools_tested": 0, "adversarial_findings": 0, "errors": 1}}
+    else:
+        results = run_probe(command, args.timeout)
+        results["sandbox_runtime"] = args.runtime
 
     os.makedirs(os.path.dirname(args.output), exist_ok=True)
     with open(args.output, "w") as f:

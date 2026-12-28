@@ -153,10 +153,18 @@ echo "--- Phase 2: Filesystem diff ---"
 # Create a fresh container to check what the image looks like (baseline)
 # Then compare with what the server tried to write
 # (With --read-only, writes go to /tmp — check if /tmp has suspicious files)
-docker run --rm \
-  --entrypoint /bin/sh \
-  "$IMAGE" \
-  -c 'find /tmp -type f 2>/dev/null | head -50' > "$OUTPUT_DIR/fs_diff.txt" 2>/dev/null || true
+# Use the same isolation boundary for filesystem inspection.
+BASELINE_RUNTIME_ARGS=()
+if [ "$RUNSC_AVAILABLE" = "true" ]; then
+  BASELINE_RUNTIME_ARGS=(--runtime=runsc)
+else
+  BASELINE_RUNTIME_ARGS=(--security-opt "seccomp=$OUTPUT_DIR/seccomp-l25.json")
+fi
+docker run --rm --network none --read-only --cap-drop ALL \
+  --security-opt no-new-privileges --memory 256m --memory-swap 0 \
+  --cpus 0.5 --pids-limit 64 --tmpfs /tmp:rw,size=64m --user 1000:1000 \
+  "${BASELINE_RUNTIME_ARGS[@]}" --entrypoint /bin/sh \
+  "$IMAGE" -c 'find /tmp -type f 2>/dev/null | head -50' > "$OUTPUT_DIR/fs_diff.txt" 2>/dev/null || true
 
 # Check for suspicious paths in the output
 SUSPICIOUS=$(grep -iE '\.ssh|\.aws|\.env|\.gnupg|cron|bashrc|profile|authorized_keys|id_rsa|shadow|passwd' "$OUTPUT_DIR/fs_diff.txt" 2>/dev/null || true)
