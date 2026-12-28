@@ -30,6 +30,8 @@ jobs:
         run: python -m unittest discover -s security-audit -p 'test_audit.py' -v
       - name: Test isolated L2 probe safety
         run: python -m unittest discover -s scripts -p 'test_l2_probe_safety.py' -v
+      - name: Test real Docker isolation with synthetic MCP fixture
+        run: python scripts/test_l2_container.py
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '24'

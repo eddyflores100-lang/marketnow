@@ -1,5 +1,8 @@
 """Validation of isolated L2 active probe evidence, not a safety attestation."""
 
+CATEGORIES = {"path_traversal", "ssrf", "sql_injection", "command_injection", "prompt_injection", "credential_access"}
+
+
 def probe_is_complete(data):
     if not isinstance(data, dict):
         return False
@@ -22,4 +25,23 @@ def probe_is_complete(data):
         response = entry.get("response")
         if not isinstance(response, dict) or response.get("error") or not isinstance(response.get("result"), dict) or not response["result"]:
             return False
-    return all(isinstance(t, dict) and t.get("result") in ("accepted", "rejected", "POTENTIAL_LEAK") for t in tests)
+    tools = phases["tools_list"]["response"]["result"].get("tools")
+    if not isinstance(tools, list) or not tools or len(tools) > 10:
+        return False
+    if any(not isinstance(t, dict) or not isinstance(t.get("name"), str) or not t["name"] for t in tools):
+        return False
+    names = {t["name"] for t in tools}
+    if len(names) != len(tools) or summary.get("tools_discovered") != len(tools):
+        return False
+    expected = {(name, category) for name in names for category in CATEGORIES}
+    if tested != len(expected):
+        return False
+    observed = set()
+    for t in tests:
+        if not isinstance(t, dict) or t.get("result") not in ("accepted", "rejected", "POTENTIAL_LEAK"):
+            return False
+        tool, category = t.get("tool"), t.get("category")
+        if not isinstance(tool, str) or not isinstance(category, str) or (tool, category) in observed:
+            return False
+        observed.add((tool, category))
+    return observed == expected

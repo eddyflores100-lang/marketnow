@@ -5,7 +5,7 @@ from pathlib import Path
 import unittest
 from unittest.mock import patch
 
-from l2_probe_evidence import probe_is_complete
+from l2_probe_evidence import CATEGORIES, probe_is_complete
 
 spec=importlib.util.spec_from_file_location("probe",Path(__file__).with_name("l2-mcp-probe.py"))
 probe=importlib.util.module_from_spec(spec)
@@ -38,11 +38,14 @@ class SandboxTests(unittest.TestCase):
 
 class EvidenceTests(unittest.TestCase):
     def test_complete_and_incomplete(self):
-        baseline={"sandbox_runtime":"runsc","summary":{"errors":0,"tools_tested":1},"phases":{"initialize":{"response":{"result":{"protocolVersion":"test"}}},"tools_list":{"response":{"result":{"tools":[{"name":"test"}]}}}},"probe_completed_at":"test","adversarial_tests":[{"result":"rejected"}]}
+        baseline={"sandbox_runtime":"runsc","summary":{"errors":0,"tools_tested":6,"tools_discovered":1},"phases":{"initialize":{"response":{"result":{"protocolVersion":"test"}}},"tools_list":{"response":{"result":{"tools":[{"name":"test"}]}}}},"probe_completed_at":"test","adversarial_tests":[{"tool":"test","category":c,"result":"rejected"} for c in sorted(CATEGORIES)]}
         self.assertTrue(probe_is_complete(baseline))
         for field,value in [("sandbox_runtime","host"),("sandbox_runtime",None),("probe_completed_at",None),("error","timeout"),("summary",{}),("summary",{"errors":1,"tools_tested":1}),("summary",{"errors":0,"tools_tested":0}),("summary",{"errors":0,"tools_tested":2}),("phases",{}),("phases",{"initialize":None}),("adversarial_tests",[]),("adversarial_tests",[{"result":"timeout"}]),("adversarial_tests",[None]),("adversarial_tests","wrong")]:
             with self.subTest(field=field,value=value):
                 d=copy.deepcopy(baseline);d[field]=value;self.assertFalse(probe_is_complete(d))
         self.assertFalse(probe_is_complete(None))
+        for changed in (baseline["adversarial_tests"][:-1], [baseline["adversarial_tests"][0]] * 6):
+            d=copy.deepcopy(baseline); d["adversarial_tests"]=changed; d["summary"]["tools_tested"]=len(changed)
+            self.assertFalse(probe_is_complete(d))
 
 if __name__=="__main__": unittest.main()

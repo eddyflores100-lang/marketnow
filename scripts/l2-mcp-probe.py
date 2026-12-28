@@ -161,7 +161,7 @@ def sandbox_command(image, container_name, runtime):
         "docker", "run", "--rm", "-i", "--pull", "never", "--name", container_name,
         "--network", "none", "--read-only", "--cap-drop", "ALL",
         "--security-opt", "no-new-privileges", "--memory", "256m",
-        "--memory-swap", "0", "--cpus", "0.5", "--pids-limit", "64",
+        "--memory-swap", "256m", "--cpus", "0.5", "--pids-limit", "64",
         "--tmpfs", "/tmp:rw,size=64m", "--user", "1000:1000",
     ]
     if runtime == "runsc":
@@ -309,8 +309,9 @@ def run_probe(command, timeout=30):
             if "response" in call_result:
                 resp = call_result["response"]
                 if "error" in resp:
-                    finding["result"] = "error"
-                    finding["error"] = resp["error"]
+                    error = resp["error"]
+                    finding["result"] = "rejected" if isinstance(error, dict) and error.get("code") == -32602 else "error"
+                    finding["error"] = error
                 elif "result" in resp:
                     result_content = resp["result"]
                     result_str = json.dumps(result_content)
