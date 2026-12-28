@@ -39,7 +39,7 @@ jobs:
   sandbox:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Set variables
         id: vars
@@ -267,7 +267,7 @@ jobs:
           exit 1
 
       - name: Upload L2 results as artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
           name: sentinel-l2-${{ steps.vars.outputs.skill_id }}
           path: /tmp/l2_output/
