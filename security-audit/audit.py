@@ -12,6 +12,7 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+import tempfile
 from typing import TypedDict
 
 from langgraph.graph import StateGraph, END
@@ -37,14 +38,34 @@ def inventory(state: AuditState):
 def scan(state: AuditState):
     root=Path(state["repository"])
     output=root/"security-audit-results.json"
-    result=command(["semgrep","scan","--config","p/owasp-top-ten","--json","--output",str(output),"."],cwd=root,timeout=900)
-    try:
-        payload=json.loads(output.read_text())
-        ok=isinstance(payload.get("results"),list) and isinstance(payload.get("errors"),list)
-    except (OSError,ValueError,TypeError):
-        payload={"results":[],"errors":[{"message":"No valid scanner JSON"}]}
-        ok=False
-    return {"scan":{"exit_code":result.returncode,"output_valid":ok,"results":payload["results"],"errors":payload["errors"],"stderr_tail":result.stderr[-1500:]}}
+    # Do not trust a previous scan's output when the new invocation fails.
+    with tempfile.TemporaryDirectory(prefix="marketnow-semgrep-") as directory:
+        fresh=Path(directory)/"results.json"
+        result=None
+        failure=None
+        try:
+            result=command(["semgrep","scan","--config","p/owasp-top-ten","--json","--output",str(fresh),"."],cwd=root,timeout=900)
+        except (OSError,subprocess.TimeoutExpired) as exc:
+            failure=type(exc).__name__
+        try:
+            payload=json.loads(fresh.read_text())
+            ok=(isinstance(payload,dict)
+                and isinstance(payload.get("results"),list)
+                and isinstance(payload.get("errors"),list)
+                and all(isinstance(item,dict) and isinstance(item.get("start",{}),dict) and isinstance(item.get("extra",{}),dict) for item in payload["results"])
+                and all(isinstance(item,dict) for item in payload["errors"]))
+        except (OSError,ValueError,TypeError):
+            ok=False
+        if not ok:
+            payload={"results":[],"errors":[{"message":"No valid fresh scanner JSON"}]}
+        if failure:
+            payload["errors"].append({"message":"Scanner invocation failed: "+failure})
+        # Preserve fresh evidence (or failure evidence), never a stale artifact.
+        output.write_text(json.dumps(payload,ensure_ascii=False)+"\n")
+        code=result.returncode if result is not None else None
+        stderr=result.stderr[-1500:] if result is not None else ""
+        return {"scan":{"exit_code":code,"output_valid":ok and failure is None,"results":payload["results"],"errors":payload["errors"],"stderr_tail":stderr}}
+
 
 def triage(state: AuditState):
     findings=[]
@@ -54,7 +75,7 @@ def triage(state: AuditState):
 
 def verify(state: AuditState):
     s=state["scan"]
-    return {"verification":{"scanner_completed":s["output_valid"] and s["exit_code"] in (0,1),"unverified_findings":len(state["triage"]["findings"]),"human_or_isolated_retest_completed":False}}
+    return {"verification":{"scanner_completed":s["output_valid"] and s["exit_code"] == 0 and not s["errors"] and state["inventory"]["git_ok"] and bool(state["sha"]),"unverified_findings":len(state["triage"]["findings"]),"human_or_isolated_retest_completed":False}}
 
 def report(state: AuditState):
     now=dt.datetime.now(dt.timezone.utc).isoformat()
@@ -81,7 +102,7 @@ def main():
     payload=json.dumps(state["report"],indent=2,ensure_ascii=False)
     (out/"audit-report.json").write_text(payload+"\n")
     findings=state["triage"]["findings"]
-    lines=["# AliceLabs internal automated security scan",f"Commit: \`{sha}\`",f"UTC: {state['report']['generated_at_utc']}","",f"Unverified findings: {len(findings)}",f"Scanner completed: {state['verification']['scanner_completed']}","","Not a certification or independent security audit.","","## Findings"]
+    lines=["# AliceLabs internal automated security scan",f"Commit: `{sha}`",f"UTC: {state['report']['generated_at_utc']}","",f"Unverified findings: {len(findings)}",f"Scanner completed: {state['verification']['scanner_completed']}","","Not a certification or independent security audit.","","## Findings"]
     lines += [f"- {f['severity']}: {f['rule']} at {f['path']}:{f['start']} — unverified" for f in findings] or ["- No matches reported; this does not prove absence of vulnerabilities."]
     (out/"audit-report.md").write_text("\n".join(lines)+"\n")
     print(f"Audit artifacts written to {out}")
