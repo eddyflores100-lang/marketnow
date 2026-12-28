@@ -1,4 +1,6 @@
 import json
+import os
+import yaml
 from pathlib import Path
 import subprocess
 import tempfile
@@ -47,4 +49,30 @@ class GateTests(unittest.TestCase):
         clean["inventory"]["git_ok"]=True
         clean["sha"]=""
         self.assertFalse(audit.verify(clean)["verification"]["scanner_completed"])
+class WorkflowInputTests(unittest.TestCase):
+    def test_numeric_arguments(self):
+        root=Path(__file__).resolve().parents[1]
+        cases=[
+            (".github/workflows/deep-audit-all-skills.yml","Run deep audit","AUDIT_MAX_INPUT","AUDIT_START_INPUT",[("0","1",["--start","1"]),("800","0",["--max","800","--start","0"]),("1;echo bad","0",None),("800","x",None),("","0",None)]),
+            (".github/workflows/external-discovery.yml","Run external directory discovery (queue mode)","MAX_NEW_INPUT",None,[("1995","",[]),("0","",[]),("10","",["--max","10"]),("1;echo bad","",None),("","",None)]),
+            (".github/workflows/viral-loop-tracker.yml","Run viral loop tracker","DAYS_INPUT",None,[("30","",["--days=30"]),("0","",["--days=0"]),("x","",None),("1;echo bad","",None),("","",None)])
+        ]
+        with tempfile.TemporaryDirectory() as d:
+            stub=Path(d)/"node"
+            stub.write_text('#!/bin/bash\nprintf "%s\\n" "$@"\n')
+            stub.chmod(0o700)
+            for path,step,first,second,tests in cases:
+                obj=yaml.load((root/path).read_text(),Loader=yaml.BaseLoader)
+                src=next(s["run"] for job in obj["jobs"].values() for s in job["steps"] if s.get("name")==step)
+                self.assertEqual(subprocess.run(["bash","-n"],input=src,text=True).returncode,0)
+                for x,y,expected in tests:
+                    with self.subTest(path=path,value=x,second_value=y):
+                        env={"PATH":d+os.pathsep+"/usr/bin:/bin","SENTINEL_CERT_SECRET":"test",first:x}
+                        if second: env[second]=y
+                        result=subprocess.run(["bash","-e","-c",src],env=env,capture_output=True,text=True)
+                        if expected is None: self.assertEqual(result.returncode,2)
+                        else:
+                            self.assertEqual(result.returncode,0)
+                            self.assertEqual(result.stdout.splitlines()[1:],expected)
+
 if __name__=="__main__": unittest.main()
