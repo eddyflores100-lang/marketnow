@@ -106,6 +106,9 @@ jobs:
         run: node aep-marketplace/scripts/audit-report-sync.mjs
 
       - name: Commit refreshed data (with retry on race)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPOSITORY: ${{ github.repository }}
         run: |
           git config user.name "MarketNow Scans Bot"
           git config user.email "scans@marketnow.site"
@@ -157,8 +160,8 @@ jobs:
           # explícito: los datos del refresh llegan a producción el mismo día
           # sin depender del cron 0 */6 de respaldo.
           curl -s -X POST \
-            -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            -H "Authorization: Bearer $GITHUB_TOKEN" \
             -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/vercel-deploy.yml/dispatches" \
+            "https://api.github.com/repos/$REPOSITORY/actions/workflows/vercel-deploy.yml/dispatches" \
             -d '{"ref":"master"}' \
             -w "deploy-dispatch: %{http_code}\n"

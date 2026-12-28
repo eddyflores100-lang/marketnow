@@ -137,6 +137,4 @@ rules:
     message: "Missing inputSchema on tool registration"
     severity: INFO
     languages: [javascript, typescript]
-    patterns:
-      - pattern: registerTool($NAME, $DESC)
-        pattern-not: registerTool($NAME, $DESC, ..., inputSchema: ...)
+    pattern: registerTool($NAME, $DESC)

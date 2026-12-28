@@ -81,8 +81,9 @@ jobs:
         if: steps.trigger.outputs.did
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          DEPLOYMENT_ID: ${{ steps.trigger.outputs.did }}
         run: |
-          did="${{ steps.trigger.outputs.did }}"
+          did="$DEPLOYMENT_ID"
           for i in $(seq 1 40); do
             sleep 20
             state=$(curl -sS "https://api.vercel.com/v13/deployments/$did?teamId=team_DmoZusxMIKcqJhgRBmQ8B3dK" \
