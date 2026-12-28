@@ -60,7 +60,7 @@ record. Where a layer is partial or planned, the row says so — that is the poi
 <tr><td class="lvl">L1.6</td><td>Semgrep-equivalent rules + secret patterns + OSV dependency check (real-time + weekly batch).</td><td class="st"><span class="badge ok">live</span></td>
 <td class="hide-sm">18 + 18 rules · batch: 1,257 secret findings, 1 OSV vuln (own repo)</td>
 <td><a href="https://marketnow.site/api/audit-skill?sentinel-status=1">/api/audit-skill?sentinel-status=1</a></td></tr>
-<tr><td class="lvl">L1.7</td><td>Binary & malware detection: nested archives, PE executables, launchers. Born from the July trojan incident.</td><td class="st"><span class="badge ok">live</span></td>
+<tr><td class="lvl">L1.7</td><td>Binary &amp; malware detection: nested archives, PE executables, launchers. Born from the July trojan incident.</td><td class="st"><span class="badge ok">live</span></td>
 <td class="hide-sm">1 documented catch (issue #9) · regression vector embedded</td>
 <td><a href="https://github.com/alicelabs-llc/universal-trust-adapter/blob/main/marketnow/aep-marketplace/lib/sentinel-l17.mjs">lib/sentinel-l17.mjs (repo)</a></td></tr>
 <tr><td class="lvl">L1.8</td><td>Malware family signatures (YARA-class; Win64/Lazy.PGPK staged launcher).</td><td class="st"><span class="badge ok">live</span></td>
@@ -75,7 +75,7 @@ record. Where a layer is partial or planned, the row says so — that is the poi
 <tr><td class="lvl">L2.5</td><td>Sandbox execution: Docker --network none + seccomp + cap-drop ALL (GitHub Actions, async). gVisor: planned v3.1.</td><td class="st"><span class="badge warn">partial</span></td>
 <td class="hide-sm">1 runtime catch (trojan via clone() denial)</td>
 <td><a href="https://marketnow.site/security/sentinel-v3.0">/security/sentinel-v3.0 (config)</a></td></tr>
-<tr><td class="lvl">L3</td><td>Runtime monitoring & drift: tool-catalog drift detection, revocation registry (CRL + OCSP), interceptor policy manifest.</td><td class="st"><span class="badge ok">live</span></td>
+<tr><td class="lvl">L3</td><td>Runtime monitoring &amp; drift: tool-catalog drift detection, revocation registry (CRL + OCSP), interceptor policy manifest.</td><td class="st"><span class="badge ok">live</span></td>
 <td class="hide-sm">6 interceptor rules · CRL/OCSP endpoints live</td>
 <td><a href="https://marketnow.site/api/interceptor.json">/api/interceptor.json</a><a href="https://marketnow.site/api/crl">/api/crl</a><a href="https://marketnow.site/api/ocsp">/api/ocsp</a></td></tr>
 <tr><td class="lvl">L4–L9</td><td>Dependency scan (OSV), secret patterns, family signatures, SBOM (SPDX 2.3), interceptor policy, post-execution filter.</td><td class="st"><span class="badge ok">live</span></td>

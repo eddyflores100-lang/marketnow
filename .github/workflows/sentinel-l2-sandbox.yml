@@ -39,7 +39,7 @@ jobs:
   sandbox:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Set variables
         id: vars
@@ -159,7 +159,7 @@ jobs:
           mkdir -p /tmp/l2_output
           SUBPATH=$(cat /tmp/mcp-server-subpath.txt)
           # Save the repo root (GitHub Actions checkout dir) so we can find scripts
-          # after we cd into the MCP server dir for npm install / probe.
+          # for the isolated probe client and analysis scripts.
           REPO_WS="$GITHUB_WORKSPACE"
 
           # ═══ L2.5: Try to install gVisor ═══
@@ -194,42 +194,20 @@ jobs:
           echo "=== Phase 1: L2.5 Sandbox (gVisor or enhanced seccomp) ==="
           bash "$REPO_WS/scripts/l2-gvisor-sandbox.sh" mcp-audit-target "$SKILL_ID" 60
 
-          # ═══ PHASE 2: Active MCP probe (adversarial testing) ═══
-          # Start the server WITHOUT Docker isolation (but in a restricted env)
-          # and send real MCP protocol messages: initialize, tools/list, tools/call
-          # with adversarial inputs (path traversal, SSRF, SQL injection, etc.)
-          echo "=== Phase 2: Active MCP probe ==="
-
-          # Determine the entrypoint command
-          ENTRYPOINT=""
-          MCP_DIR="/tmp/mcp-server/$SUBPATH"
-          if [ -f "$MCP_DIR/package.json" ]; then
-            ENTRYPOINT=$(python3 "$REPO_WS/scripts/l2-detect-entrypoint.py" "$MCP_DIR/package.json" "node")
-            cd "$MCP_DIR"
-            npm install --no-audit --no-fund 2>/dev/null || true
-            if grep -q '"typescript"' package.json 2>/dev/null; then
-              npm run build 2>/dev/null || npx tsc 2>/dev/null || true
-            fi
-          elif [ -f "$MCP_DIR/pyproject.toml" ]; then
-            ENTRYPOINT=$(python3 "$REPO_WS/scripts/l2-detect-entrypoint.py" "$MCP_DIR/pyproject.toml" "python")
-            cd "$MCP_DIR"
-            pip install -e . 2>/dev/null || pip install -r requirements.txt 2>/dev/null || true
-          fi
-
-          if [ -n "$ENTRYPOINT" ]; then
-            echo "  Running probe with: $ENTRYPOINT"
-            # Run the MCP probe — sends initialize, tools/list, tools/call with adversarial inputs
-            # Use absolute path to the probe script (we may be cd'd into MCP_DIR)
-            # Hard timeout of 90s prevents hangs when the server doesn't respond to tools/call
-            # (e.g., filesystem server needs allowed directories that the probe doesn't provide)
-            timeout 90 python3 "$REPO_WS/scripts/l2-mcp-probe.py" --command "$ENTRYPOINT" --timeout 30 --output /tmp/l2_output/probe_results.json || true
-            # If the probe was killed by timeout, create a minimal result so the analyzer doesn't fail
-            if [ ! -f /tmp/l2_output/probe_results.json ]; then
-              echo '{"error": "probe timed out (90s hard limit)", "summary": {"tools_discovered": 0, "tools_tested": 0, "adversarial_findings": 0, "errors": 1}}' > /tmp/l2_output/probe_results.json
-            fi
-          else
-            echo "  No entrypoint found — skipping active probe"
-            echo '{"error": "no entrypoint found", "summary": {"tools_discovered": 0, "tools_tested": 0, "adversarial_findings": 0, "errors": 0}}' > /tmp/l2_output/probe_results.json
+          # Active stdio probe runs ONLY inside the existing isolated image.
+          # Never install or execute submitted code on the Actions runner.
+          echo "=== Phase 2: Isolated active MCP probe ==="
+          PROBE_NAME="mcp-audit-probe-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          MODE=seccomp
+          if [ "$GVENDOR_STATUS" = "gvisor-active" ]; then MODE=runsc; fi
+          trap 'docker rm -f "$PROBE_NAME" >/dev/null 2>&1 || true' EXIT
+          timeout 90 python3 "$REPO_WS/scripts/l2-mcp-probe.py" \
+            --sandbox-image mcp-audit-target --container-name "$PROBE_NAME" \
+            --runtime "$MODE" --timeout 30 --output /tmp/l2_output/probe_results.json || true
+          docker rm -f "$PROBE_NAME" >/dev/null 2>&1 || true
+          trap - EXIT
+          if [ ! -s /tmp/l2_output/probe_results.json ]; then
+            echo '{"error":"isolated probe did not complete","summary":{"tools_discovered":0,"tools_tested":0,"adversarial_findings":0,"errors":1}}' > /tmp/l2_output/probe_results.json
           fi
 
           # ═══ PHASE 3: Ensure strace.log exists (analyzer expects it) ═══
@@ -289,7 +267,7 @@ jobs:
           exit 1
 
       - name: Upload L2 results as artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
           name: sentinel-l2-${{ steps.vars.outputs.skill_id }}
           path: /tmp/l2_output/

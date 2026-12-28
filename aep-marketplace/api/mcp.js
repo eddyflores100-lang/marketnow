@@ -9,6 +9,7 @@
 const TRUST_API = "https://www.marketnow.site/api/trust";
 
 import { createHash } from "node:crypto";
+import { validateToolArguments } from "../lib/mcp-input-guard.mjs";
 import ocspHandler from "./ocsp.js";
 import skillsHandler from "./skills.js";
 import { processSubmission } from "../lib/submit-core.mjs";
@@ -29,7 +30,7 @@ const SERVER_CAPABILITIES = {
 const TOOLS = [
   {
     name: "marketnow_verify_trust",
-    description: "Verify any AI agent credential (ATC v3, JWT/OAuth, W3C VC, MCP Card, A2A, EAT-AI, ZTA, SPIFFE SVID, X.509) through the UTA 12-stage credential-verification pipeline (PARSE→DECISION — distinct from Sentinel's 12 skill-audit stages). Returns validity, format, trust score, and issues.",
+    description: "Assess supported credential formats through the UTA pipeline. Trust PERMIT requires a cryptographically verified MarketNow ATC and fresh revocation evidence. Other formats receive structural assessment, not authorization. Returns validity, format, score, and issues.",
     title: "Verify agent credential",
     annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     inputSchema: {
@@ -37,8 +38,9 @@ const TOOLS = [
       properties: {
         credential: {
           type: "string",
-          description: "The credential to verify (JSON string or JWT)"
-        }
+          description: "The credential to verify (JSON string or JWT)", maxLength: 100000
+        },
+        ca_public_key: { type: "string", maxLength: 4096, description: "Optional trusted CA PEM for signature inspection; registry revocation evidence is still required for trust." }
       },
       required: ["credential"]
     }
@@ -94,7 +96,9 @@ const TOOLS = [
       type: "object",
       properties: {
         query: { type: "string", description: "Search query" },
-        category: { type: "string", description: "Filter by category" }
+        category: { type: "string", description: "Filter by category" },
+        limit: { type: "integer", minimum: 1, maximum: 50, description: "Maximum number of returned skills" },
+        auth: { type: "string", enum: ["open","gated","late-gate","hard-gate","error"], description: "Filter by observed authentication state" }
       }
     }
   },
@@ -279,7 +283,12 @@ async function handleRequest(method, params, id) {
 
     case "tools/call": {
       const toolName = params?.name;
-      const args = params?.arguments || {};
+      const args = params?.arguments === undefined ? {} : params.arguments;
+      const tool = TOOLS.find(item => item.name === toolName);
+      if (tool) {
+        const issue = validateToolArguments(tool.inputSchema,args);
+        if (issue) return {isError:true,content:[{type:"text",text:JSON.stringify({error:"INVALID_ARGUMENT",message:issue})}]};
+      }
 
       switch (toolName) {
         case "marketnow_verify_trust": {
@@ -349,7 +358,8 @@ async function handleRequest(method, params, id) {
           const limit = Number.isInteger(clientLimit) && clientLimit >= 1 && clientLimit <= 50 ? clientLimit : 10;
           const query = { limit: String(limit) };
           if (args.query) query.q = String(args.query).slice(0, 300);
-          if (args.category) query.category = String(args.category);
+          if (args.category) query.category = args.category;
+          if (args.auth) query.auth = args.auth;
           const data = await callSkills(query);
           const skills = (Array.isArray(data) ? data : data?.skills || []).slice(0, limit);
           return {
@@ -371,6 +381,9 @@ async function handleRequest(method, params, id) {
                 npm_downloads_wk: s.npm_downloads_wk,
                 page_url: s.page_url,
                 badge_url: s.badge_url,
+                auth_state: s.auth_state ?? null,
+                requires_auth: s.requires_auth ?? null,
+                rfc9728_valid: s.rfc9728_valid ?? null,
               })),
             }, null, 2) }]
           };
@@ -406,9 +419,9 @@ async function handleRequest(method, params, id) {
           if (args.card_id) params.card_id = args.card_id;
           if (args.kid) params.kid = args.kid;
           if (args.nonce) params.nonce = args.nonce;
-          if (!args.card_id && !args.kid) {
+          if ((!args.card_id && !args.kid) || (args.card_id && args.kid)) {
             return {
-              content: [{ type: "text", text: JSON.stringify({ error: "INVALID_ARGUMENT", message: "Provide card_id or kid" }) }],
+              content: [{ type: "text", text: JSON.stringify({ error: "INVALID_ARGUMENT", message: "Provide exactly one of card_id or kid" }) }],
               isError: true
             };
           }

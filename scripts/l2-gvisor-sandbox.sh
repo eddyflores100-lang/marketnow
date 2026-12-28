@@ -16,7 +16,7 @@
 #   - Cannot escape via kernel exploits (dirty pipe, eBPF, etc.)
 #
 # Fallback: if gVisor is not installed, falls back to standard Docker
-# with --security-opt seccomp=unconfined + AppArmor.
+# with a restricted seccomp profile and no new privileges.
 #
 # Usage: bash scripts/l2-gvisor-sandbox.sh <IMAGE_NAME> <SKILL_ID> <TIMEOUT>
 # Output: /tmp/l2_output/stdout.log (container stdout)
@@ -64,7 +64,7 @@ if [ "$RUNSC_AVAILABLE" = "true" ]; then
     --cap-drop ALL \
     --security-opt no-new-privileges \
     --memory 256m \
-    --memory-swap 0 \
+    --memory-swap 256m \
     --cpus 0.5 \
     --pids-limit 64 \
     --tmpfs /tmp:rw,size=64m \
@@ -117,7 +117,7 @@ else
       "names": ["clone"],
       "action": "SCMP_ACT_ERRNO",
       "args": [
-        {"index": 0, "value": 268435456, "valueTwo": 0, "op": "SCMP_CMP_MASKED_EQ"}
+        {"index": 0, "value": 268435456, "valueTwo": 268435456, "op": "SCMP_CMP_MASKED_EQ"}
       ]
     }
   ]
@@ -131,7 +131,7 @@ SECCOMP
     --security-opt no-new-privileges \
     --security-opt seccomp="$OUTPUT_DIR/seccomp-l25.json" \
     --memory 256m \
-    --memory-swap 0 \
+    --memory-swap 256m \
     --cpus 0.5 \
     --pids-limit 64 \
     --tmpfs /tmp:rw,size=64m \
@@ -153,10 +153,18 @@ echo "--- Phase 2: Filesystem diff ---"
 # Create a fresh container to check what the image looks like (baseline)
 # Then compare with what the server tried to write
 # (With --read-only, writes go to /tmp — check if /tmp has suspicious files)
-docker run --rm \
-  --entrypoint /bin/sh \
-  "$IMAGE" \
-  -c 'find /tmp -type f 2>/dev/null | head -50' > "$OUTPUT_DIR/fs_diff.txt" 2>/dev/null || true
+# Use the same isolation boundary for filesystem inspection.
+BASELINE_RUNTIME_ARGS=()
+if [ "$RUNSC_AVAILABLE" = "true" ]; then
+  BASELINE_RUNTIME_ARGS=(--runtime=runsc)
+else
+  BASELINE_RUNTIME_ARGS=(--security-opt "seccomp=$OUTPUT_DIR/seccomp-l25.json")
+fi
+docker run --rm --network none --read-only --cap-drop ALL \
+  --security-opt no-new-privileges --memory 256m --memory-swap 256m \
+  --cpus 0.5 --pids-limit 64 --tmpfs /tmp:rw,size=64m --user 1000:1000 \
+  "${BASELINE_RUNTIME_ARGS[@]}" --entrypoint /bin/sh \
+  "$IMAGE" -c 'find /tmp -type f 2>/dev/null | head -50' > "$OUTPUT_DIR/fs_diff.txt" 2>/dev/null || true
 
 # Check for suspicious paths in the output
 SUSPICIOUS=$(grep -iE '\.ssh|\.aws|\.env|\.gnupg|cron|bashrc|profile|authorized_keys|id_rsa|shadow|passwd' "$OUTPUT_DIR/fs_diff.txt" 2>/dev/null || true)

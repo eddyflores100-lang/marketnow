@@ -30,6 +30,7 @@
 #        /tmp/l2_output/fs_diff.txt        (filesystem changes diff)
 # Output: /tmp/l2_output/result.json       (final L2 result)
 
+from l2_probe_evidence import probe_is_complete
 import json
 import re
 import os
@@ -140,6 +141,7 @@ for line in strace_text.splitlines():
 # ═══════════════════════════════════════════════════════════════════════════
 
 probe_findings = {
+    'completed': False,
     'tools_discovered': 0,
     'tools_tested': 0,
     'adversarial_findings': 0,
@@ -160,6 +162,7 @@ if probe_data:
     probe_findings['tools_discovered'] = probe_data.get('summary', {}).get('tools_discovered', 0)
     probe_findings['tools_tested'] = probe_data.get('summary', {}).get('tools_tested', 0)
     probe_findings['adversarial_findings'] = probe_data.get('summary', {}).get('adversarial_findings', 0)
+    probe_findings['completed'] = probe_is_complete(probe_data)
 
     for test in probe_data.get('adversarial_tests', []):
         detail = {
@@ -390,9 +393,12 @@ result = {
 }
 
 # Enhanced scoring — combines all 4 analysis layers
-if execution_status == 'failed_to_start':
+if execution_status == 'failed_to_start' or not probe_findings['completed']:
     score = 0
     risk = 'unknown'
+    if execution_status != 'failed_to_start':
+        result['execution_status'] = 'probe_incomplete'
+        result['failure_reason'] = 'Isolated active probe not completed; no safety score assigned.'
 else:
     score = 10
 

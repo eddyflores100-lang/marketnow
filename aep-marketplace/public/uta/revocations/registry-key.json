@@ -1,8 +1,8 @@
 {
-  "key_id": "mn-revoc-002",
+  "key_id": "mn-revoc-003",
   "purpose": "Signs the MarketNow Revocation Registry (MNR-CRL-1.0). Delegated key — the ATC CA key never signs revocations directly.",
   "algorithm": "Ed25519 (RFC 8032)",
-  "public_key_spki_base64": "MCowBQYDK2VwAyEAFYU1lGkafN7JVn7aYq07yyOF/csLLDiLVjJbalAGix8=",
+  "public_key_spki_base64": "MCowBQYDK2VwAyEAyE4wRS953AbphGOgq8NkjJfKk+4nOB4HCnFbpx2hI/8=",
   "canonicalization": "RFC 8785 JCS",
   "rotation_history": [
     {
@@ -13,9 +13,17 @@
     },
     {
       "key_id": "mn-revoc-002",
-      "status": "active",
+      "status": "retired-in-preview",
       "active_since": "2026-09-16T21:22:08Z",
-      "note": "Current registry signing key."
+      "note": "Historical anchor retained. Original private key unavailable; no continuity signature.",
+      "rotated_at": "2026-12-28T19:01:47.425Z",
+      "public_key_spki_base64": "MCowBQYDK2VwAyEAFYU1lGkafN7JVn7aYq07yyOF/csLLDiLVjJbalAGix8="
+    },
+    {
+      "key_id": "mn-revoc-003",
+      "status": "candidate",
+      "active_since": "2026-12-28T19:01:47.425Z",
+      "note": "Owner-approved preview candidate only. Not cross-signed by mn-revoc-002."
     }
   ],
   "verify_steps": [
@@ -28,5 +36,10 @@
   "endpoints": {
     "ocsp": "/api/ocsp?card_id=… (or ?kid=…)",
     "crl": "/api/crl"
-  }
+  },
+  "rotation_status": "preview-only",
+  "previous_key_id": "mn-revoc-002",
+  "rotation_authorization": "Owner approved test-branch preparation; production activation not authorized.",
+  "historical_crl": "/uta/revocations/history/mn-revoc-002/crl.json",
+  "historical_anchor": "/uta/revocations/history/mn-revoc-002/registry-key.json"
 }

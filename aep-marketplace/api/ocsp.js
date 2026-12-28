@@ -20,6 +20,7 @@
 //   POST /api/ocsp  {"card_id":"ATC-2026-1509360","nonce":"random-client-nonce"}
 
 import { CRL, REGISTRY_KEY } from '../lib/revocations-data.mjs';
+import { registryFresh } from '../lib/trust-decision.mjs';
 
 const LEDGER_URL = 'https://www.marketnow.site/api/atc-index.json';
 
@@ -93,6 +94,16 @@ export default async function handler(req, res) {
         authoritative_crl: '/uta/revocations/crl.json',
       },
       fail_closed: true,
+    });
+  }
+
+  // A known revocation above remains a denial. A positive verdict requires
+  // a current, cryptographically valid registry; the old list is not proof of absence.
+  if (!registryFresh(CRL, REGISTRY_KEY)) {
+    return res.status(200).json({
+      protocol:'MNR-OCSP-1.0', produced_at:producedAt, nonce:nonce || undefined, subject,
+      status:'UNKNOWN', recommendation:'DENY', fail_closed:true,
+      evidence:{source:'signed-crl', note:'Registry signature invalid or freshness expired; renewal required.', crl_next_update:CRL.next_update},
     });
   }
 
