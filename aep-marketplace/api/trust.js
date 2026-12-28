@@ -23,7 +23,10 @@
 //      clean JSON 500s instead of opaque FUNCTION_INVOCATION_FAILED.
 // ============================================================================
 
-import { createPrivateKey, createPublicKey, createHash, sign as edSign, verify as edVerify } from 'node:crypto';
+import { createPublicKey, createHash, verify as edVerify } from 'node:crypto';
+import { enforceTrustDecision } from '../lib/trust-decision.mjs';
+import { CRL, REGISTRY_KEY } from '../lib/revocations-data.mjs';
+import ocspHandler from './ocsp.js';
 
 // MarketNow registry CA (mn-ca-003, active since 2026-09-08; see /api/atc?action=ca-key)
 const MARKETNOW_CA = {
@@ -32,16 +35,14 @@ const MARKETNOW_CA = {
   active_since: '2026-09-08',
 };
 
-// OPTIONAL server-side signing key for translate→atc-v3 (env var, never committed).
-// When CA_PRIVATE_KEY_PEM (PEM, Ed25519) is present, translated ATC v3 cards are
-// issued with a REAL signature that verifies against mn-ca-003 — so the
-// "Translate → Verify in Playground" handoff ends in PERMIT. Without the env
-// var the placeholder signature is kept (and verification fails honestly).
-let CA_SIGNING_KEY = null;
-try {
-  const pem = process.env.CA_PRIVATE_KEY_PEM || '';
-  if (pem.includes('BEGIN PRIVATE KEY')) CA_SIGNING_KEY = createPrivateKey(pem);
-} catch { CA_SIGNING_KEY = null; }
+// Public conversion endpoints must never turn caller-supplied claims into CA signatures.
+// Signed issuance belongs in an authenticated, policy-enforced issuer, not this adapter.
+async function lookupRevocation(query) {
+  return new Promise((resolve, reject) => {
+    const res = { status() { return res; }, json(value) { resolve(value); return res; }, end() { resolve(null); return res; }, setHeader() {} };
+    Promise.resolve(ocspHandler({method:'GET',query},res)).catch(reject);
+  });
+}
 
 // RFC 8785 JCS (JSON Canonicalization Scheme) — inline, no dependencies.
 // Identical to api/atc.js (kept in sync deliberately).
@@ -284,7 +285,7 @@ export async function handleTrust(req, res) {
         });
       }
 
-      const result = verifyByFormat(detected.format, payload, ca_public_key);
+      const result = await verifyByFormat(detected.format, payload, ca_public_key);
       // Enriched fields for the Verify Playground UI (additive only —
       // existing consumers of valid/format/issues are unaffected).
       result.detected_format = result.format || detected.format;
@@ -311,7 +312,7 @@ export async function handleTrust(req, res) {
       const translated = fromUTS(to, uts);
       if (translated === null) return res.status(400).json({ error: `No adapter for format: ${to}` });
 
-      const warnings = [...(uts.warnings || [])];
+      const warnings = [...(uts.warnings || []), 'Format conversion does not establish trust or issue a signed credential.'];
       return res.status(200).json({
         success: true,
         from: sourceFormat,
@@ -365,7 +366,7 @@ export async function handleTrust(req, res) {
         }
       }
 
-      return res.status(200).json({ success: true, credentials, uts_version: '2.0.0' });
+      return res.status(200).json({ success: true, credentials, issuance_mode: 'UNSIGNED_PREVIEW', warnings: ['Public preview only; no CA signature or trust decision is issued.'], uts_version: '2.0.0' });
     }
 
     // ── bridge: verify in A, issue in B ─────────────────────────────────
@@ -375,7 +376,7 @@ export async function handleTrust(req, res) {
         return res.status(400).json({ error: 'verifyIn, issueAs, and payload required' });
       }
 
-      const verifyResult = verifyByFormat(verifyIn, payload, ca_public_key);
+      const verifyResult = await verifyByFormat(verifyIn, payload, ca_public_key);
       if (!verifyResult.valid || !verifyResult.uts) {
         return res.status(200).json({
           verified: false,
@@ -415,6 +416,7 @@ export async function handleTrust(req, res) {
         verified: true,
         original: verifyResult,
         issued,
+        issuance_mode: 'UNSIGNED_PREVIEW',
         bridge_log: `${verifyResult.uts.trust.assessor} score ${verifyResult.uts.trust.score} → ${issueAs} (chain: ${originalSigHash.slice(0, 20)}...)`,
         warnings: verifyResult.warnings,
         attestation_chain: {
@@ -555,7 +557,12 @@ function fromUTS(format, uts) {
   }
 }
 
-function verifyByFormat(format, payload, caPublicKey) {
+async function verifyByFormat(format, payload, caPublicKey) {
+  const parsed = verifyStructureAndSignature(format, payload, caPublicKey);
+  return enforceTrustDecision(parsed, payload, {crl:CRL, registryKey:REGISTRY_KEY, lookup:lookupRevocation});
+}
+
+function verifyStructureAndSignature(format, payload, caPublicKey) {
   switch (format) {
     case 'atc-v3': return verifyATCv3(payload, caPublicKey);
     case 'atc-v2': return verifyATC(payload, caPublicKey);
@@ -600,15 +607,9 @@ function utsToATCv3(uts) {
     lifecycle: { issued_at: uts.lifecycle.issued_at || new Date().toISOString(), expires_at: uts.lifecycle.expires_at, revoked: false, revocation_url: `https://www.marketnow.site/api/atc?action=verify&card_id=${id}`, version: '3.0.0' },
     assessment: { methodology: 'Sentinel', methodology_version: 'v2.5', score: uts.trust.score, confidence: uts.trust.confidence, risk_level: uts.trust.confidence === 'high' ? 'low' : 'medium', computed_at: new Date().toISOString(), computed_by: uts.trust.assessor || 'MarketNow' },
   };
-  // Real signature when the server holds the CA key (env CA_PRIVATE_KEY_PEM).
-  // Same scheme the verifier uses: 'UTA-ATC-V3-CREDENTIAL:' + JCS(card).
-  let sigValue = '00'.repeat(64);
-  if (CA_SIGNING_KEY) {
-    try {
-      sigValue = edSign(null, Buffer.from('UTA-ATC-V3-CREDENTIAL:' + jcs(card), 'utf-8'), CA_SIGNING_KEY).toString('hex');
-    } catch { sigValue = '00'.repeat(64); }
-  }
-  card.signatures = [{ algorithm: 'Ed25519 (RFC 8032)', value: sigValue, signed_by: MARKETNOW_CA.key_id, signed_at: new Date().toISOString(), domain: 'UTA-ATC-V3-CREDENTIAL', key_id: MARKETNOW_CA.key_id, canonicalization: 'RFC_8785_JCS', evidence_hash: CA_SIGNING_KEY ? 'sha256:' + sigValue.slice(0, 16) : 'sha256:pending' }];
+  // Explicitly unsigned preview: never claim that the registry signed these claims.
+  card.issuance_mode = 'UNSIGNED_PREVIEW';
+  card.signatures = [];
   return card;
 }
 

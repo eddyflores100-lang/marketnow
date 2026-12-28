@@ -25,7 +25,7 @@
           },
           {
             "name": "marketnow_verify_trust",
-            "description": "Verify any AI agent credential (ATC v3, JWT/OAuth, W3C VC, MCP Card, A2A, EAT-AI, ZTA, SPIFFE SVID, X.509) through the UTA 12-stage credential-verification pipeline (PARSE→DECISION — distinct from Sentinel's 12 skill-audit stages). Returns validity, format, trust score, and issues."
+            "description": "Assess supported credential formats through the UTA pipeline. Trust PERMIT requires a cryptographically verified MarketNow ATC and fresh revocation evidence. Other formats receive structural assessment, not authorization. Returns validity, format, score, and issues."
           },
           {
             "name": "marketnow_translate_credential",
@@ -58,8 +58,8 @@
         ],
         "tools_count": 9,
         "package_tools_count": 15,
-        "package": "marketnow-mcp@1.15.0 (npm)",
-        "tools_note": "The remote endpoint (marketnow.site/api/mcp) exposes 9 public discovery/trust tools. The npm package marketnow-mcp@1.15.0 exposes 15 LOCAL trust/security tools (verify_trust, verify_receipt, check_revocation, fingerprint_tool, mint_referral, ...) that run client-side against local credentials and the public APIs. Remote discovery surface and local package surface are different by design."
+        "package": "marketnow-mcp@1.16.2 (npm)",
+        "tools_note": "The remote endpoint (marketnow.site/api/mcp) exposes 9 public discovery/trust tools. The npm package marketnow-mcp@1.16.2 exposes 15 LOCAL trust/security tools (verify_trust, verify_receipt, check_revocation, fingerprint_tool, mint_referral, ...) that run client-side against local credentials and the public APIs. Remote discovery surface and local package surface are different by design."
       },
       "a2a": {
         "version": "1.0",
@@ -170,10 +170,10 @@
   "metrics": {
     "skills_indexed": 71198,
     "security_checks_performed": 793296,
-    "npm_versions_published": 25,
+    "npm_versions_published": 28,
     "npm_latest_version": "1.16.2",
     "npm_first_release_date": "2026-06-29",
-    "npm_latest_release_date": "2026-09-26",
+    "npm_latest_release_date": "2026-11-13",
     "github_org_created_at": "2026-03-30",
     "as_of": "2026-12-28",
     "source": "live API: https://marketnow.site/api/skills-lite.json + npm registry",
@@ -182,7 +182,7 @@
     "l2_tarballs_deep_scanned": 2804,
     "l2_flagged_for_review": 2043,
     "l2_clean": 862,
-    "npm_downloads_last_month": 939,
+    "npm_downloads_last_month": 1331,
     "npm_vulnerabilities_own_packages": 0,
     "security_checks_breakdown": {
       "l1_index_checks": 711980,
@@ -192,7 +192,7 @@
       "total": 793296
     },
     "npm_packages_published": 14,
-    "npm_monthly_downloads": 3094
+    "npm_monthly_downloads": 3904
   },
   "pricing_source_of_truth": "agent.json is the canonical pricing source. Landing page and README must match. MarketNow does NOT sell skills to buyers — buyers install all 71,198 skills free. Revenue comes from sellers who subscribe to Sentinel (PRO $9.99/mo, ENTERPRISE $49.99/mo) and 20% commission on seller sales.",
   "buyer_pricing": {

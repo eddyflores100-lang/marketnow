@@ -30,6 +30,11 @@ jobs:
         run: python -m unittest discover -s security-audit -p 'test_audit.py' -v
       - name: Test isolated L2 probe safety
         run: python -m unittest discover -s scripts -p 'test_l2_probe_safety.py' -v
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: '24'
+      - name: Test trust decisions and MCP input validation
+        run: node --test aep-marketplace/tests/trust-decision.test.mjs aep-marketplace/tests/mcp-input-guard.test.mjs
       - name: Run reproducible LangGraph audit
         run: python security-audit/audit.py --repo . --out audit-artifacts
       - name: Upload audit evidence

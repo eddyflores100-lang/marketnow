@@ -9,7 +9,7 @@
 // Gates:
 //   1 AUDIT-STATUS  — audit-status.json íntegro, 14 findings cerrados, sin "pending"
 //   2 PDF-SHA       — AUDIT_REPORT.pdf existe y su SHA-256/bytes coinciden
-//   3 VERSIONS      — api/mcp.js == marketnow-mcp (npm pkg) == stats-base stamp
+//   3 VERSIONS      — HTTP server version matches remote manifest/stamp; npm has its own release check
 //   4 CATALOG       — skills-lite bundle vs stats-base vs catalog-meta vs landing
 //   5 NPM-SYNC      — registry.npmjs.org/marketnow-mcp dist-tags vs local
 //   6 NO-DUMPS      — los dumps prohibidos de F-06 no pueden volver
@@ -32,6 +32,8 @@ import { createHash } from 'node:crypto';
 import { readFileSync, existsSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { registryFresh } from '../lib/trust-decision.mjs';
+import { CRL, REGISTRY_KEY } from '../lib/revocations-data.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url))); // aep-marketplace/
 const LIVE = process.argv.includes('--live');
@@ -84,19 +86,16 @@ try {
   const mcpSrc = readFileSync(join(ROOT, 'api/mcp.js'), 'utf8');
   const m = mcpSrc.match(/version:\s*"(\d+\.\d+\.\d+)"/);
   localMcpVersion = m ? m[1] : null;
-  // (repo split 2026-09-26) el paquete npm vive en alicelabs-llc/MARKETNOW y puede ir
-  // ADELANTADO al endpoint desplegado (release pendiente). El gate compara el endpoint
-  // contra el REGISTRY (publicado) + el stamp local, que sí deben coincidir.
-  let npmPkg = null;
-  try {
-    const res = await fetch('https://registry.npmjs.org/marketnow-mcp', { headers: { accept: 'application/vnd.npm.install-v1+json' }, signal: AbortSignal.timeout(15000) });
-    if (res.ok) npmPkg = { version: (await res.json())['dist-tags']?.latest };
-  } catch {}
+  // Remote HTTP and local npm are distinct artifacts (9 vs 15 tools).
+  // Require each artifact's actual version to match its own manifests;
+  // never relabel an endpoint merely because a package was published.
   const stamp = j('lib/stats-base.json')._stamp;
+  const remoteManifest = j('public/.well-known/mcp.json');
+  const registered = j('server.json');
   if (!localMcpVersion) log('✗', 'VERSIONS', 'SERVER_INFO.version no encontrado en api/mcp.js');
-  else if (npmPkg.version !== localMcpVersion) log('✗', 'VERSIONS', `api/mcp.js=${localMcpVersion} ≠ marketnow-mcp@${npmPkg.version}`);
-  else if (stamp.mcp_server_version !== localMcpVersion) log('✗', 'VERSIONS', `stats-base stamp=${stamp.mcp_server_version} ≠ ${localMcpVersion}`);
-  else log('✓', 'VERSIONS', `mcp ${localMcpVersion} = npm pkg = stats-base stamp (sync-versions)`);
+  else if (stamp.mcp_server_version !== localMcpVersion || remoteManifest.version !== localMcpVersion || registered.version !== localMcpVersion)
+    log('✗', 'VERSIONS', 'El endpoint HTTP diverge de sus propios manifiestos');
+  else log('✓', 'VERSIONS', `HTTP ${localMcpVersion} coincide con su stamp y manifiestos remotos`);
 } catch (e) { log('✗', 'VERSIONS', e.message); }
 
 // ── Gate 4: consistencia del catálogo (N-09) ────────────────────────────────
@@ -142,30 +141,28 @@ try {
   log('✓', 'CATALOG', `bundle de ${bundle.length} skills parseado en ${((Date.now() - t0) / 1000).toFixed(1)}s`);
 } catch (e) { log('✗', 'CATALOG', e.message); }
 
-// ── Gate 5: sync con npm registry (N-02) ────────────────────────────────────
+// ── Gate 5: verify actual independently published npm artifact ──────────
 try {
   const res = await fetch('https://registry.npmjs.org/marketnow-mcp', {
     headers: { accept: 'application/vnd.npm.install-v1+json' },
     signal: AbortSignal.timeout(15000),
   });
-  if (!res.ok) log('!', 'NPM-SYNC', `registry respondió ${res.status} — no verificable`);
-  else {
-    const dist = (await res.json())['dist-tags'];
-    const latest = dist?.latest;
-    if (!latest || !localMcpVersion) log('!', 'NPM-SYNC', 'no pude comparar versiones npm');
-    else if (latest === localMcpVersion) {
-      log('✓', 'NPM-SYNC', `npm marketnow-mcp@${latest} == repo ${localMcpVersion}`);
-      const stamp = j('lib/stats-base.json')._stamp;
-      if (stamp.npm_latest_version !== latest) log('!', 'NPM-SYNC', `stamp de verificación desactualizado (${stamp.npm_latest_version} vs ${latest}) — refresca el stamp`);
-    } else {
-      const [lMaj, lMin, lPat] = localMcpVersion.split('.').map(Number);
-      const [rMaj, rMin, rPat] = latest.split('.').map(Number);
-      const npmAhead = (rMaj > lMaj) || (rMaj === lMaj && (rMin > lMin || (rMin === lMin && rPat > lPat)));
-      if (npmAhead) log('✗', 'NPM-SYNC', `npm va ADELANTE (@${latest} > repo ${localMcpVersion}) — main está detrás de lo publicado: sube la versión del repo antes de mergear`);
-      else log('!', 'NPM-SYNC', `repo ${localMcpVersion} aún no publicado en npm (@${latest}) — estado transitorio de release`);
-    }
-  }
-} catch (e) { log('!', 'NPM-SYNC', `registry inaccesible desde CI: ${e.message}`); }
+  if (!res.ok) throw Error(`registry HTTP ${res.status}`);
+  const latest = (await res.json())['dist-tags']?.latest;
+  const stamp = j('lib/stats-base.json');
+  const snapshot = j('lib/npm-versions.json').packages.find(p=>p.name==='marketnow-mcp');
+  const packageManifest = j('server.json').packages.find(p=>p.registryType==='npm' && p.identifier==='marketnow-mcp');
+  const agent = j('public/api/agent.json');
+  if (!latest || !snapshot || !packageManifest || [stamp._stamp.npm_latest_version,stamp.distribution.npm_latest_version,snapshot.version,packageManifest.version,agent.metrics.npm_latest_version].some(v=>v!==latest))
+    log('✗','NPM-SYNC',`npm registry ${latest} differs from its package metadata`);
+  else log('✓','NPM-SYNC',`published npm ${latest} verified independently of HTTP ${localMcpVersion}`);
+} catch(e) { log('✗','NPM-SYNC',`Registry not verifiable: ${e.message}`); }
+
+// A stale registry is an actual release blocker, not evidence of good standing.
+try {
+  if (!registryFresh(CRL, REGISTRY_KEY)) log('✗','CRL-FRESH','Signed revocation registry invalid or expired; authentic renewal required before release');
+  else log('✓','CRL-FRESH','Signed revocation registry cryptographically verified and current');
+} catch(e) { log('✗','CRL-FRESH',e.message); }
 
 // ── Gate 6: dumps prohibidos de F-06 no pueden volver ──────────────────────
 try {
