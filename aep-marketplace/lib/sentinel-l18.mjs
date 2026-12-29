@@ -405,7 +405,7 @@ const MALWARE_FAMILIES = [
     family: 'Conti',
     severity: 'critical',
     mitre: 'T1486',
-    pattern: /Conti|conti_ransom|ContiLocker/i,
+    pattern: /\b(?:Conti|conti_ransom|ContiLocker)\b/i,
     description: 'Conti — ransomware whose leaked chats revealed RaaS operations. Source used in multiple variants.',
     source: 'YARA-Rules community',
   },
