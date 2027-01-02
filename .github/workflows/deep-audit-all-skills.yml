@@ -25,14 +25,21 @@ on:
         default: '0'
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: deep-audit
   cancel-in-progress: false
 
 jobs:
+  maintenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Signed deep audit paused
+        run: echo "::notice::Sentinel deep certification paused pending validated Docker runtime. Intake static scans remain separate."
   audit:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 120  # 2 hours max
 
