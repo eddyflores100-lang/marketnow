@@ -46,7 +46,7 @@ on:
 # 'read' todos los dispatches vuelven 403 (bug del original, nunca detectado
 # porque el workflow estaba roto y disabled con 0 runs).
 permissions:
-  contents: write
+  contents: read
 
 # Prevent overlapping weekly runs
 concurrency:
@@ -54,7 +54,14 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  maintenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Dynamic audits and certificates paused
+        run: echo "::notice::Sentinel L2/L2.5 maintenance — no dispatches, audit grades or certificates generated."
   trigger:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
 
