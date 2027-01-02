@@ -30,7 +30,7 @@ on:
         type: string
 
 permissions:
-  contents: write   # Required to commit certificates back to master
+  contents: read
 
 # Prevent overlapping weekly runs
 concurrency:
@@ -38,7 +38,14 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  maintenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Dynamic audits and certificates paused
+        run: echo "::notice::Sentinel L2/L2.5 maintenance — no dispatches, audit grades or certificates generated."
   certify:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 240  # 4h — measured 2026-09-27: 2000-skill batch ≈ 117 min (L2 fetches ~3.5s/skill), 120 was razor-thin
 
