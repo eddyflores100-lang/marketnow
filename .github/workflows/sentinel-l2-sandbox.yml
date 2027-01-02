@@ -27,16 +27,27 @@ on:
     types:
       - sentinel-l2-audit
 
-# Required so the GITHUB_TOKEN can push commits back to master.
+# Temporary fail-closed maintenance gate: no external execution or result publication until isolated runtime is verified.
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: sentinel-l2-sandbox-${{ github.event.client_payload.skill_id }}
   cancel-in-progress: false
 
 jobs:
+  runtime-safety-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Block unverified dynamic audit
+        run: |
+          echo '::error::AUDIT_BLOCKED: Docker/gVisor runtime isolation and active MCP probe are not yet validated. No score or certificate may be issued.'
+          exit 1
   sandbox:
+    # Keep legacy implementation for rollback/review; never run it until a safe replacement is validated.
+    needs: runtime-safety-gate
+    if: ${{ false }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
